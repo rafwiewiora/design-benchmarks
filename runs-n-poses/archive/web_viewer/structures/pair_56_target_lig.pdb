@@ -1,0 +1,398 @@
+CRYST1   50.186   43.798   92.516  77.12  87.44 108.89 P 1           1
+HETATM    1  PA  NAD A 403     -12.126  -7.632 -18.941  1.00 10.18           P  
+ANISOU    1  PA  NAD A 403      877   1415   1574   -176   -120    221       P  
+HETATM    2  PN  NAD A 403      -9.177  -7.383 -18.877  1.00  8.68           P  
+ANISOU    2  PN  NAD A 403      792   1122   1384    -21    -65    157       P  
+HETATM    3  C1B NAD A 403     -15.772  -7.912 -14.407  1.00 11.01           C  
+ANISOU    3  C1B NAD A 403      913   1612   1657   -134     19    205       C  
+HETATM    4  C1D NAD A 403      -6.524  -3.450 -16.862  1.00  8.21           C  
+ANISOU    4  C1D NAD A 403      897    938   1282    -43   -104    188       C  
+HETATM    5  N1AANAD A 403     -17.711  -6.093  -9.982  0.59 12.75           N  
+ANISOU    5  N1AANAD A 403     1060   1793   1989   -194    138    174       N  
+HETATM    6  N1ABNAD A 403     -17.165  -6.865  -9.625  0.41 10.68           N  
+ANISOU    6  N1ABNAD A 403     1042   1464   1552   -165    187     19       N  
+HETATM    7  N1N NAD A 403      -5.192  -3.696 -17.354  1.00  8.66           N  
+ANISOU    7  N1N NAD A 403      989   1013   1286    -40   -105     55       N  
+HETATM    8  O1A NAD A 403     -12.048  -8.801 -19.832  1.00 11.94           O1-
+ANISOU    8  O1A NAD A 403     1493   1609   1432   -267   -293    209       O1-
+HETATM    9  O1N NAD A 403      -8.652  -7.300 -20.251  1.00  9.28           O1-
+ANISOU    9  O1N NAD A 403      858   1162   1506    -16    -62    109       O1-
+HETATM   10  C2AANAD A 403     -17.116  -7.297 -10.258  0.59 11.76           C  
+ANISOU   10  C2AANAD A 403     1251   1539   1677   -316     91     40       C  
+HETATM   11  C2ABNAD A 403     -16.504  -7.979 -10.095  0.41 10.33           C  
+ANISOU   11  C2ABNAD A 403     1085   1263   1575    -99    -21    -91       C  
+HETATM   12  C2B NAD A 403     -16.334  -8.176 -15.802  1.00 10.95           C  
+ANISOU   12  C2B NAD A 403      958   1631   1568   -113   -106    308       C  
+HETATM   13  C2D NAD A 403      -7.598  -3.190 -17.900  1.00  8.14           C  
+ANISOU   13  C2D NAD A 403      855    993   1242    -79    -40    242       C  
+HETATM   14  C2N NAD A 403      -4.115  -3.297 -16.583  1.00  8.14           C  
+ANISOU   14  C2N NAD A 403      893    868   1330      0    -58    164       C  
+HETATM   15  O2A NAD A 403     -13.101  -6.589 -19.225  1.00 12.02           O  
+ANISOU   15  O2A NAD A 403      827   1685   2053     51     18    408       O  
+HETATM   16  O2B NAD A 403     -17.538  -8.909 -15.794  1.00 11.48           O  
+ANISOU   16  O2B NAD A 403      680   1946   1736   -188     16    196       O  
+HETATM   17  O2D NAD A 403      -7.545  -1.863 -18.407  1.00  8.76           O  
+ANISOU   17  O2D NAD A 403      738   1155   1434    137    -47    184       O  
+HETATM   18  O2N NAD A 403      -9.056  -8.634 -18.103  1.00  9.29           O  
+ANISOU   18  O2N NAD A 403      966   1198   1364   -137    -60     45       O  
+HETATM   19  C3B NAD A 403     -15.120  -8.819 -16.504  1.00 11.02           C  
+ANISOU   19  C3B NAD A 403      917   1687   1582   -102    -59    228       C  
+HETATM   20  C3D NAD A 403      -8.829  -3.472 -17.123  1.00  8.64           C  
+ANISOU   20  C3D NAD A 403      905   1090   1286     12    -10     95       C  
+HETATM   21  C3N NAD A 403      -2.838  -3.617 -16.910  1.00  8.26           C  
+ANISOU   21  C3N NAD A 403      878    900   1357    100    -84    163       C  
+HETATM   22  N3AANAD A 403     -16.690  -7.627 -11.518  0.59 13.28           N  
+ANISOU   22  N3AANAD A 403     1401   1789   1855   -174    120     63       N  
+HETATM   23  N3ABNAD A 403     -16.223  -8.102 -11.429  0.41 10.52           N  
+ANISOU   23  N3ABNAD A 403     1174   1367   1454   -213    197      2       N  
+HETATM   24  O3  NAD A 403     -10.681  -6.921 -18.843  1.00  9.10           O  
+ANISOU   24  O3  NAD A 403      932   1199   1326    -18    -16    202       O  
+HETATM   25  O3B NAD A 403     -15.199 -10.222 -16.547  1.00 11.29           O  
+ANISOU   25  O3B NAD A 403      935   1568   1787   -245    -13     47       O  
+HETATM   26  O3D NAD A 403      -9.148  -2.305 -16.377  1.00  8.62           O  
+ANISOU   26  O3D NAD A 403      876   1074   1325     89    -42    105       O  
+HETATM   27  C4AANAD A 403     -16.830  -6.709 -12.485  0.59 11.76           C  
+ANISOU   27  C4AANAD A 403      854   1821   1793   -256   -107     58       C  
+HETATM   28  C4ABNAD A 403     -16.615  -7.098 -12.248  0.41 10.30           C  
+ANISOU   28  C4ABNAD A 403     1036   1509   1366   -348     25    203       C  
+HETATM   29  C4B NAD A 403     -13.908  -8.313 -15.683  1.00 10.15           C  
+ANISOU   29  C4B NAD A 403      929   1476   1450   -155     -7    134       C  
+HETATM   30  C4D NAD A 403      -8.380  -4.641 -16.215  1.00  7.73           C  
+ANISOU   30  C4D NAD A 403      651   1076   1209     44    -59     89       C  
+HETATM   31  C4N NAD A 403      -2.558  -4.370 -18.102  1.00  9.61           C  
+ANISOU   31  C4N NAD A 403      956   1124   1571     -2   -246    150       C  
+HETATM   32  O4B NAD A 403     -14.425  -7.510 -14.635  1.00 10.60           O  
+ANISOU   32  O4B NAD A 403      902   1558   1566   -126     42    174       O  
+HETATM   33  O4D NAD A 403      -6.985  -4.607 -16.145  1.00  8.17           O  
+ANISOU   33  O4D NAD A 403      649   1026   1429     41    -63    223       O  
+HETATM   34  C5AANAD A 403     -17.415  -5.463 -12.268  0.59 12.46           C  
+ANISOU   34  C5AANAD A 403      948   1900   1886    -87     74    188       C  
+HETATM   35  C5ABNAD A 403     -17.275  -5.956 -11.797  0.41  9.83           C  
+ANISOU   35  C5ABNAD A 403      906   1579   1249   -295     88    171       C  
+HETATM   36  C5B NAD A 403     -12.883  -7.450 -16.451  1.00 10.79           C  
+ANISOU   36  C5B NAD A 403      970   1364   1763   -252     96    223       C  
+HETATM   37  C5D NAD A 403      -8.858  -5.988 -16.718  1.00  8.75           C  
+ANISOU   37  C5D NAD A 403      726   1113   1484     71    -70     82       C  
+HETATM   38  C5N NAD A 403      -3.706  -5.022 -18.651  1.00  8.55           C  
+ANISOU   38  C5N NAD A 403      913   1038   1295     38    -81    144       C  
+HETATM   39  O5B NAD A 403     -12.370  -8.256 -17.482  1.00 11.07           O  
+ANISOU   39  O5B NAD A 403     1229   1434   1539    -72     86    257       O  
+HETATM   40  O5D NAD A 403      -8.539  -6.154 -18.085  1.00  8.63           O  
+ANISOU   40  O5D NAD A 403      983   1055   1239   -146    -60     28       O  
+HETATM   41  C6AANAD A 403     -17.868  -5.172 -10.986  0.59 12.72           C  
+ANISOU   41  C6AANAD A 403     1251   1684   1897   -165    -85    105       C  
+HETATM   42  C6ABNAD A 403     -17.590  -5.852 -10.456  0.41  9.66           C  
+ANISOU   42  C6ABNAD A 403      787   1476   1407   -288    111    108       C  
+HETATM   43  C6N NAD A 403      -4.978  -4.672 -18.301  1.00  8.93           C  
+ANISOU   43  C6N NAD A 403      985    955   1452   -143   -160    175       C  
+HETATM   44  N6AANAD A 403     -18.484  -4.027 -10.689  0.59 15.05           N  
+ANISOU   44  N6AANAD A 403     1491   1883   2342    -26    306     92       N  
+HETATM   45  N6ABNAD A 403     -18.301  -4.831  -9.974  0.41 11.28           N  
+ANISOU   45  N6ABNAD A 403     1214   1659   1411    -38     47      6       N  
+HETATM   46  C7N NAD A 403      -1.760  -3.188 -15.992  1.00  8.43           C  
+ANISOU   46  C7N NAD A 403      670    918   1614    120    133    257       C  
+HETATM   47  N7AANAD A 403     -17.401  -4.798 -13.466  0.59 13.07           N  
+ANISOU   47  N7AANAD A 403     1311   1755   1899   -160     51    132       N  
+HETATM   48  N7ABNAD A 403     -17.517  -5.154 -12.858  0.41 11.09           N  
+ANISOU   48  N7ABNAD A 403      771   1877   1565     16    113    198       N  
+HETATM   49  N7N NAD A 403      -1.957  -2.804 -14.752  1.00  8.65           N  
+ANISOU   49  N7N NAD A 403      941   1108   1236    -51     27     72       N  
+HETATM   50  O7N NAD A 403      -0.562  -3.224 -16.506  1.00  9.03           O  
+ANISOU   50  O7N NAD A 403      916   1136   1376     32    -29    134       O  
+HETATM   51  C8AANAD A 403     -16.813  -5.604 -14.399  0.59 12.97           C  
+ANISOU   51  C8AANAD A 403     1300   1833   1794    -58     -8     93       C  
+HETATM   52  C8ABNAD A 403     -17.017  -5.753 -13.968  0.41 10.92           C  
+ANISOU   52  C8ABNAD A 403     1104   1493   1552   -234    103    131       C  
+HETATM   53  N9AANAD A 403     -16.464  -6.787 -13.787  0.59 11.97           N  
+ANISOU   53  N9AANAD A 403     1022   1801   1724   -287    166     64       N  
+HETATM   54  N9ABNAD A 403     -16.455  -6.939 -13.587  0.41 10.24           N  
+ANISOU   54  N9ABNAD A 403      924   1632   1332   -169     56    119       N  
+HETATM   55  CA AIBO A 404      -2.513  -0.774 -19.664  0.60 11.39           C  
+ANISOU   55  CA AIBO A 404     1244   1019   2065    -27   -361     17       C  
+HETATM   56  CA BIBO A 404      -2.554  -0.759 -19.566  0.40 19.61           C  
+ANISOU   56  CA BIBO A 404     2518   2283   2647     29   -116    -10       C  
+HETATM   57  C  AIBO A 404      -2.314  -1.934 -20.576  0.60  8.11           C  
+ANISOU   57  C  AIBO A 404      947    829   1304    198   -121     66       C  
+HETATM   58  C  BIBO A 404      -2.302  -2.124 -20.166  0.40 17.49           C  
+ANISOU   58  C  BIBO A 404     2296   2065   2284    128   -240   -126       C  
+HETATM   59  NA AIBO A 404      -1.181  -2.270 -21.023  0.60  8.12           N  
+ANISOU   59  NA AIBO A 404      613    878   1593    127   -106      7       N  
+HETATM   60  NA BIBO A 404      -1.726  -3.101 -19.262  0.40 19.02           N  
+ANISOU   60  NA BIBO A 404     2434   2533   2260     88   -290   -170       N  
+HETATM   61  CB1AIBO A 404      -1.351  -0.596 -18.730  0.60  9.79           C  
+ANISOU   61  CB1AIBO A 404     1107    900   1713      1   -314    -84       C  
+HETATM   62  CB1BIBO A 404      -1.507  -0.353 -18.538  0.40 18.87           C  
+ANISOU   62  CB1BIBO A 404     2446   2272   2451     18    -80    123       C  
+HETATM   63  CB2AIBO A 404      -2.895   0.522 -20.377  0.60 12.22           C  
+ANISOU   63  CB2AIBO A 404     1088   1614   1939    129   -414    341       C  
+HETATM   64  CB2BIBO A 404      -2.675   0.249 -20.709  0.40 20.60           C  
+ANISOU   64  CB2BIBO A 404     2740   2419   2668     58   -113     83       C  
+HETATM   65  O2 AIBO A 404      -3.339  -2.724 -20.823  0.60  8.25           O  
+ANISOU   65  O2 AIBO A 404      697    906   1529    103   -268   -100       O  
+HETATM   66  O2 BIBO A 404      -3.465  -2.682 -20.756  0.40 11.82           O  
+ANISOU   66  O2 BIBO A 404     1435   1246   1810    268    -86    110       O  
+HETATM   67  PA  NAD B 403       3.684  15.037  17.907  1.00 12.26           P  
+ANISOU   67  PA  NAD B 403     1141   1605   1910    -87    158   -255       P  
+HETATM   68  PN  NAD B 403       3.768  12.099  18.118  1.00 10.74           P  
+ANISOU   68  PN  NAD B 403      866   1684   1528    -44    -26   -161       P  
+HETATM   69  C1B NAD B 403       4.019  18.198  13.014  1.00 12.17           C  
+ANISOU   69  C1B NAD B 403     1329   1419   1875     -6    -61    -40       C  
+HETATM   70  C1D NAD B 403       0.482   8.697  16.042  1.00  9.65           C  
+ANISOU   70  C1D NAD B 403      700   1496   1469    -99    290   -199       C  
+HETATM   71  N1AANAD B 403       2.464  19.482   8.283  0.52 13.27           N  
+ANISOU   71  N1AANAD B 403     1511   1510   2022     -8     55    -56       N  
+HETATM   72  N1ABNAD B 403       3.298  19.008   7.972  0.48 13.76           N  
+ANISOU   72  N1ABNAD B 403     1666   1550   2010   -278    -19      2       N  
+HETATM   73  N1N NAD B 403       0.811   7.475  16.714  1.00 10.18           N  
+ANISOU   73  N1N NAD B 403      880   1573   1413    -90    -48    -85       N  
+HETATM   74  O1A NAD B 403       2.522  15.904  17.991  1.00 14.43           O1-
+ANISOU   74  O1A NAD B 403     1366   1613   2501     31    158   -177       O1-
+HETATM   75  O1N NAD B 403       3.548  11.715  19.529  1.00 11.10           O1-
+ANISOU   75  O1N NAD B 403     1019   1581   1615     37    -16   -202       O1-
+HETATM   76  C2AANAD B 403       3.701  19.096   8.735  0.52 12.85           C  
+ANISOU   76  C2AANAD B 403     1574   1542   1766   -178   -128     34       C  
+HETATM   77  C2ABNAD B 403       4.415  18.512   8.621  0.48 13.28           C  
+ANISOU   77  C2ABNAD B 403     1684   1384   1974   -164     50     46       C  
+HETATM   78  C2B NAD B 403       4.026  18.917  14.349  1.00 12.75           C  
+ANISOU   78  C2B NAD B 403     1680   1363   1798   -130     86   -211       C  
+HETATM   79  C2D NAD B 403      -0.071   9.815  16.915  1.00 10.14           C  
+ANISOU   79  C2D NAD B 403      830   1597   1426    -54     95   -193       C  
+HETATM   80  C2N NAD B 403       0.670   6.290  16.033  1.00 10.07           C  
+ANISOU   80  C2N NAD B 403      890   1642   1291   -140     92    -52       C  
+HETATM   81  O2A NAD B 403       4.770  15.112  18.930  1.00 13.68           O  
+ANISOU   81  O2A NAD B 403     1472   2014   1710   -341    -68   -266       O  
+HETATM   82  O2B NAD B 403       4.583  20.213  14.291  1.00 13.50           O  
+ANISOU   82  O2B NAD B 403     1836   1485   1806    -70    115   -158       O  
+HETATM   83  O2D NAD B 403      -1.408   9.667  17.263  1.00 11.02           O  
+ANISOU   83  O2D NAD B 403      805   1788   1592    228     59    -94       O  
+HETATM   84  O2N NAD B 403       5.096  12.049  17.535  1.00 10.34           O  
+ANISOU   84  O2N NAD B 403      775   1602   1548    -22     47   -206       O  
+HETATM   85  C3B NAD B 403       4.758  17.933  15.234  1.00 12.60           C  
+ANISOU   85  C3B NAD B 403     1457   1602   1727   -176    -50   -171       C  
+HETATM   86  C3D NAD B 403       0.144  11.025  16.021  1.00  9.84           C  
+ANISOU   86  C3D NAD B 403      661   1466   1612     76    -39    -24       C  
+HETATM   87  C3N NAD B 403       1.078   5.095  16.530  1.00 10.25           C  
+ANISOU   87  C3N NAD B 403     1117   1620   1157    -19     -4     50       C  
+HETATM   88  N3AANAD B 403       3.907  18.815  10.056  0.52 13.44           N  
+ANISOU   88  N3AANAD B 403     1993   1342   1771   -144     62     74       N  
+HETATM   89  N3ABNAD B 403       4.431  18.392   9.992  0.48 12.78           N  
+ANISOU   89  N3ABNAD B 403     1371   1594   1887   -160     10    -52       N  
+HETATM   90  O3  NAD B 403       3.079  13.550  17.835  1.00 11.27           O  
+ANISOU   90  O3  NAD B 403     1090   1530   1659     61    -72    -95       O  
+HETATM   91  O3B NAD B 403       6.109  18.215  15.356  1.00 12.99           O  
+ANISOU   91  O3B NAD B 403     1498   1614   1822   -174   -198   -190       O  
+HETATM   92  O3D NAD B 403      -0.950  11.098  15.105  1.00 10.97           O  
+ANISOU   92  O3D NAD B 403      822   1875   1470     48     15   -157       O  
+HETATM   93  C4AANAD B 403       2.878  18.887  10.908  0.52 14.24           C  
+ANISOU   93  C4AANAD B 403     2003   1459   1949   -168      0     70       C  
+HETATM   94  C4ABNAD B 403       3.312  18.719  10.684  0.48 12.01           C  
+ANISOU   94  C4ABNAD B 403     1287   1371   1902    -68    112   -107       C  
+HETATM   95  C4B NAD B 403       4.482  16.567  14.531  1.00 11.48           C  
+ANISOU   95  C4B NAD B 403     1277   1400   1684   -261     67     36       C  
+HETATM   96  C4D NAD B 403       1.458  10.680  15.329  1.00  9.96           C  
+ANISOU   96  C4D NAD B 403      819   1417   1545     -2   -132     55       C  
+HETATM   97  C4N NAD B 403       1.756   5.053  17.819  1.00 10.44           C  
+ANISOU   97  C4N NAD B 403      986   1532   1446    -16     49    -73       C  
+HETATM   98  O4B NAD B 403       3.732  16.875  13.342  1.00 12.06           O  
+ANISOU   98  O4B NAD B 403     1444   1359   1779    -45    -45      3       O  
+HETATM   99  O4D NAD B 403       1.625   9.258  15.400  1.00 10.46           O  
+ANISOU   99  O4D NAD B 403      889   1623   1463     43     67   -118       O  
+HETATM  100  C5AANAD B 403       1.608  19.286  10.506  0.52 14.49           C  
+ANISOU  100  C5AANAD B 403     1982   1693   1828     44     51     40       C  
+HETATM  101  C5ABNAD B 403       2.151  19.213  10.065  0.48 11.76           C  
+ANISOU  101  C5ABNAD B 403     1224   1358   1885   -315     69     20       C  
+HETATM  102  C5B NAD B 403       3.649  15.575  15.318  1.00 12.85           C  
+ANISOU  102  C5B NAD B 403     1163   1703   2014   -179    -59    122       C  
+HETATM  103  C5D NAD B 403       2.685  11.378  15.886  1.00 11.20           C  
+ANISOU  103  C5D NAD B 403     1029   1599   1627    -10     60      3       C  
+HETATM  104  C5N NAD B 403       2.207   6.311  18.313  1.00 10.82           C  
+ANISOU  104  C5N NAD B 403      783   1657   1670   -114    128   -178       C  
+HETATM  105  O5B NAD B 403       4.414  15.257  16.483  1.00 12.42           O  
+ANISOU  105  O5B NAD B 403     1106   1711   1901   -191     -8    102       O  
+HETATM  106  O5D NAD B 403       2.723  11.215  17.283  1.00 10.40           O  
+ANISOU  106  O5D NAD B 403      879   1711   1362   -114     27   -171       O  
+HETATM  107  C6AANAD B 403       1.406  19.586   9.162  0.52 13.70           C  
+ANISOU  107  C6AANAD B 403     1556   1741   1908    -27    -18     65       C  
+HETATM  108  C6ABNAD B 403       2.164  19.354   8.680  0.48 12.84           C  
+ANISOU  108  C6ABNAD B 403     1580   1488   1809   -202     40     21       C  
+HETATM  109  C6N NAD B 403       1.717   7.492  17.776  1.00 11.01           C  
+ANISOU  109  C6N NAD B 403      969   1615   1597   -288    -10   -260       C  
+HETATM  110  N6AANAD B 403       0.215  19.933   8.673  0.52 14.53           N  
+ANISOU  110  N6AANAD B 403     1309   1940   2270    120    -34    261       N  
+HETATM  111  N6ABNAD B 403       1.126  19.896   8.020  0.48 15.34           N  
+ANISOU  111  N6ABNAD B 403     1747   2068   2011     -9   -153    -72       N  
+HETATM  112  C7N NAD B 403       0.920   3.886  15.717  1.00 10.63           C  
+ANISOU  112  C7N NAD B 403      723   1617   1696   -137    167    109       C  
+HETATM  113  N7AANAD B 403       0.815  19.263  11.611  0.52 14.29           N  
+ANISOU  113  N7AANAD B 403     1837   1713   1877     56    -44    120       N  
+HETATM  114  N7ABNAD B 403       1.203  19.461  10.997  0.48 14.08           N  
+ANISOU  114  N7ABNAD B 403     1608   1803   1937    140     20     35       N  
+HETATM  115  N7N NAD B 403       0.654   3.900  14.423  1.00 10.13           N  
+ANISOU  115  N7N NAD B 403      925   1789   1134    -93     47     34       N  
+HETATM  116  O7N NAD B 403       1.040   2.756  16.367  1.00 10.70           O  
+ANISOU  116  O7N NAD B 403     1055   1612   1395   -112     74     40       O  
+HETATM  117  C8AANAD B 403       1.579  18.863  12.682  0.52 13.24           C  
+ANISOU  117  C8AANAD B 403     1438   1666   1923      0     34    -12       C  
+HETATM  118  C8ABNAD B 403       1.751  19.132  12.203  0.48 13.85           C  
+ANISOU  118  C8ABNAD B 403     1490   1756   2015   -145    -32      0       C  
+HETATM  119  N9AANAD B 403       2.870  18.652  12.231  0.52 13.31           N  
+ANISOU  119  N9AANAD B 403     1587   1605   1862     28     84    -85       N  
+HETATM  120  N9ABNAD B 403       3.047  18.685  12.019  0.48 12.31           N  
+ANISOU  120  N9ABNAD B 403     1344   1536   1794   -161      8    -56       N  
+HETATM  121  CA AIBO B 404      -1.999   4.518  19.178  0.80 15.49           C  
+ANISOU  121  CA AIBO B 404     1282   2044   2558    -62     89   -253       C  
+HETATM  122  CA BIBO B 404      -1.950   4.776  18.938  0.20 15.54           C  
+ANISOU  122  CA BIBO B 404     1815   2014   2073      0     48     -1       C  
+HETATM  123  C  AIBO B 404      -0.856   4.802  20.014  0.80 14.34           C  
+ANISOU  123  C  AIBO B 404     1373   1958   2114    140   -324   -194       C  
+HETATM  124  C  BIBO B 404      -0.669   4.704  19.768  0.20 15.47           C  
+ANISOU  124  C  BIBO B 404     1718   2082   2076     61    -48    -58       C  
+HETATM  125  NA AIBO B 404      -0.521   3.744  20.657  0.80 13.12           N  
+ANISOU  125  NA AIBO B 404     1210   1670   2104   -133    203   -162       N  
+HETATM  126  NA BIBO B 404       0.491   4.176  19.069  0.20 14.48           N  
+ANISOU  126  NA BIBO B 404     1697   1966   1838     18    -92   -145       N  
+HETATM  127  CB1AIBO B 404      -3.343   4.936  19.567  0.80 16.64           C  
+ANISOU  127  CB1AIBO B 404     1551   2179   2591    116    249   -264       C  
+HETATM  128  CB1BIBO B 404      -2.184   3.473  18.175  0.20 15.67           C  
+ANISOU  128  CB1BIBO B 404     1885   2050   2017     12    105    -87       C  
+HETATM  129  CB2AIBO B 404      -1.922   3.518  18.106  0.80 14.67           C  
+ANISOU  129  CB2AIBO B 404     1544   2163   1865     -7     93   -272       C  
+HETATM  130  CB2BIBO B 404      -3.111   5.029  19.905  0.20 16.30           C  
+ANISOU  130  CB2BIBO B 404     1844   2150   2196     45     76    -98       C  
+HETATM  131  O2 AIBO B 404      -0.259   5.972  20.178  0.80 11.22           O  
+ANISOU  131  O2 AIBO B 404      977   1753   1532     47   -102   -261       O  
+HETATM  132  O2 BIBO B 404      -0.367   5.938  20.433  0.20 14.50           O  
+ANISOU  132  O2 BIBO B 404     1515   2049   1945    -71    315      0       O  
+CONECT    1    8   15   24   39
+CONECT    2    9   18   40   24
+CONECT    3   53   54   12   32
+CONECT    4    7   13   33
+CONECT    5   10   41
+CONECT    6   11   42
+CONECT    7    4   14   43
+CONECT    8    1
+CONECT    9    2
+CONECT   10    5   22
+CONECT   11    6   23
+CONECT   12    3   16   19
+CONECT   13    4   17   20
+CONECT   14    7   21
+CONECT   15    1
+CONECT   16   12
+CONECT   17   13
+CONECT   18    2
+CONECT   19   12   25   29
+CONECT   20   13   26   30
+CONECT   21   14   31   46
+CONECT   22   10   27
+CONECT   23   11   28
+CONECT   24    1    2
+CONECT   25   19
+CONECT   26   20
+CONECT   27   22   34   53
+CONECT   28   23   35   54
+CONECT   29   19   32   36
+CONECT   30   20   33   37
+CONECT   31   21   38   60
+CONECT   32   29    3
+CONECT   33   30    4
+CONECT   34   27   41   47
+CONECT   35   28   42   48
+CONECT   36   29   39
+CONECT   37   30   40
+CONECT   38   31   43
+CONECT   39    1   36
+CONECT   40    2   37
+CONECT   41   34    5   44
+CONECT   42   35    6   45
+CONECT   43    7   38
+CONECT   44   41
+CONECT   45   42
+CONECT   46   21   49   50
+CONECT   47   34   51
+CONECT   48   35   52
+CONECT   49   46
+CONECT   50   46
+CONECT   51   47   53
+CONECT   52   48   54
+CONECT   53    3   27   51
+CONECT   54    3   28   52
+CONECT   55   57   61   63
+CONECT   56   58   62   64
+CONECT   57   55   59   65
+CONECT   58   56   60   66
+CONECT   59   57
+CONECT   60   31   58
+CONECT   61   55
+CONECT   62   56
+CONECT   63   55
+CONECT   64   56
+CONECT   65   57
+CONECT   66   58
+CONECT   67   74   81   90  105
+CONECT   68   75   84  106   90
+CONECT   69  119  120   78   98
+CONECT   70   73   79   99
+CONECT   71   76  107
+CONECT   72   77  108
+CONECT   73   70   80  109
+CONECT   74   67
+CONECT   75   68
+CONECT   76   71   88
+CONECT   77   72   89
+CONECT   78   69   82   85
+CONECT   79   70   83   86
+CONECT   80   73   87
+CONECT   81   67
+CONECT   82   78
+CONECT   83   79
+CONECT   84   68
+CONECT   85   78   91   95
+CONECT   86   79   92   96
+CONECT   87   80   97  112
+CONECT   88   76   93
+CONECT   89   77   94
+CONECT   90   67   68
+CONECT   91   85
+CONECT   92   86
+CONECT   93   88  100  119
+CONECT   94   89  101  120
+CONECT   95   85   98  102
+CONECT   96   86   99  103
+CONECT   97   87  104  126
+CONECT   98   95   69
+CONECT   99   96   70
+CONECT  100   93  107  113
+CONECT  101   94  108  114
+CONECT  102   95  105
+CONECT  103   96  106
+CONECT  104   97  109
+CONECT  105   67  102
+CONECT  106   68  103
+CONECT  107  100   71  110
+CONECT  108  101   72  111
+CONECT  109   73  104
+CONECT  110  107
+CONECT  111  108
+CONECT  112   87  115  116
+CONECT  113  100  117
+CONECT  114  101  118
+CONECT  115  112
+CONECT  116  112
+CONECT  117  113  119
+CONECT  118  114  120
+CONECT  119   69   93  117
+CONECT  120   69   94  118
+CONECT  121  123  127  129
+CONECT  122  124  128  130
+CONECT  123  121  125  131
+CONECT  124  122  126  132
+CONECT  125  123
+CONECT  126   97  124
+CONECT  127  121
+CONECT  128  122
+CONECT  129  121
+CONECT  130  122
+CONECT  131  123
+CONECT  132  124
+END

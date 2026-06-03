@@ -1,0 +1,117 @@
+HETATM    1  PA  UTP 1   1      22.422  43.986  66.838  1.00 31.70      1.B  P  
+HETATM    2  PB  UTP 1   1      24.425  45.761  65.658  1.00 31.49      1.B  P  
+HETATM    3  PG  UTP 1   1      23.878  44.802  62.963  1.00 43.80      1.B  P  
+HETATM    4  C5' UTP 1   1      21.703  45.816  68.595  1.00 37.10      1.B  C  
+HETATM    5  O5' UTP 1   1      21.803  44.437  68.312  1.00 38.76      1.B  O  
+HETATM    6  C4' UTP 1   1      21.999  46.064  70.076  1.00 41.71      1.B  C  
+HETATM    7  O4' UTP 1   1      21.340  44.948  70.971  1.00 42.60      1.B  O  
+HETATM    8  C3' UTP 1   1      23.280  45.947  70.323  1.00 42.95      1.B  C  
+HETATM    9  O3' UTP 1   1      23.972  47.196  70.089  1.00 41.38      1.B  O  
+HETATM   10  C2' UTP 1   1      23.344  45.566  71.904  1.00 49.76      1.B  C  
+HETATM   11  O2' UTP 1   1      23.118  46.747  72.700  1.00 38.77      1.B  O  
+HETATM   12  C1' UTP 1   1      22.358  44.687  72.107  1.00 46.34      1.B  C  
+HETATM   13  N1  UTP 1   1      22.874  43.308  72.046  1.00 45.56      1.B  N  
+HETATM   14  O1A UTP 1   1      22.449  42.496  66.743  1.00 35.87      1.B  O1-
+HETATM   15  O1B UTP 1   1      23.252  46.715  65.422  1.00 26.97      1.B  O1-
+HETATM   16  O1G UTP 1   1      24.522  45.358  61.693  1.00 51.21      1.B  O  
+HETATM   17  C2  UTP 1   1      23.479  42.761  73.134  1.00 41.23      1.B  C  
+HETATM   18  O2  UTP 1   1      23.597  43.404  74.159  1.00 42.52      1.B  O  
+HETATM   19  O2A UTP 1   1      21.558  44.562  65.710  1.00 31.83      1.B  O  
+HETATM   20  O2B UTP 1   1      25.605  46.516  66.230  1.00 39.21      1.B  O  
+HETATM   21  O2G UTP 1   1      23.633  43.327  62.800  1.00 60.76      1.B  O1-
+HETATM   22  N3  UTP 1   1      23.958  41.487  73.080  1.00 43.95      1.B  N  
+HETATM   23  O3A UTP 1   1      23.971  44.577  66.724  1.00 28.82      1.B  O  
+HETATM   24  O3B UTP 1   1      24.885  45.053  64.231  1.00 44.86      1.B  O  
+HETATM   25  O3G UTP 1   1      22.568  45.505  63.214  1.00 28.78      1.B  O  
+HETATM   26  C4  UTP 1   1      23.835  40.774  71.965  1.00 49.90      1.B  C  
+HETATM   27  O4  UTP 1   1      24.257  39.656  71.919  1.00 46.66      1.B  O  
+HETATM   28  C5  UTP 1   1      23.225  41.324  70.870  1.00 53.91      1.B  C  
+HETATM   29  C6  UTP 1   1      22.749  42.593  70.928  1.00 51.83      1.B  C  
+HETATM   30  PA  UTP 1   1      19.200  38.884  66.326  1.00 68.20      1.C  P  
+HETATM   31  PB  UTP 1   1      17.244  36.751  65.805  1.00 98.69      1.C  P  
+HETATM   32  PG  UTP 1   1      19.231  34.732  65.043  1.00111.31      1.C  P  
+HETATM   33  C5' UTP 1   1      17.259  40.669  66.447  1.00 52.57      1.C  C  
+HETATM   34  O5' UTP 1   1      18.553  40.367  65.979  1.00 64.14      1.C  O  
+HETATM   35  C4' UTP 1   1      17.236  42.135  66.874  1.00 49.81      1.C  C  
+HETATM   36  O4' UTP 1   1      16.758  42.211  68.368  1.00 47.43      1.C  O  
+HETATM   37  C3' UTP 1   1      18.458  42.621  66.871  1.00 47.45      1.C  C  
+HETATM   38  O3' UTP 1   1      18.735  43.319  65.631  1.00 38.53      1.C  O  
+HETATM   39  C2' UTP 1   1      18.547  43.650  68.132  1.00 46.35      1.C  C  
+HETATM   40  O2' UTP 1   1      18.107  44.957  67.720  1.00 39.38      1.C  O  
+HETATM   41  C1' UTP 1   1      17.732  43.176  69.078  1.00 45.80      1.C  C  
+HETATM   42  N1  UTP 1   1      18.486  42.496  70.145  1.00 37.66      1.C  N  
+HETATM   43  O1A UTP 1   1      20.220  39.027  67.459  1.00 71.69      1.C  O1-
+HETATM   44  O1B UTP 1   1      17.337  37.218  64.367  1.00 97.55      1.C  O1-
+HETATM   45  O1G UTP 1   1      19.766  35.833  64.171  1.00110.10      1.C  O  
+HETATM   46  C2  UTP 1   1      18.631  43.110  71.346  1.00 35.26      1.C  C  
+HETATM   47  O2  UTP 1   1      18.143  44.209  71.525  1.00 25.26      1.C  O  
+HETATM   48  O2A UTP 1   1      19.885  38.373  65.104  1.00 72.75      1.C  O  
+HETATM   49  O2B UTP 1   1      15.773  36.616  66.208  1.00100.94      1.C  O  
+HETATM   50  O2G UTP 1   1      20.339  34.219  65.927  1.00110.19      1.C  O1-
+HETATM   51  N3  UTP 1   1      19.324  42.501  72.349  1.00 43.48      1.C  N  
+HETATM   52  O3A UTP 1   1      17.997  37.841  66.805  1.00 80.18      1.C  O  
+HETATM   53  O3B UTP 1   1      18.006  35.287  65.986  1.00105.52      1.C  O  
+HETATM   54  O3G UTP 1   1      18.726  33.594  64.158  1.00115.23      1.C  O  
+HETATM   55  C4  UTP 1   1      19.859  41.300  72.155  1.00 43.02      1.C  C  
+HETATM   56  O4  UTP 1   1      20.468  40.764  73.036  1.00 40.33      1.C  O  
+HETATM   57  C5  UTP 1   1      19.713  40.679  70.945  1.00 36.84      1.C  C  
+HETATM   58  C6  UTP 1   1      19.020  41.290  69.950  1.00 36.70      1.C  C  
+CONECT    1    5   14   19   23
+CONECT    2   15   20   24   23
+CONECT    3   16   21   25   24
+CONECT    4    6    5
+CONECT    5    1    4
+CONECT    6    4    7    8
+CONECT    7    6   12
+CONECT    8    6    9   10
+CONECT    9    8
+CONECT   10    8   11   12
+CONECT   11   10
+CONECT   12    7   10   13
+CONECT   13   12   17   29
+CONECT   14    1
+CONECT   15    2
+CONECT   16    3
+CONECT   17   13   18   22
+CONECT   18   17
+CONECT   19    1
+CONECT   20    2
+CONECT   21    3
+CONECT   22   17   26
+CONECT   23    1    2
+CONECT   24    2    3
+CONECT   25    3
+CONECT   26   22   27   28
+CONECT   27   26
+CONECT   28   26   29
+CONECT   29   13   28
+CONECT   30   34   43   48   52
+CONECT   31   44   49   53   52
+CONECT   32   45   50   54   53
+CONECT   33   35   34
+CONECT   34   30   33
+CONECT   35   33   36   37
+CONECT   36   35   41
+CONECT   37   35   38   39
+CONECT   38   37
+CONECT   39   37   40   41
+CONECT   40   39
+CONECT   41   36   39   42
+CONECT   42   41   46   58
+CONECT   43   30
+CONECT   44   31
+CONECT   45   32
+CONECT   46   42   47   51
+CONECT   47   46
+CONECT   48   30
+CONECT   49   31
+CONECT   50   32
+CONECT   51   46   55
+CONECT   52   30   31
+CONECT   53   31   32
+CONECT   54   32
+CONECT   55   51   56   57
+CONECT   56   55
+CONECT   57   55   58
+CONECT   58   42   57
+END

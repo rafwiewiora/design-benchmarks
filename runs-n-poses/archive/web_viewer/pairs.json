@@ -1,0 +1,602 @@
+[
+  {
+    "idx": 1,
+    "query": "8c70__1__1.A__1.B",
+    "target": "4er1__1__1.A__1.B",
+    "ligand": "TVI"
+  },
+  {
+    "idx": 2,
+    "query": "8c74__1__1.A__1.C",
+    "target": "2zjm__1__1.A__1.B",
+    "ligand": "TWX"
+  },
+  {
+    "idx": 3,
+    "query": "8c7r__1__1.A__1.C_1.D",
+    "target": "5m0e__1__1.A__1.D_1.T_1.U_1.V",
+    "ligand": "T8R"
+  },
+  {
+    "idx": 4,
+    "query": "8c71__1__1.A__1.C",
+    "target": "3t6i__1__1.A__1.B_1.C_1.D",
+    "ligand": "TVO"
+  },
+  {
+    "idx": 5,
+    "query": "8k5y__1__1.A__1.H",
+    "target": "5ue4__3__2.B__2.O",
+    "ligand": "VP6"
+  },
+  {
+    "idx": 6,
+    "query": "7k5v__1__1.A__1.C",
+    "target": "5qar__3__1.C__1.H",
+    "ligand": "BIH"
+  },
+  {
+    "idx": 7,
+    "query": "7s3y__1__1.A_1.B__1.C_1.D_1.E_1.F_1.G",
+    "target": "1d0c__1__1.A_1.B__1.I_1.Q",
+    "ligand": "HEM"
+  },
+  {
+    "idx": 8,
+    "query": "7s3z__1__1.A_1.B__1.H_1.I_1.J",
+    "target": "1d0c__1__1.A_1.B__1.I_1.Q",
+    "ligand": "HEM"
+  },
+  {
+    "idx": 9,
+    "query": "7s3x__1__1.A_1.B__1.C_1.D_1.E_1.F",
+    "target": "1d0c__1__1.A_1.B__1.I_1.Q",
+    "ligand": "HEM"
+  },
+  {
+    "idx": 10,
+    "query": "7qaa__1__1.B__1.D",
+    "target": "1dkf__1__1.B__1.D",
+    "ligand": "BMS"
+  },
+  {
+    "idx": 11,
+    "query": "7qan__1__1.A__1.C_1.D",
+    "target": "1akd__1__1.A__1.C_1.D",
+    "ligand": "HEM"
+  },
+  {
+    "idx": 12,
+    "query": "7qa3__1__1.A__1.C",
+    "target": "6yiz__1__1.A_1.B__1.D",
+    "ligand": "A0F"
+  },
+  {
+    "idx": 13,
+    "query": "7lpw__1__1.A_1.B__1.G",
+    "target": "5vz6__1__1.A__1.C",
+    "ligand": "YBA"
+  },
+  {
+    "idx": 14,
+    "query": "7lp0__1__1.A__1.C",
+    "target": "7k6r__1__1.A__1.B",
+    "ligand": "P2L"
+  },
+  {
+    "idx": 15,
+    "query": "7lpk__1__1.A__1.C",
+    "target": "7k6r__1__1.A__1.B",
+    "ligand": "Y9P"
+  },
+  {
+    "idx": 16,
+    "query": "7tnd__1__1.A__1.B_1.C",
+    "target": "1akd__1__1.A__1.C_1.D",
+    "ligand": "HEM"
+  },
+  {
+    "idx": 17,
+    "query": "7x11__1__1.D__1.P",
+    "target": "1gq2__3__1.I__1.OB_1.PB_1.QB",
+    "ligand": "86I"
+  },
+  {
+    "idx": 18,
+    "query": "7x1o__1__1.A__1.C_1.D",
+    "target": "6uyh__1__1.A__1.C_1.D_1.E",
+    "ligand": "HFG"
+  },
+  {
+    "idx": 19,
+    "query": "8x1a__1__1.A__1.B",
+    "target": "4r73__2__1.B__1.I_1.J",
+    "ligand": "G6P"
+  },
+  {
+    "idx": 20,
+    "query": "7dmc__1__1.A__1.B_1.E_1.F",
+    "target": "7d1v__1__1.A__1.B_1.C",
+    "ligand": "H9F"
+  },
+  {
+    "idx": 21,
+    "query": "7dml__1__1.A__1.E",
+    "target": "6zrh__2__1.B__1.G",
+    "ligand": "H9O"
+  },
+  {
+    "idx": 22,
+    "query": "8dml__1__1.B__1.J",
+    "target": "5kew__3__1.F__1.R",
+    "ligand": "JN3"
+  },
+  {
+    "idx": 23,
+    "query": "7dm6__1__1.A_1.B__1.C_1.D",
+    "target": "7dca__1__1.A_1.B__1.C_1.D",
+    "ligand": "H5F"
+  },
+  {
+    "idx": 24,
+    "query": "7lk0__1__1.A_2.A__1.D",
+    "target": "7jx9__1__1.A_2.A__1.D",
+    "ligand": "Y3D"
+  },
+  {
+    "idx": 25,
+    "query": "7qi0__1__1.A__1.C",
+    "target": "3vfe__1__1.A__1.B",
+    "ligand": "C9I"
+  },
+  {
+    "idx": 26,
+    "query": "8qic__1__1.B__1.F_1.J",
+    "target": "3uh0__1__1.A__1.B_1.C",
+    "ligand": "VL0"
+  },
+  {
+    "idx": 27,
+    "query": "7lxr__1__1.A__1.E_1.F",
+    "target": "3zfc__1__1.A__1.B_1.C",
+    "ligand": "ANP"
+  },
+  {
+    "idx": 28,
+    "query": "7x9l__1__1.A__1.C_1.E_1.F",
+    "target": "3a6u__1__1.A__1.B_1.D",
+    "ligand": "8OG"
+  },
+  {
+    "idx": 29,
+    "query": "7x9d__1__1.A__1.E",
+    "target": "4u7p__1__1.A__1.F",
+    "ligand": "HRM"
+  },
+  {
+    "idx": 30,
+    "query": "8ifx__1__1.A__1.C_1.D",
+    "target": "2vwb__1__1.A__1.C",
+    "ligand": "ADP"
+  },
+  {
+    "idx": 31,
+    "query": "7duy__1__1.A__1.B_1.C_1.D",
+    "target": "6kw1__1__1.A_1.B__1.C_1.D_1.H",
+    "ligand": "HLL"
+  },
+  {
+    "idx": 32,
+    "query": "8duk__1__1.A__1.E",
+    "target": "7ndo__1__1.A__1.C",
+    "ligand": "TW6"
+  },
+  {
+    "idx": 33,
+    "query": "8du3__1__1.A__1.B",
+    "target": "5olz__1__1.A__1.B",
+    "ligand": "TKO"
+  },
+  {
+    "idx": 34,
+    "query": "8du8__1__1.A__1.C",
+    "target": "7ndo__1__1.B__1.J",
+    "ligand": "TS7"
+  },
+  {
+    "idx": 35,
+    "query": "8du9__1__1.B__1.D",
+    "target": "7ndo__1__1.B__1.J",
+    "ligand": "TT5"
+  },
+  {
+    "idx": 36,
+    "query": "7dua__1__1.B__1.D",
+    "target": "3vs1__2__1.B__1.H",
+    "ligand": "HJ0"
+  },
+  {
+    "idx": 37,
+    "query": "7dut__1__2.A__2.B_2.C",
+    "target": "2bej__1__2.A__2.B_2.C",
+    "ligand": "ADP"
+  },
+  {
+    "idx": 38,
+    "query": "8dui__1__1.A__1.C",
+    "target": "7ndo__1__1.B__1.J",
+    "ligand": "TVX"
+  },
+  {
+    "idx": 39,
+    "query": "7du9__1__1.A_1.B__1.D",
+    "target": "7ju5__1__1.A__1.C",
+    "ligand": "Q4J"
+  },
+  {
+    "idx": 40,
+    "query": "8dub__1__1.A__1.C",
+    "target": "7ndo__1__1.B__1.J",
+    "ligand": "TTU"
+  },
+  {
+    "idx": 41,
+    "query": "8du6__1__1.B__1.D",
+    "target": "7ndo__1__1.B__1.J",
+    "ligand": "TQF"
+  },
+  {
+    "idx": 42,
+    "query": "8duh__1__1.A__1.C",
+    "target": "7ndo__1__1.B__1.J",
+    "ligand": "TVL"
+  },
+  {
+    "idx": 43,
+    "query": "7qdt__1__1.A__1.B",
+    "target": "1y0x__1__1.A__1.H",
+    "ligand": "T3"
+  },
+  {
+    "idx": 44,
+    "query": "8qdy__1__1.A_2.A__1.B",
+    "target": "7bhv__1__1.A_2.A__1.B_2.B",
+    "ligand": "U74"
+  },
+  {
+    "idx": 45,
+    "query": "8qdz__1__1.A_2.A__2.B",
+    "target": "7kce__1__1.A_2.A__1.B_2.B",
+    "ligand": "U6R"
+  },
+  {
+    "idx": 46,
+    "query": "7yb2__1__1.C__1.L_1.M",
+    "target": "2rhr__1__2.B__2.D_2.E_2.F",
+    "ligand": "EMO"
+  },
+  {
+    "idx": 47,
+    "query": "6x4j__1__1.A_2.A__2.B_2.C_2.D_2.E",
+    "target": "6b3v__1__1.A_2.A__2.B_2.C_2.D_2.F",
+    "ligand": "ANP"
+  },
+  {
+    "idx": 48,
+    "query": "6x4l__1__1.A_2.A__2.B_2.C_2.D_2.E",
+    "target": "6b3v__1__1.A_2.A__2.B_2.C_2.D_2.F",
+    "ligand": "UOS"
+  },
+  {
+    "idx": 49,
+    "query": "7x4u__1__1.A__1.B",
+    "target": "4ogr__3__1.G__1.O",
+    "ligand": "5ID"
+  },
+  {
+    "idx": 50,
+    "query": "7x4t__1__1.A_1.B__1.C_1.D_1.E_1.F_1.G",
+    "target": "6e0n__1__1.A__1.D",
+    "ligand": "2KH"
+  },
+  {
+    "idx": 51,
+    "query": "6x4k__1__1.A_2.A__1.B_1.C_1.D_1.E",
+    "target": "6b3v__1__1.A_2.A__1.B_1.C_1.D_1.F",
+    "ligand": "UOP"
+  },
+  {
+    "idx": 52,
+    "query": "7x4g__1__1.A__1.B_1.C_1.D",
+    "target": "6e0n__1__1.A__1.B_1.C_1.E",
+    "ligand": "UTP"
+  },
+  {
+    "idx": 53,
+    "query": "7vbt__1__1.B__1.D",
+    "target": "6tnd__1__1.A__1.B",
+    "ligand": "5ZH"
+  },
+  {
+    "idx": 54,
+    "query": "7vb6__1__1.A_1.B__1.E_1.G_1.I",
+    "target": "1bto__1__1.A_1.D__1.E_1.G_1.H",
+    "ligand": "NAD"
+  },
+  {
+    "idx": 55,
+    "query": "7vbv__1__1.B__1.N",
+    "target": "7ebg__1__1.A__1.D",
+    "ligand": "67V"
+  },
+  {
+    "idx": 56,
+    "query": "7vb3__1__1.A_1.B__1.R_1.T_1.U",
+    "target": "2jhg__1__1.A_1.B__1.G_1.I_1.J",
+    "ligand": "NAD"
+  },
+  {
+    "idx": 57,
+    "query": "8qq4__1__1.A__1.B_1.I",
+    "target": "7auz__1__1.A__1.B_1.I",
+    "ligand": "WEE"
+  },
+  {
+    "idx": 58,
+    "query": "8qqy__1__1.A__1.B",
+    "target": "6mep__1__1.B__1.I_1.J",
+    "ligand": "WT3"
+  },
+  {
+    "idx": 59,
+    "query": "7qqa__1__1.A_1.B__1.H_1.I",
+    "target": "6n4m__1__1.A_2.A__2.B_2.C",
+    "ligand": "ADP"
+  },
+  {
+    "idx": 60,
+    "query": "8qqg__1__1.A__1.D",
+    "target": "6n0p__1__1.A__1.C",
+    "ligand": "WJ9"
+  },
+  {
+    "idx": 61,
+    "query": "8acm__1__1.A__1.E",
+    "target": "3obg__1__1.A__1.B",
+    "ligand": "SB2"
+  },
+  {
+    "idx": 62,
+    "query": "7yoq__1__1.B__1.D",
+    "target": "5x4k__1__1.A__1.B_1.C_1.E_1.F_1.G",
+    "ligand": "IY0"
+  },
+  {
+    "idx": 63,
+    "query": "7yop__1__1.A_1.B__1.E",
+    "target": "5h5h__1__1.A__1.B",
+    "ligand": "GNP"
+  },
+  {
+    "idx": 64,
+    "query": "8iag__1__3.A__3.C_3.D_3.E_3.G",
+    "target": "1cpo__1__1.A__1.B",
+    "ligand": "HEM"
+  },
+  {
+    "idx": 65,
+    "query": "7fak__1__1.A__1.B",
+    "target": "7ot1__1__1.B__1.H_1.I",
+    "ligand": "1UI"
+  },
+  {
+    "idx": 66,
+    "query": "7fan__1__1.A__1.B_1.C",
+    "target": "7ot1__1__1.B__1.H_1.I",
+    "ligand": "1TI"
+  },
+  {
+    "idx": 67,
+    "query": "7fai__1__1.A__1.E",
+    "target": "6arj__1__1.A_1.B__1.E_1.F_1.H_1.I",
+    "ligand": "XJ3"
+  },
+  {
+    "idx": 68,
+    "query": "7faj__1__1.A__1.E",
+    "target": "6arj__1__1.A_1.B__1.E_1.F_1.H_1.I",
+    "ligand": "XJ4"
+  },
+  {
+    "idx": 69,
+    "query": "7faq__1__1.A__1.B_1.C_1.D_1.E",
+    "target": "5zz2__1__1.A__1.B_1.C_1.D_1.E",
+    "ligand": "2OI"
+  },
+  {
+    "idx": 70,
+    "query": "7far__1__1.A__1.B_1.C_1.D",
+    "target": "6f8w__1__1.B__1.H_1.I_1.K",
+    "ligand": "2VI"
+  },
+  {
+    "idx": 71,
+    "query": "7p1s__1__1.A__1.E",
+    "target": "2xzk__2__1.B__1.J",
+    "ligand": "KFN"
+  },
+  {
+    "idx": 72,
+    "query": "7p1e__1__1.A__1.C_1.G",
+    "target": "1vcu__1__1.A__1.C_1.E",
+    "ligand": "K99"
+  },
+  {
+    "idx": 73,
+    "query": "8p1e__1__1.D_1.E__1.P",
+    "target": "4bfq__1__1.C_1.D__1.K_1.L_1.M",
+    "ligand": "WD2"
+  },
+  {
+    "idx": 74,
+    "query": "8p1p__1__1.A__1.E",
+    "target": "5uqv__1__1.A__1.C",
+    "ligand": "WF0"
+  },
+  {
+    "idx": 75,
+    "query": "7p1o__1__1.A__1.D",
+    "target": "1n1t__1__1.A__1.D",
+    "ligand": "KDM"
+  },
+  {
+    "idx": 76,
+    "query": "7p1f__1__1.A__1.C",
+    "target": "1ms8__2__1.B__1.D",
+    "ligand": "KFN"
+  },
+  {
+    "idx": 77,
+    "query": "7p1u__1__1.A__1.C_1.D",
+    "target": "2xzi__2__1.B__1.I_1.N",
+    "ligand": "KDM"
+  },
+  {
+    "idx": 78,
+    "query": "7p1a__1__1.A__1.B_1.D",
+    "target": "6rg3__1__1.A__1.B_1.C_1.D",
+    "ligand": "4IQ"
+  },
+  {
+    "idx": 79,
+    "query": "8apt__1__1.A_2.A__1.B",
+    "target": "4yq5__1__1.A_2.A__1.B",
+    "ligand": "NN9"
+  },
+  {
+    "idx": 80,
+    "query": "8apw__1__1.A_2.A__2.C",
+    "target": "5zhm__1__1.A_1.B__1.C",
+    "ligand": "NL1"
+  },
+  {
+    "idx": 81,
+    "query": "8apu__1__1.A_2.A__1.B",
+    "target": "4yq5__1__1.A_2.A__1.B",
+    "ligand": "NMV"
+  },
+  {
+    "idx": 82,
+    "query": "8inv__1__1.A__1.B_1.C_1.D",
+    "target": "6o88__2__1.A__1.B_1.C",
+    "ligand": "UDP"
+  },
+  {
+    "idx": 83,
+    "query": "8ino__1__1.A__1.B_1.C_1.D",
+    "target": "6o88__2__2.A__2.B_2.C",
+    "ligand": "Q30"
+  },
+  {
+    "idx": 84,
+    "query": "8ind__1__1.A__1.B_1.C_1.D",
+    "target": "6o88__2__1.A__1.B_1.C",
+    "ligand": "6JI"
+  },
+  {
+    "idx": 85,
+    "query": "8in7__1__1.A__1.B",
+    "target": "6o88__2__2.A__2.B_2.C",
+    "ligand": "UPG"
+  },
+  {
+    "idx": 86,
+    "query": "8ina__1__1.A__1.B_1.C",
+    "target": "6o88__2__1.A__1.B_1.C",
+    "ligand": "UDP"
+  },
+  {
+    "idx": 87,
+    "query": "7qls__1__1.A__1.C_1.D_1.E",
+    "target": "6c76__1__1.A__1.C_1.D",
+    "ligand": "E9I"
+  },
+  {
+    "idx": 88,
+    "query": "8qlr__1__1.B__1.F",
+    "target": "7b30__1__1.A__1.B",
+    "ligand": "VYN"
+  },
+  {
+    "idx": 89,
+    "query": "7yja__1__1.A_1.B__1.E",
+    "target": "1cgk__1__1.A_2.A__1.B",
+    "ligand": "KML"
+  },
+  {
+    "idx": 90,
+    "query": "7yj9__1__1.A_2.A__2.B",
+    "target": "1cgk__1__1.A_2.A__2.B",
+    "ligand": "NAR"
+  },
+  {
+    "idx": 91,
+    "query": "7yjb__1__1.A_2.A__2.B",
+    "target": "1cgk__1__1.A_2.A__2.B",
+    "ligand": "ERD"
+  },
+  {
+    "idx": 92,
+    "query": "7vjt__1__1.A__1.C",
+    "target": "5v41__1__1.A__1.C",
+    "ligand": "7IJ"
+  },
+  {
+    "idx": 93,
+    "query": "7qy9__1__1.A__1.C",
+    "target": "6mrv__1__1.B__1.D",
+    "ligand": "G39"
+  },
+  {
+    "idx": 94,
+    "query": "8qyg__1__1.A_1.B__1.C_1.L",
+    "target": "5j8d__1__1.A_1.B__1.G_1.H",
+    "ligand": "FMN"
+  },
+  {
+    "idx": 95,
+    "query": "8qyr__1__1.A__1.G_1.H_1.I",
+    "target": "5n69__1__1.A__1.E_1.F_1.G",
+    "ligand": "ADP"
+  },
+  {
+    "idx": 96,
+    "query": "8qyu__1__1.A__1.K_1.L",
+    "target": "5n69__1__1.B__1.Y",
+    "ligand": "2OW"
+  },
+  {
+    "idx": 97,
+    "query": "7qyn__1__1.B__1.O",
+    "target": "2xuk__2__1.B__1.D",
+    "ligand": "I1X"
+  },
+  {
+    "idx": 98,
+    "query": "8qyq__1__1.A__1.H",
+    "target": "5n69__1__1.B__1.Y",
+    "ligand": "XB2"
+  },
+  {
+    "idx": 99,
+    "query": "8qyw__1__1.A_2.A__1.C_1.E",
+    "target": "1nrg__1__1.A_2.A__1.C_1.D",
+    "ligand": "FMN"
+  },
+  {
+    "idx": 100,
+    "query": "8akg__1__1.A__1.F_1.O",
+    "target": "6xvg__2__1.B__1.L_1.O",
+    "ligand": "I7B"
+  }
+]

@@ -1,0 +1,33 @@
+HETATM    1  CAA HRM 1   1     -65.883  77.045   0.122  1.00 65.62      1.E  C  
+HETATM    2  CAB HRM 1   1     -71.451  74.098  -5.019  1.00 47.05      1.E  C  
+HETATM    3  CAC HRM 1   1     -73.695  76.687  -3.600  1.00 63.32      1.E  C  
+HETATM    4  CAD HRM 1   1     -69.216  77.747   0.522  1.00104.00      1.E  C  
+HETATM    5  CAE HRM 1   1     -72.943  77.196  -2.539  1.00 67.31      1.E  C  
+HETATM    6  CAF HRM 1   1     -70.400  77.783  -0.216  1.00 81.29      1.E  C  
+HETATM    7  CAG HRM 1   1     -68.374  75.984  -0.889  1.00 71.17      1.E  C  
+HETATM    8  CAK HRM 1   1     -68.204  76.844   0.182  1.00 85.31      1.E  C  
+HETATM    9  CAL HRM 1   1     -72.019  75.209  -4.149  1.00 58.26      1.E  C  
+HETATM   10  CAM HRM 1   1     -69.573  76.020  -1.639  1.00 84.28      1.E  C  
+HETATM   11  CAN HRM 1   1     -70.575  76.904  -1.311  1.00 71.88      1.E  C  
+HETATM   12  CAO HRM 1   1     -71.652  76.679  -2.267  1.00 66.65      1.E  C  
+HETATM   13  CAP HRM 1   1     -71.208  75.676  -3.094  1.00 70.78      1.E  C  
+HETATM   14  NAH HRM 1   1     -73.220  75.713  -4.375  1.00 51.68      1.E  N  
+HETATM   15  NAI HRM 1   1     -69.970  75.293  -2.711  1.00 70.75      1.E  N  
+HETATM   16  OAJ HRM 1   1     -67.012  76.802   0.909  1.00 91.51      1.E  O  
+CONECT    1   16
+CONECT    2    9
+CONECT    3    5   14
+CONECT    4    8    6
+CONECT    5    3   12
+CONECT    6    4   11
+CONECT    7    8   10
+CONECT    8    4    7   16
+CONECT    9    2   13   14
+CONECT   10    7   11   15
+CONECT   11   10    6   12
+CONECT   12    5   11   13
+CONECT   13    9   12   15
+CONECT   14    9    3
+CONECT   15   13   10
+CONECT   16    8    1
+END

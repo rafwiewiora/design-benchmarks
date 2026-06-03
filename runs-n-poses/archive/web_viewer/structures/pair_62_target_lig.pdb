@@ -1,0 +1,321 @@
+CRYST1   58.426   66.172   59.929  90.00 112.22  90.00 P 1 21 1      1
+HETATM    1  N   MSE A   1      74.804  13.672 132.364  1.00 21.78           N  
+ANISOU    1  N   MSE A   1     2731   1956   3590    526   -362   -764       N  
+HETATM    2  CA  MSE A   1      75.743  13.109 133.324  1.00 23.35           C  
+ANISOU    2  CA  MSE A   1     2912   2211   3748    463   -330   -808       C  
+HETATM    3  C   MSE A   1      76.630  14.142 134.002  1.00 23.66           C  
+ANISOU    3  C   MSE A   1     2965   2163   3861    440   -381   -850       C  
+HETATM    4  O   MSE A   1      77.171  15.042 133.357  1.00 26.58           O  
+ANISOU    4  O   MSE A   1     3378   2388   4336    413   -418   -781       O  
+HETATM    5  CB  MSE A   1      76.637  12.072 132.647  1.00 22.26           C  
+ANISOU    5  CB  MSE A   1     2800   2062   3595    373   -277   -707       C  
+HETATM    6  CG  MSE A   1      75.975  10.740 132.396  1.00 23.99           C  
+ANISOU    6  CG  MSE A   1     2992   2417   3708    370   -221   -685       C  
+HETATM    7  CE  MSE A   1      77.863   9.395 134.231  1.00 18.07           C  
+ANISOU    7  CE  MSE A   1     2211   1789   2867    245   -166   -741       C  
+HETATM    8 SE   MSE A   1      77.297   9.322 132.368  0.55 19.01          SE  
+ANISOU    8 SE   MSE A   1     2372   1848   3004    244   -151   -596      SE  
+HETATM    9  N   MSE A 166      73.074  -2.327 122.907  1.00 13.52           N  
+ANISOU    9  N   MSE A 166     1623   1825   1688   -108    174    -67       N  
+HETATM   10  CA  MSE A 166      72.267  -1.436 122.072  1.00 15.42           C  
+ANISOU   10  CA  MSE A 166     1832   2079   1950    -61    174    -83       C  
+HETATM   11  C   MSE A 166      72.230  -0.006 122.606  1.00 15.65           C  
+ANISOU   11  C   MSE A 166     1827   2114   2006     23    170   -148       C  
+HETATM   12  O   MSE A 166      71.200   0.665 122.547  1.00 14.30           O  
+ANISOU   12  O   MSE A 166     1606   2008   1821     73    162   -181       O  
+HETATM   13  CB  MSE A 166      70.844  -1.986 121.921  1.00 17.31           C  
+ANISOU   13  CB  MSE A 166     2022   2428   2128   -103    174    -61       C  
+HETATM   14  CG  MSE A 166      70.800  -3.373 121.305  1.00 25.22           C  
+ANISOU   14  CG  MSE A 166     3073   3405   3104   -190    159      3       C  
+HETATM   15  CE  MSE A 166      67.999  -2.402 121.443  1.00 38.04           C  
+ANISOU   15  CE  MSE A 166     4513   5296   4644   -155    169    -38       C  
+HETATM   16 SE   MSE A 166      69.000  -3.925 120.792  0.68 35.41          SE  
+ANISOU   16 SE   MSE A 166     4303   4824   4325   -256    148     40      SE  
+HETATM   17  N   MSE A 176      78.852   9.123 128.031  1.00 13.37           N  
+ANISOU   17  N   MSE A 176     1820   1216   2045    329   -192   -553       N  
+HETATM   18  CA  MSE A 176      80.273   8.879 128.203  1.00 13.06           C  
+ANISOU   18  CA  MSE A 176     1791   1142   2029    239   -182   -510       C  
+HETATM   19  C   MSE A 176      80.796   7.807 127.259  1.00 12.27           C  
+ANISOU   19  C   MSE A 176     1662   1071   1929    153   -113   -419       C  
+HETATM   20  O   MSE A 176      82.004   7.596 127.179  1.00 13.11           O  
+ANISOU   20  O   MSE A 176     1768   1161   2053     82   -105   -380       O  
+HETATM   21  CB  MSE A 176      80.575   8.518 129.657  1.00 13.19           C  
+ANISOU   21  CB  MSE A 176     1775   1227   2008    261   -168   -565       C  
+HETATM   22  CG  MSE A 176      80.346   9.701 130.583  1.00 18.06           C  
+ANISOU   22  CG  MSE A 176     2432   1802   2629    345   -249   -662       C  
+HETATM   23  CE  MSE A 176      82.841   9.442 132.167  1.00 19.60           C  
+ANISOU   23  CE  MSE A 176     2630   1980   2838    235   -261   -659       C  
+HETATM   24 SE   MSE A 176      80.909   9.454 132.423  0.56 18.29          SE  
+ANISOU   24 SE   MSE A 176     2433   1907   2610    367   -246   -734      SE  
+HETATM   25  N   MSE A 209      72.823 -10.024 105.267  1.00 12.44           N  
+ANISOU   25  N   MSE A 209     2106   1286   1336    -63   -114     74       N  
+HETATM   26  CA  MSE A 209      72.776  -8.803 106.060  1.00 12.28           C  
+ANISOU   26  CA  MSE A 209     2002   1300   1366    -85    -50    104       C  
+HETATM   27  C   MSE A 209      71.369  -8.205 106.000  1.00 13.40           C  
+ANISOU   27  C   MSE A 209     2103   1465   1523   -142    -49    148       C  
+HETATM   28  O   MSE A 209      70.811  -7.805 107.023  1.00 15.89           O  
+ANISOU   28  O   MSE A 209     2375   1796   1866   -178    -37    166       O  
+HETATM   29  CB  MSE A 209      73.816  -7.798 105.569  1.00 11.26           C  
+ANISOU   29  CB  MSE A 209     1822   1214   1242    -37     12     97       C  
+HETATM   30  CG  MSE A 209      73.959  -6.571 106.443  1.00 17.59           C  
+ANISOU   30  CG  MSE A 209     2558   2030   2096    -54     61    120       C  
+HETATM   31  CE  MSE A 209      75.463  -4.125 107.232  1.00 24.69           C  
+ANISOU   31  CE  MSE A 209     3354   2961   3064    -52    149    143       C  
+HETATM   32 SE   MSE A 209      75.321  -5.365 105.737  0.64 23.12          SE  
+ANISOU   32 SE   MSE A 209     3207   2783   2793    -26    121    127      SE  
+HETATM   33  N  AMSE A 262      62.386   1.801 102.375  0.71 15.99           N  
+ANISOU   33  N  AMSE A 262     2070   2026   1978    131   -230    269       N  
+HETATM   34  N  BMSE A 262      62.404   1.781 102.379  0.29 15.48           N  
+ANISOU   34  N  BMSE A 262     2007   1962   1914    129   -228    269       N  
+HETATM   35  CA AMSE A 262      61.635   1.851 103.625  0.71 15.01           C  
+ANISOU   35  CA AMSE A 262     1856   1988   1859    168   -228    214       C  
+HETATM   36  CA BMSE A 262      61.696   1.913 103.651  0.29 15.14           C  
+ANISOU   36  CA BMSE A 262     1875   1998   1878    171   -227    214       C  
+HETATM   37  C  AMSE A 262      60.526   2.902 103.582  0.71 15.86           C  
+ANISOU   37  C  AMSE A 262     1917   2136   1972    272   -293    178       C  
+HETATM   38  C  BMSE A 262      60.526   2.878 103.534  0.29 15.69           C  
+ANISOU   38  C  BMSE A 262     1897   2113   1949    270   -293    180       C  
+HETATM   39  O  AMSE A 262      59.434   2.681 104.105  0.71 15.70           O  
+ANISOU   39  O  AMSE A 262     1797   2243   1924    298   -302    137       O  
+HETATM   40  O  BMSE A 262      59.410   2.580 103.960  0.29 15.48           O  
+ANISOU   40  O  BMSE A 262     1772   2215   1892    289   -302    144       O  
+HETATM   41  CB AMSE A 262      62.579   2.121 104.795  0.71 14.70           C  
+ANISOU   41  CB AMSE A 262     1824   1907   1853    174   -191    190       C  
+HETATM   42  CB BMSE A 262      62.647   2.403 104.750  0.29 14.71           C  
+ANISOU   42  CB BMSE A 262     1835   1891   1863    189   -199    190       C  
+HETATM   43  CG AMSE A 262      63.586   1.010 105.006  0.71 15.55           C  
+ANISOU   43  CG AMSE A 262     1964   1994   1952     86   -132    213       C  
+HETATM   44  CG BMSE A 262      63.818   1.484 105.042  0.29 15.76           C  
+ANISOU   44  CG BMSE A 262     2004   1991   1995    108   -138    211       C  
+HETATM   45  CE AMSE A 262      63.579   1.221 107.944  0.71 15.84           C  
+ANISOU   45  CE AMSE A 262     1888   2123   2007    124    -89    122       C  
+HETATM   46  CE BMSE A 262      64.340   0.575 107.800  0.29 15.98           C  
+ANISOU   46  CE BMSE A 262     1949   2099   2024     68    -62    149       C  
+HETATM   47 SE  AMSE A 262      64.818   1.391 106.446  0.40 17.13          SE  
+ANISOU   47 SE  AMSE A 262     2172   2144   2193     95    -91    184      SE  
+HETATM   48 SE  BMSE A 262      63.368   0.004 106.210  0.22 15.73          SE  
+ANISOU   48 SE  BMSE A 262     1926   2099   1953     37    -97    189      SE  
+HETATM   49  N   MSE A 330      79.894 -21.036 116.660  1.00 17.64           N  
+ANISOU   49  N   MSE A 330     2155   1866   2679    158    189   -826       N  
+HETATM   50  CA  MSE A 330      78.669 -20.933 117.451  1.00 16.70           C  
+ANISOU   50  CA  MSE A 330     2099   1707   2541    153    173   -741       C  
+HETATM   51  C   MSE A 330      77.684 -19.892 116.927  1.00 17.61           C  
+ANISOU   51  C   MSE A 330     2233   1942   2517    101    159   -727       C  
+HETATM   52  O   MSE A 330      76.542 -19.832 117.383  1.00 17.98           O  
+ANISOU   52  O   MSE A 330     2317   1968   2545     86    153   -682       O  
+HETATM   53  CB  MSE A 330      79.008 -20.597 118.903  1.00 15.50           C  
+ANISOU   53  CB  MSE A 330     2002   1490   2398    212    126   -602       C  
+HETATM   54  CG  MSE A 330      80.043 -21.504 119.511  1.00 12.95           C  
+ANISOU   54  CG  MSE A 330     1657   1061   2202    276    128   -586       C  
+HETATM   55  CE  MSE A 330      81.935 -22.300 121.566  1.00 20.28           C  
+ANISOU   55  CE  MSE A 330     2581   1845   3279    428     68   -420       C  
+HETATM   56 SE   MSE A 330      80.550 -20.964 121.311  0.51 14.06          SE  
+ANISOU   56 SE   MSE A 330     1854   1173   2315    349     58   -412      SE  
+HETATM   57  N   MSE A 379      61.312  -8.358 118.569  1.00 14.23           N  
+ANISOU   57  N   MSE A 379     1824   2025   1557     12    -81    -35       N  
+HETATM   58  CA  MSE A 379      60.958  -8.670 117.189  1.00 14.92           C  
+ANISOU   58  CA  MSE A 379     1850   2240   1580     -7   -101    -48       C  
+HETATM   59  C   MSE A 379      59.460  -8.539 116.938  1.00 13.03           C  
+ANISOU   59  C   MSE A 379     1549   2064   1337    -10   -116    -52       C  
+HETATM   60  O   MSE A 379      59.049  -8.211 115.831  1.00 15.32           O  
+ANISOU   60  O   MSE A 379     1773   2475   1571     -7   -148    -21       O  
+HETATM   61  CB  MSE A 379      61.441 -10.073 116.812  1.00 17.12           C  
+ANISOU   61  CB  MSE A 379     2137   2538   1830    -48    -80   -144       C  
+HETATM   62  CG  MSE A 379      62.960 -10.182 116.730  1.00 18.49           C  
+ANISOU   62  CG  MSE A 379     2349   2680   1996    -43    -73   -140       C  
+HETATM   63  CE  MSE A 379      62.580 -13.100 116.996  1.00 19.84           C  
+ANISOU   63  CE  MSE A 379     2527   2788   2224   -116     -6   -346       C  
+HETATM   64 SE   MSE A 379      63.599 -11.844 115.930  0.70 24.16          SE  
+ANISOU   64 SE   MSE A 379     3052   3439   2690    -89    -46   -267      SE  
+TER   
+HETATM   65  P   C5P A 504      66.234 -10.374 130.288  1.00 35.06           P  
+HETATM   66  O1P C5P A 504      64.980 -10.259 129.463  1.00 37.34           O  
+HETATM   67  O2P C5P A 504      67.495 -10.176 129.480  1.00 38.71           O1-
+HETATM   68  O3P C5P A 504      66.260 -11.543 131.244  1.00 26.67           O  
+HETATM   69  C5' C5P A 504      66.384  -7.788 130.711  1.00 27.44           C  
+HETATM   70  O5' C5P A 504      66.175  -9.095 131.238  1.00 30.01           O  
+HETATM   71  C4' C5P A 504      67.158  -6.910 131.665  1.00 26.92           C  
+HETATM   72  O4' C5P A 504      66.536  -6.942 132.980  1.00 23.00           O  
+HETATM   73  C3' C5P A 504      68.629  -7.292 131.863  1.00 29.22           C  
+HETATM   74  O3' C5P A 504      69.456  -6.121 131.788  1.00 31.07           O  
+HETATM   75  C2' C5P A 504      68.651  -7.906 133.270  1.00 29.80           C  
+HETATM   76  O2' C5P A 504      69.875  -7.770 133.960  1.00 35.82           O  
+HETATM   77  C1' C5P A 504      67.519  -7.154 133.969  1.00 24.55           C  
+HETATM   78  N1  C5P A 504      66.893  -7.893 135.081  1.00 27.19           N  
+HETATM   79  C2  C5P A 504      66.962  -7.405 136.409  1.00 27.93           C  
+HETATM   80  O2  C5P A 504      67.563  -6.338 136.660  1.00 30.34           O  
+HETATM   81  N3  C5P A 504      66.380  -8.084 137.422  1.00 25.46           N  
+HETATM   82  C4  C5P A 504      65.722  -9.239 137.183  1.00 25.98           C  
+HETATM   83  N4  C5P A 504      65.144  -9.916 138.208  1.00 27.01           N  
+HETATM   84  C5  C5P A 504      65.640  -9.732 135.886  1.00 24.75           C  
+HETATM   85  C6  C5P A 504      66.237  -9.036 134.839  1.00 25.39           C  
+HETATM   86  P   C5P A 505      71.230  -5.334 129.983  1.00 18.69           P  
+HETATM   87  O1P C5P A 505      72.044  -6.593 129.879  1.00 14.95           O  
+HETATM   88  O2P C5P A 505      72.056  -4.121 130.344  1.00 16.78           O  
+HETATM   89  O3P C5P A 505      69.949  -5.514 130.791  1.00 25.16           O  
+HETATM   90  C5' C5P A 505      70.104  -3.978 128.035  1.00 23.52           C  
+HETATM   91  O5' C5P A 505      70.824  -5.127 128.460  1.00 24.68           O  
+HETATM   92  C4' C5P A 505      68.809  -4.390 127.387  1.00 18.99           C  
+HETATM   93  O4' C5P A 505      68.091  -3.217 126.924  1.00 18.37           O  
+HETATM   94  C3' C5P A 505      68.951  -5.314 126.176  1.00 18.07           C  
+HETATM   95  O3' C5P A 505      67.911  -6.290 126.214  1.00 21.36           O  
+HETATM   96  C2' C5P A 505      68.722  -4.368 124.998  1.00 19.49           C  
+HETATM   97  O2' C5P A 505      68.246  -4.992 123.825  1.00 24.01           O  
+HETATM   98  C1' C5P A 505      67.691  -3.416 125.587  1.00 18.20           C  
+HETATM   99  N1  C5P A 505      67.603  -2.105 124.934  1.00 18.93           N  
+HETATM  100  C2  C5P A 505      66.423  -1.783 124.235  1.00 18.18           C  
+HETATM  101  O2  C5P A 505      65.508  -2.629 124.156  1.00 21.23           O  
+HETATM  102  N3  C5P A 505      66.294  -0.583 123.634  1.00 15.60           N  
+HETATM  103  C4  C5P A 505      67.294   0.320 123.717  1.00 19.67           C  
+HETATM  104  N4  C5P A 505      67.161   1.525 123.116  1.00 21.90           N  
+HETATM  105  C5  C5P A 505      68.458   0.018 124.417  1.00 19.34           C  
+HETATM  106  C6  C5P A 505      68.595  -1.219 125.034  1.00 15.61           C  
+HETATM  107  P   C5P A 506      69.215  -8.396 123.746  1.00 63.98           P  
+HETATM  108  O1P C5P A 506      67.733  -8.108 123.785  1.00 62.77           O  
+HETATM  109  O2P C5P A 506      69.655  -9.514 124.662  1.00 64.05           O1-
+HETATM  110  O3P C5P A 506      70.096  -7.170 123.791  1.00 65.04           O  
+HETATM  111  C5' C5P A 506      70.773  -9.421 121.911  1.00 63.37           C  
+HETATM  112  O5' C5P A 506      69.479  -8.974 122.286  1.00 63.26           O  
+HETATM  113  C4' C5P A 506      70.838  -9.798 120.452  1.00 64.63           C  
+HETATM  114  O4' C5P A 506      69.524 -10.170 119.974  1.00 64.16           O  
+HETATM  115  C3' C5P A 506      71.265  -8.703 119.492  1.00 64.78           C  
+HETATM  116  O3' C5P A 506      72.664  -8.475 119.497  1.00 65.05           O  
+HETATM  117  C2' C5P A 506      70.728  -9.208 118.156  1.00 63.43           C  
+HETATM  118  O2' C5P A 506      71.599 -10.182 117.600  1.00 63.41           O  
+HETATM  119  C1' C5P A 506      69.435  -9.910 118.588  1.00 61.66           C  
+HETATM  120  N1  C5P A 506      68.229  -9.092 118.320  1.00 57.78           N  
+HETATM  121  C2  C5P A 506      67.765  -8.947 116.995  1.00 57.52           C  
+HETATM  122  O2  C5P A 506      68.373  -9.500 116.052  1.00 59.98           O  
+HETATM  123  N3  C5P A 506      66.663  -8.208 116.740  1.00 53.19           N  
+HETATM  124  C4  C5P A 506      65.993  -7.605 117.746  1.00 48.83           C  
+HETATM  125  N4  C5P A 506      64.890  -6.867 117.472  1.00 42.62           N  
+HETATM  126  C5  C5P A 506      66.437  -7.743 119.057  1.00 50.48           C  
+HETATM  127  C6  C5P A 506      67.569  -8.505 119.326  1.00 54.12           C  
+CONECT    1    2
+CONECT    2    1    3    5
+CONECT    3    2    4
+CONECT    4    3
+CONECT    5    2    6
+CONECT    6    5    8
+CONECT    7    8
+CONECT    8    6    7
+CONECT    9   10
+CONECT   10    9   11   13
+CONECT   11   10   12
+CONECT   12   11
+CONECT   13   10   14
+CONECT   14   13   16
+CONECT   15   16
+CONECT   16   14   15
+CONECT   17   18
+CONECT   18   17   19   21
+CONECT   19   18   20
+CONECT   20   19
+CONECT   21   18   22
+CONECT   22   21   24
+CONECT   23   24
+CONECT   24   22   23
+CONECT   25   26
+CONECT   26   25   27   29
+CONECT   27   26   28
+CONECT   28   27
+CONECT   29   26   30
+CONECT   30   29   32
+CONECT   31   32
+CONECT   32   30   31
+CONECT   33   35
+CONECT   34   36
+CONECT   35   33   37   41
+CONECT   36   34   38   42
+CONECT   37   35   39
+CONECT   38   36   40
+CONECT   39   37
+CONECT   40   38
+CONECT   41   35   43
+CONECT   42   36   44
+CONECT   43   41   47
+CONECT   44   42   48
+CONECT   45   47
+CONECT   46   48
+CONECT   47   43   45
+CONECT   48   44   46
+CONECT   49   50
+CONECT   50   49   51   53
+CONECT   51   50   52
+CONECT   52   51
+CONECT   53   50   54
+CONECT   54   53   56
+CONECT   55   56
+CONECT   56   54   55
+CONECT   57   58
+CONECT   58   57   59   61
+CONECT   59   58   60
+CONECT   60   59
+CONECT   61   58   62
+CONECT   62   61   64
+CONECT   63   64
+CONECT   64   62   63
+CONECT   65   66   67   70   68
+CONECT   66   65
+CONECT   67   65
+CONECT   68   65
+CONECT   69   71   70
+CONECT   70   65   69
+CONECT   71   69   72   73
+CONECT   72   71   77
+CONECT   73   71   74   75
+CONECT   74   73
+CONECT   75   73   76   77
+CONECT   76   75
+CONECT   77   72   75   78
+CONECT   78   77   79   85
+CONECT   79   78   80   81
+CONECT   80   79
+CONECT   81   79   82
+CONECT   82   81   83   84
+CONECT   83   82
+CONECT   84   82   85
+CONECT   85   78   84
+CONECT   86   87   88   91   89
+CONECT   87   86
+CONECT   88   86
+CONECT   89   86
+CONECT   90   92   91
+CONECT   91   86   90
+CONECT   92   90   93   94
+CONECT   93   92   98
+CONECT   94   92   95   96
+CONECT   95   94
+CONECT   96   94   97   98
+CONECT   97   96
+CONECT   98   93   96   99
+CONECT   99   98  100  106
+CONECT  100   99  101  102
+CONECT  101  100
+CONECT  102  100  103
+CONECT  103  102  104  105
+CONECT  104  103
+CONECT  105  103  106
+CONECT  106   99  105
+CONECT  107  108  109  112  110
+CONECT  108  107
+CONECT  109  107
+CONECT  110  107
+CONECT  111  113  112
+CONECT  112  107  111
+CONECT  113  111  114  115
+CONECT  114  113  119
+CONECT  115  113  116  117
+CONECT  116  115
+CONECT  117  115  118  119
+CONECT  118  117
+CONECT  119  114  117  120
+CONECT  120  119  121  127
+CONECT  121  120  122  123
+CONECT  122  121
+CONECT  123  121  124
+CONECT  124  123  125  126
+CONECT  125  124
+CONECT  126  124  127
+CONECT  127  120  126
+END

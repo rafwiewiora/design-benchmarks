@@ -1,0 +1,31 @@
+HETATM    1  C01 HLL 1   1     -34.752   7.782   7.783  1.00 25.10      1.D  C  
+HETATM    2  C02 HLL 1   1     -35.730   6.918   8.259  1.00 27.68      1.D  C  
+HETATM    3  N03 HLL 1   1     -35.881   5.948   7.368  1.00 29.01      1.D  N  
+HETATM    4  C04 HLL 1   1     -35.031   6.167   6.372  1.00 23.90      1.D  C  
+HETATM    5  N05 HLL 1   1     -34.345   7.273   6.632  1.00 28.25      1.D  N  
+HETATM    6  C06 HLL 1   1     -34.830   5.322   5.115  1.00 27.86      1.D  C  
+HETATM    7  O07 HLL 1   1     -35.598   4.361   4.825  1.00 29.99      1.D  O  
+HETATM    8  O08 HLL 1   1     -33.861   5.596   4.355  1.00 29.83      1.D  O  
+HETATM    9  C09 HLL 1   1     -36.825   4.850   7.517  1.00 27.82      1.D  C  
+HETATM   10  C10 HLL 1   1     -36.367   4.026   8.711  1.00 27.14      1.D  C  
+HETATM   11  N11 HLL 1   1     -35.117   3.413   8.337  1.00 27.34      1.D  N  
+HETATM   12  C12 HLL 1   1     -33.900   3.896   8.541  1.00 26.13      1.D  C  
+HETATM   13  C13 HLL 1   1     -32.974   3.001   8.018  1.00 23.52      1.D  C  
+HETATM   14  N14 HLL 1   1     -33.653   1.991   7.508  1.00 29.09      1.D  N  
+HETATM   15  N15 HLL 1   1     -34.985   2.230   7.685  1.00 25.45      1.D  N  
+CONECT    1    2    5
+CONECT    2    1    3
+CONECT    3    2    4    9
+CONECT    4    3    5    6
+CONECT    5    1    4
+CONECT    6    4    7    8
+CONECT    7    6
+CONECT    8    6
+CONECT    9    3   10
+CONECT   10    9   11
+CONECT   11   10   12   15
+CONECT   12   11   13
+CONECT   13   12   14
+CONECT   14   13   15
+CONECT   15   11   14
+END

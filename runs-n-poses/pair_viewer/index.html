@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Tversky Pair Viewer — Protein-Aligned Ligand Overlays</title>
+<script src="https://3Dmol.org/build/3Dmol-min.js"></script>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,sans-serif;
+        background:#111827; color:#e5e7eb; }
+#header { padding:10px 16px; background:#1f2937;
+           display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+#header h1 { font-size:15px; font-weight:700; white-space:nowrap; color:#60a5fa; }
+#nav { display:flex; align-items:center; gap:8px; }
+#nav button { background:#374151; color:#e5e7eb; border:1px solid #4b5563;
+               padding:5px 14px; border-radius:4px; cursor:pointer; font-size:13px; }
+#nav button:hover { background:#4b5563; }
+#nav button:disabled { opacity:.3; }
+#counter { font-size:14px; color:#9ca3af; font-weight:600; min-width:80px; text-align:center; }
+#info { font-size:12px; color:#9ca3af; flex:1; min-width:300px; }
+.lbl { color:#60a5fa; font-weight:600; }
+.val { color:#d1d5db; font-family:monospace; font-size:11px; }
+.succ { color:#34d399; font-weight:700; }
+.fail { color:#f87171; font-weight:700; }
+#metrics { display:flex; gap:12px; font-size:13px; font-weight:600;
+            padding:6px 16px; background:#1f2937; border-top:1px solid #374151; flex-wrap:wrap;
+            align-items:center; }
+.metric { padding:3px 10px; border-radius:12px; }
+.metric-tversky { background:#1e3a5f; color:#60a5fa; }
+.metric-paper { background:#3b2f1f; color:#fbbf24; }
+.metric-rmsd { background:#1a3a2a; color:#34d399; }
+.metric-lddt { background:#3b1f4a; color:#c084fc; }
+.metric-align { background:#2d2020; color:#f9a8a8; }
+.metric-status { font-size:14px; }
+#viewer-wrap { width:100vw; height:calc(100vh - 140px); position:relative; }
+#viewer { width:100%; height:100%; }
+#legend { position:absolute; bottom:10px; left:10px; background:rgba(0,0,0,.75);
+           padding:8px 12px; border-radius:6px; font-size:12px; z-index:10; }
+.leg-row { display:flex; align-items:center; gap:6px; margin:2px 0; }
+.leg-sw { width:18px; height:3px; border-radius:1px; display:inline-block; }
+#loading { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
+            font-size:16px; color:#6b7280; z-index:20; }
+#jump { width:60px; text-align:center; background:#374151; color:#e5e7eb;
+         border:1px solid #4b5563; border-radius:4px; font-size:13px; padding:4px; }
+#controls { position:absolute; top:10px; right:10px; background:rgba(0,0,0,.75);
+            padding:8px 12px; border-radius:6px; font-size:12px; z-index:10; }
+#controls label { display:block; margin:3px 0; cursor:pointer; }
+#controls input[type=checkbox] { margin-right:6px; }
+#filter { display:flex; gap:4px; }
+.fbtn { background:#374151; color:#9ca3af; border:1px solid #4b5563;
+        padding:4px 12px; border-radius:4px; cursor:pointer; font-size:12px; font-weight:600; }
+.fbtn:hover { background:#4b5563; }
+.fbtn.active { background:#1e3a5f; color:#60a5fa; border-color:#60a5fa; }
+.fbtn[data-f="improved"].active { background:#1a3a1a; color:#4ade80; border-color:#4ade80; }
+#sliders { display:flex; gap:20px; padding:6px 16px; background:#1f2937;
+           border-top:1px solid #374151; align-items:center; flex-wrap:wrap; font-size:12px; }
+.slider-group { display:flex; align-items:center; gap:6px; }
+.slider-group label { color:#9ca3af; font-weight:600; white-space:nowrap; }
+.slider-group input[type=range] { width:160px; accent-color:#60a5fa; cursor:pointer; }
+.slider-val { color:#e5e7eb; font-family:monospace; font-size:11px; min-width:60px; }
+.slider-paper input[type=range] { accent-color:#fbbf24; }
+.slider-tversky input[type=range] { accent-color:#60a5fa; }
+#target-toggle { display:flex; gap:4px; }
+.ttbtn { background:#374151; color:#9ca3af; border:1px solid #4b5563;
+         padding:4px 10px; border-radius:4px; cursor:pointer; font-size:11px; font-weight:600; }
+.ttbtn:hover { background:#4b5563; }
+.ttbtn.active { background:#1e3a5f; color:#60a5fa; border-color:#60a5fa; }
+.ttbtn[data-t="alt"].active { background:#1a3a1a; color:#4ade80; border-color:#4ade80; }
+.ttbtn:disabled { opacity:.3; cursor:default; }
+</style>
+</head>
+<body>
+<div id="header">
+  <h1>Ligand Tversky Viewer</h1>
+  <div id="nav">
+    <button id="bp" onclick="go(-1)">&larr;</button>
+    <input id="jump" type="number" min="1" value="1" onchange="goTo(this.value-1)">
+    <span id="counter"></span>
+    <button id="bn" onclick="go(1)">&rarr;</button>
+  </div>
+  <div id="filter">
+    <button class="fbtn active" data-f="all" onclick="setFilter('all')">All</button>
+    <button class="fbtn" data-f="success" onclick="setFilter('success')">Success</button>
+    <button class="fbtn" data-f="fail" onclick="setFilter('fail')">Fail</button>
+    <button class="fbtn" data-f="improved" onclick="setFilter('improved')">Alt improved</button>
+  </div>
+  <div id="target-toggle">
+    <button class="ttbtn active" data-t="paper" onclick="setTarget('paper')">Paper target</button>
+    <button class="ttbtn" data-t="alt" id="btn-alt" onclick="setTarget('alt')" disabled>Best Tversky target</button>
+  </div>
+  <div id="info">
+    <span class="lbl">Q:</span> <span class="val" id="iq"></span> &nbsp;
+    <span class="lbl">T:</span> <span class="val" id="it"></span>
+  </div>
+</div>
+<div id="metrics">
+  <span class="metric metric-paper" id="m-ps">Paper score: —</span>
+  <span class="metric metric-tversky" id="m-tv">Tversky: —</span>
+  <span class="metric metric-align" id="m-ar">Align RMSD: —</span>
+  <span class="metric metric-rmsd" id="m-rm">Pred RMSD: —</span>
+  <span class="metric metric-lddt" id="m-ld">LDDT-PLI: —</span>
+  <span class="metric metric-status" id="m-st"></span>
+</div>
+<div id="sliders">
+  <div class="slider-group slider-paper">
+    <label>Paper score:</label>
+    <input type="range" id="sl-ps-lo" min="0" max="100" value="0" oninput="onSlider()">
+    <span>-</span>
+    <input type="range" id="sl-ps-hi" min="0" max="100" value="100" oninput="onSlider()">
+    <span class="slider-val" id="sl-ps-val">0 - 100</span>
+  </div>
+  <div class="slider-group slider-tversky">
+    <label>Tversky:</label>
+    <input type="range" id="sl-tv-lo" min="0" max="100" value="0" oninput="onSlider()">
+    <span>-</span>
+    <input type="range" id="sl-tv-hi" min="0" max="100" value="100" oninput="onSlider()">
+    <span class="slider-val" id="sl-tv-val">0 - 100</span>
+  </div>
+</div>
+<div id="viewer-wrap">
+  <div id="loading">Loading…</div>
+  <div id="viewer"></div>
+  <div id="legend">
+    <div class="leg-row"><span class="leg-sw" style="background:#06b6d4"></span> Query ligand</div>
+    <div class="leg-row"><span class="leg-sw" style="background:#f59e0b"></span> Target ligand (training)</div>
+    <div class="leg-row"><span class="leg-sw" style="background:rgba(96,165,250,0.4);height:6px"></span> Query protein (binding site)</div>
+    <div class="leg-row"><span class="leg-sw" style="background:rgba(200,200,200,0.4);height:6px"></span> Target protein (binding site)</div>
+    <div class="leg-row"><span class="leg-sw" style="background:#e879f9"></span> AF3 predicted ligand</div>
+  </div>
+  <div id="controls">
+    <label><input type="checkbox" id="chk-qp" checked onchange="restyle()"> Query protein</label>
+    <label><input type="checkbox" id="chk-tp" checked onchange="restyle()"> Target protein</label>
+    <label><input type="checkbox" id="chk-ql" checked onchange="restyle()"> Query ligand (xtal)</label>
+    <label><input type="checkbox" id="chk-tl" checked onchange="restyle()"> Target ligand (training)</label>
+    <label><input type="checkbox" id="chk-af3" checked onchange="restyle()"> AF3 prediction</label>
+  </div>
+</div>
+<script>
+let P=[],F=[],ci=0,V=null,M={},filter='all',targetMode='paper';
+async function init(){
+  P=await(await fetch('pairs.json')).json();
+  applyFilter();
+  V=$3Dmol.createViewer('viewer',{backgroundColor:'0x111827',antialias:true});
+  document.addEventListener('keydown',e=>{
+    if(e.key==='ArrowLeft')go(-1);
+    else if(e.key==='ArrowRight')go(1);
+  });
+  load(0);
+}
+function applyFilter(){
+  const psLo=+document.getElementById('sl-ps-lo').value;
+  const psHi=+document.getElementById('sl-ps-hi').value;
+  const tvLo=+document.getElementById('sl-tv-lo').value;
+  const tvHi=+document.getElementById('sl-tv-hi').value;
+  document.getElementById('sl-ps-val').textContent=psLo+' - '+psHi;
+  document.getElementById('sl-tv-val').textContent=tvLo+' - '+tvHi;
+  F=P.filter(p=>{
+    if(filter==='success'&&!p.success) return false;
+    if(filter==='fail'&&p.success) return false;
+    if(filter==='improved'&&!p.alt_improved) return false;
+    const ps=p.paper_score!=null?p.paper_score:0;
+    const tv=p.tversky!=null?p.tversky:0;
+    if(ps<psLo||ps>psHi) return false;
+    if(tv<tvLo||tv>tvHi) return false;
+    return true;
+  });
+  document.getElementById('jump').max=F.length;
+  document.getElementById('counter').textContent='/ '+F.length;
+}
+function setFilter(f){
+  filter=f;
+  document.querySelectorAll('.fbtn').forEach(b=>b.classList.toggle('active',b.dataset.f===f));
+  applyFilter();
+  load(0);
+}
+function setTarget(t){
+  if(t===targetMode) return;
+  targetMode=t;
+  document.querySelectorAll('.ttbtn').forEach(b=>b.classList.toggle('active',b.dataset.t===t));
+  // Reload current pair with new target structures
+  loadStructures(F[ci]);
+}
+function onSlider(){
+  applyFilter();
+  load(0);
+}
+async function load(i){
+  if(i<0||i>=F.length)return;
+  ci=i;const p=F[i];
+  document.getElementById('jump').value=i+1;
+  document.getElementById('iq').textContent=p.query;
+  // Update target toggle button state
+  const altBtn=document.getElementById('btn-alt');
+  if(p.alt_improved){
+    altBtn.disabled=false;
+    altBtn.title='Tversky: '+p.best_alt_tversky+' ('+p.best_alt_target+')';
+  } else {
+    altBtn.disabled=true;
+    altBtn.title='No better alternative target';
+    // If alt mode was active but pair has no alt, switch back to paper
+    if(targetMode==='alt'){
+      targetMode='paper';
+      document.querySelectorAll('.ttbtn').forEach(b=>b.classList.toggle('active',b.dataset.t==='paper'));
+    }
+  }
+  updateInfoBar(p);
+  document.getElementById('bp').disabled=(i===0);
+  document.getElementById('bn').disabled=(i===F.length-1);
+  await loadStructures(p);
+}
+function updateInfoBar(p){
+  const showAlt=(targetMode==='alt' && p.alt_improved);
+  const tv=showAlt?p.best_alt_tversky:p.tversky;
+  const tgt=showAlt?p.best_alt_target:p.target;
+  document.getElementById('it').textContent=tgt;
+  document.getElementById('m-ps').textContent='Paper (SuCOS\u00d7pcov): '+(p.paper_score!=null?p.paper_score:'\u2014');
+  document.getElementById('m-tv').textContent='Tversky: '+tv;
+  const ar=p.align_rmsd;
+  const arEl=document.getElementById('m-ar');
+  arEl.textContent='Align RMSD: '+(ar!=null?ar+'\u00c5':'\u2014');
+  arEl.style.background=ar!=null?(ar>5?'#7f1d1d':ar>2?'#78350f':'#2d2020'):'#2d2020';
+  document.getElementById('m-rm').textContent='Pred RMSD: '+(p.rmsd!=null?p.rmsd+'\u00c5':'\u2014');
+  document.getElementById('m-ld').textContent='LDDT-PLI: '+(p.lddt_pli!=null?p.lddt_pli:'\u2014');
+  const st=document.getElementById('m-st');
+  if(p.success){st.textContent='\u2713 Success';st.className='metric metric-status succ';}
+  else{st.textContent='\u2717 Fail';st.className='metric metric-status fail';}
+}
+async function loadStructures(p){
+  if(!p)return;
+  document.getElementById('loading').style.display='block';
+  updateInfoBar(p);
+  V.removeAllModels();V.removeAllSurfaces();
+  M={};
+  const si=p.structure_idx||p.idx;
+  const base='structures/pair_'+si+'_';
+  const showAlt=(targetMode==='alt' && p.alt_improved);
+  const tpFile=showAlt?(base+'alt_target_prot.pdb'):(base+'target_prot.pdb');
+  const tlFile=showAlt?(base+'alt_target_lig.pdb'):(base+'target_lig.pdb');
+  const [qp,tp,ql,tl,af]=await Promise.all([
+    fetch(base+'query_prot.pdb').then(r=>r.ok?r.text():null),
+    fetch(tpFile).then(r=>r.ok?r.text():null),
+    fetch(base+'query_lig.pdb').then(r=>r.ok?r.text():null),
+    fetch(tlFile).then(r=>r.ok?r.text():null),
+    fetch(base+'af3_lig.pdb').then(r=>r.ok?r.text():null)]);
+  if(qp) M.qp=V.addModel(qp,'pdb');
+  if(tp) M.tp=V.addModel(tp,'pdb');
+  if(ql) M.ql=V.addModel(ql,'pdb');
+  if(tl) M.tl=V.addModel(tl,'pdb');
+  if(af) M.af=V.addModel(af,'pdb');
+  restyle();
+  V.zoomTo();V.render();
+  document.getElementById('loading').style.display='none';
+}
+function restyle(){
+  V.setStyle({},{});
+  if(M.qp&&document.getElementById('chk-qp').checked)
+    V.setStyle({model:M.qp},{cartoon:{color:'0x60a5fa',opacity:0.45}});
+  if(M.tp&&document.getElementById('chk-tp').checked)
+    V.setStyle({model:M.tp},{cartoon:{color:'0xcccccc',opacity:0.35}});
+  if(M.ql&&document.getElementById('chk-ql').checked)
+    V.setStyle({model:M.ql},{stick:{color:'0x06b6d4',radius:0.2}});
+  if(M.tl&&document.getElementById('chk-tl').checked)
+    V.setStyle({model:M.tl},{stick:{color:'0xf59e0b',radius:0.2}});
+  if(M.af&&document.getElementById('chk-af3').checked)
+    V.setStyle({model:M.af},{stick:{color:'0xe879f9',radius:0.2}});
+  V.render();
+}
+function go(d){load(ci+d);}
+function goTo(i){load(Math.max(0,Math.min(F.length-1,i)));}
+init();
+</script>
+</body>
+</html>

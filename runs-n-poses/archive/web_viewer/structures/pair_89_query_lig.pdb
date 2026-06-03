@@ -1,0 +1,39 @@
+HETATM    1  C   KML 1   1      32.474  40.928  75.116  1.00 44.56      1.E  C  
+HETATM    2  O   KML 1   1      32.524  39.542  74.937  1.00 40.65      1.E  O  
+HETATM    3  C1  KML 1   1      33.868  41.554  74.979  1.00 47.53      1.E  C  
+HETATM    4  O1  KML 1   1      33.250  43.230  76.572  1.00 45.75      1.E  O  
+HETATM    5  C2  KML 1   1      34.171  42.640  75.680  1.00 41.51      1.E  C  
+HETATM    6  O2  KML 1   1      37.618  43.341  74.645  1.00 44.53      1.E  O  
+HETATM    7  C3  KML 1   1      31.940  42.851  76.498  1.00 42.35      1.E  C  
+HETATM    8  O3  KML 1   1      34.333  39.802  73.393  1.00 51.26      1.E  O  
+HETATM    9  C4  KML 1   1      31.264  43.416  77.796  1.00 37.75      1.E  C  
+HETATM   10  C5  KML 1   1      29.954  43.834  77.767  1.00 33.44      1.E  C  
+HETATM   11  C6  KML 1   1      29.376  44.328  78.868  1.00 33.79      1.E  C  
+HETATM   12  C7  KML 1   1      30.120  44.415  80.066  1.00 35.67      1.E  C  
+HETATM   13  C8  KML 1   1      31.442  43.999  80.123  1.00 37.74      1.E  C  
+HETATM   14  C9  KML 1   1      32.006  43.503  78.959  1.00 38.52      1.E  C  
+HETATM   15  C10 KML 1   1      31.916  41.375  76.477  1.00 46.74      1.E  C  
+HETATM   16  C11 KML 1   1      35.408  43.205  75.552  1.00 42.51      1.E  C  
+HETATM   17  C12 KML 1   1      36.303  42.681  74.729  1.00 43.87      1.E  C  
+HETATM   18  C13 KML 1   1      35.984  41.547  73.984  1.00 47.38      1.E  C  
+HETATM   19  C14 KML 1   1      34.775  41.003  74.119  1.00 47.56      1.E  C  
+CONECT    1   15    2    3
+CONECT    2    1
+CONECT    3    1    5   19
+CONECT    4    5    7
+CONECT    5    3    4   16
+CONECT    6   17
+CONECT    7    4    9   15
+CONECT    8   19
+CONECT    9    7   10   14
+CONECT   10    9   11
+CONECT   11   10   12
+CONECT   12   11   13
+CONECT   13   12   14
+CONECT   14    9   13
+CONECT   15    1    7
+CONECT   16    5   17
+CONECT   17    6   16   18
+CONECT   18   17   19
+CONECT   19    3    8   18
+END

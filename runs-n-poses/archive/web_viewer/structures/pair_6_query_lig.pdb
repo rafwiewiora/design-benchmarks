@@ -1,0 +1,62 @@
+HETATM    1  N   KCX 1  52      89.608 227.868  33.226  1.00 29.21      1.A  N  
+HETATM    2  CA  KCX 1  52      90.125 227.903  34.588  1.00 29.28      1.A  C  
+HETATM    3  C   KCX 1  52      90.969 226.671  34.891  1.00 29.21      1.A  C  
+HETATM    4  O   KCX 1  52      91.813 226.701  35.785  1.00 29.85      1.A  O  
+HETATM    5  CB  KCX 1  52      88.980 228.038  35.597  1.00 28.89      1.A  C  
+HETATM    6  CG  KCX 1  52      88.483 229.468  35.701  1.00 28.56      1.A  C  
+HETATM    7  CD  KCX 1  52      87.406 229.680  36.749  1.00 29.08      1.A  C  
+HETATM    8  CE  KCX 1  52      87.049 231.164  36.848  1.00 30.24      1.A  C  
+HETATM    9  NZ  KCX 1  52      86.401 231.712  35.608  1.00 31.21      1.A  N  
+HETATM   10  CX  KCX 1  52      87.100 232.300  34.637  1.00 32.31      1.A  C  
+HETATM   11  OQ1 KCX 1  52      88.330 232.417  34.721  1.00 33.01      1.A  O  
+HETATM   12  OQ2 KCX 1  52      86.510 232.733  33.637  1.00 32.54      1.A  O  
+TER   
+HETATM   13  C   BIH 1   1      78.397 233.224  34.215  1.00 64.33      1.C  C  
+HETATM   14  C1  BIH 1   1      78.410 231.944  34.686  1.00 64.46      1.C  C  
+HETATM   15  O1  BIH 1   1      82.085 237.992  32.609  1.00 63.04      1.C  O  
+HETATM   16  C2  BIH 1   1      79.610 231.254  34.772  1.00 64.46      1.C  C  
+HETATM   17  O3  BIH 1   1      78.986 229.551  36.615  1.00 64.59      1.C  O  
+HETATM   18  S3  BIH 1   1      79.595 229.567  35.304  1.00 64.37      1.C  S  
+HETATM   19  C4  BIH 1   1      80.793 231.837  34.413  1.00 64.42      1.C  C  
+HETATM   20  C4A BIH 1   1      80.811 233.161  33.919  1.00 64.29      1.C  C  
+HETATM   21  C5  BIH 1   1      79.607 235.184  33.298  1.00 63.92      1.C  C  
+HETATM   22  O6  BIH 1   1      79.689 238.093  32.887  1.00 63.01      1.C  O  
+HETATM   23  S6  BIH 1   1      80.783 237.397  32.250  1.00 63.03      1.C  S  
+HETATM   24  C7  BIH 1   1      80.787 235.756  32.912  1.00 63.66      1.C  C  
+HETATM   25  C8  BIH 1   1      81.989 235.074  33.017  1.00 63.98      1.C  C  
+HETATM   26  C8A BIH 1   1      79.591 233.868  33.813  1.00 64.18      1.C  C  
+HETATM   27  C9  BIH 1   1      82.005 233.803  33.510  1.00 64.24      1.C  C  
+HETATM   28  O31 BIH 1   1      78.771 228.833  34.322  1.00 64.37      1.C  O  
+HETATM   29  O32 BIH 1   1      80.967 229.114  35.281  1.00 64.17      1.C  O  
+HETATM   30  O61 BIH 1   1      80.647 237.261  30.818  1.00 62.79      1.C  O  
+CONECT    1    2
+CONECT    2    1    3    5
+CONECT    3    2    4
+CONECT    4    3
+CONECT    5    2    6
+CONECT    6    5    7
+CONECT    7    6    8
+CONECT    8    7    9
+CONECT    9    8   10
+CONECT   10    9   11   12
+CONECT   11   10
+CONECT   12   10
+CONECT   13   26   14
+CONECT   14   13   16
+CONECT   15   23
+CONECT   16   14   19   18
+CONECT   17   18
+CONECT   18   16   17   29   28
+CONECT   19   16   20
+CONECT   20   19   27   26
+CONECT   21   24   26
+CONECT   22   23
+CONECT   23   15   22   30   24
+CONECT   24   21   23   25
+CONECT   25   24   27
+CONECT   26   13   20   21
+CONECT   27   20   25
+CONECT   28   18
+CONECT   29   18
+CONECT   30   23
+END

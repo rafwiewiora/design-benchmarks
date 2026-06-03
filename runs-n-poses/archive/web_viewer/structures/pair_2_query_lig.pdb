@@ -1,0 +1,41 @@
+HETATM    1  O01 TWX 1   1      32.980  38.361   2.371  1.00 17.98      1.C  O  
+HETATM    2  C02 TWX 1   1      32.065  38.302   1.262  1.00 16.93      1.C  C  
+HETATM    3  C03 TWX 1   1      31.029  39.051   1.464  1.00 16.59      1.C  C  
+HETATM    4  C04 TWX 1   1      31.420  40.496   0.848  1.00 17.00      1.C  C  
+HETATM    5  N05 TWX 1   1      32.233  40.095  -0.385  1.00 17.50      1.C  N  
+HETATM    6  C06 TWX 1   1      32.830  38.905  -0.098  1.00 16.23      1.C  C  
+HETATM    7  N07 TWX 1   1      29.835  38.502   0.698  1.00 17.98      1.C  N  
+HETATM    8  C08 TWX 1   1      28.596  38.297   1.174  1.00 18.42      1.C  C  
+HETATM    9  C09 TWX 1   1      27.863  37.769   0.159  1.00 16.43      1.C  C  
+HETATM   10  C10 TWX 1   1      26.377  37.365   0.216  1.00 19.65      1.C  C  
+HETATM   11  O11 TWX 1   1      25.800  37.591  -1.066  1.00 20.90      1.C  O  
+HETATM   12  C12 TWX 1   1      25.449  38.952  -1.307  1.00 18.03      1.C  C  
+HETATM   13  C13 TWX 1   1      25.670  39.952  -0.349  1.00 19.11      1.C  C  
+HETATM   14  C14 TWX 1   1      25.298  41.275  -0.641  1.00 18.83      1.C  C  
+HETATM   15  C15 TWX 1   1      24.727  41.559  -1.861  1.00 17.98      1.C  C  
+HETATM   16  N16 TWX 1   1      24.338  42.909  -2.183  1.00 21.91      1.C  N  
+HETATM   17  C17 TWX 1   1      24.508  40.556  -2.808  1.00 19.55      1.C  C  
+HETATM   18  C18 TWX 1   1      24.877  39.237  -2.524  1.00 20.88      1.C  C  
+HETATM   19  N19 TWX 1   1      28.645  37.676  -0.925  1.00 18.37      1.C  N  
+HETATM   20  N20 TWX 1   1      29.872  38.133  -0.596  1.00 18.34      1.C  N  
+CONECT    1    2
+CONECT    2    1    3    6
+CONECT    3    2    4    7
+CONECT    4    3    5
+CONECT    5    4    6
+CONECT    6    2    5
+CONECT    7    3   20    8
+CONECT    8    7    9
+CONECT    9    8   19   10
+CONECT   10    9   11
+CONECT   11   10   12
+CONECT   12   11   18   13
+CONECT   13   12   14
+CONECT   14   13   15
+CONECT   15   14   16   17
+CONECT   16   15
+CONECT   17   15   18
+CONECT   18   12   17
+CONECT   19    9   20
+CONECT   20    7   19
+END

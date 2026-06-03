@@ -1,0 +1,61 @@
+CRYST1   80.930   80.930  152.150  90.00  90.00 120.00 P 32          1
+HETATM    1  N   KCX B  70     -31.546   1.906  27.817  1.00  9.58           N  
+HETATM    2  CA  KCX B  70     -32.196   2.371  29.042  1.00 11.17           C  
+HETATM    3  C   KCX B  70     -31.980   3.861  29.288  1.00 11.63           C  
+HETATM    4  O   KCX B  70     -32.764   4.476  30.008  1.00 12.22           O  
+HETATM    5  CB  KCX B  70     -31.787   1.533  30.257  1.00 11.69           C  
+HETATM    6  CG  KCX B  70     -32.342   0.124  30.197  1.00 12.82           C  
+HETATM    7  CD  KCX B  70     -32.001  -0.732  31.398  1.00 15.58           C  
+HETATM    8  CE  KCX B  70     -32.702  -2.078  31.288  1.00 17.00           C  
+HETATM    9  NZ  KCX B  70     -32.258  -2.865  30.139  1.00 18.34           N  
+HETATM   10  CX  KCX B  70     -32.918  -2.842  28.922  1.00 21.31           C  
+HETATM   11  OQ1 KCX B  70     -32.279  -3.391  27.893  1.00 22.77           O  
+HETATM   12  OQ2 KCX B  70     -33.975  -2.302  28.743  1.00 19.50           O  
+TER   
+HETATM   13  CAA 2RG B 301     -28.568  -5.233  28.465  1.00 25.92           C  
+HETATM   14  CAB 2RG B 301     -28.984  -6.597  28.935  1.00 29.85           C  
+HETATM   15  CAD 2RG B 301     -28.504  -6.901  30.361  1.00 33.90           C  
+HETATM   16  CAE 2RG B 301     -30.477  -6.794  28.654  1.00 33.22           C  
+HETATM   17  CAF 2RG B 301     -30.795  -6.741  27.174  1.00 32.05           C  
+HETATM   18  CAH 2RG B 301     -28.326  -8.385  30.742  1.00 40.29           C  
+HETATM   19  CAI 2RG B 301     -27.126  -8.294  31.705  1.00 49.54           C  
+HETATM   20  CAL 2RG B 301     -26.359  -7.092  31.126  1.00 48.46           C  
+HETATM   21  CAM 2RG B 301     -24.851  -6.838  31.153  1.00 51.60           C  
+HETATM   22  CAS 2RG B 301     -28.079  -9.348  29.589  1.00 36.96           C  
+HETATM   23  NAJ 2RG B 301     -27.163  -6.257  30.552  1.00 40.56           N  
+HETATM   24  OAC 2RG B 301     -27.692  -5.164  27.636  1.00 17.40           O  
+HETATM   25  OAG 2RG B 301     -30.870  -8.042  29.239  1.00 39.44           O  
+HETATM   26  OAT 2RG B 301     -24.133  -7.675  31.720  1.00 50.64           O  
+HETATM   27  OAU 2RG B 301     -24.435  -5.859  30.523  1.00 51.75           O  
+HETATM   28  SAK 2RG B 301     -27.581  -8.125  33.506  1.00 71.64           S  
+HETATM   29  CG  2RG B 301     -26.215  -8.744  34.541  1.00 61.98           C  
+CONECT    1    2
+CONECT    2    1    3    5
+CONECT    3    2    4
+CONECT    4    3
+CONECT    5    2    6
+CONECT    6    5    7
+CONECT    7    6    8
+CONECT    8    7    9
+CONECT    9    8   10
+CONECT   10    9   11   12
+CONECT   11   10
+CONECT   12   10
+CONECT   13   14   24
+CONECT   14   13   15   16
+CONECT   15   14   18   23
+CONECT   16   14   17   25
+CONECT   17   16
+CONECT   18   15   19   22
+CONECT   19   18   20   28
+CONECT   20   19   21   23
+CONECT   21   20   26   27
+CONECT   22   18
+CONECT   23   15   20
+CONECT   24   13
+CONECT   25   16
+CONECT   26   21
+CONECT   27   21
+CONECT   28   19   29
+CONECT   29   28
+END

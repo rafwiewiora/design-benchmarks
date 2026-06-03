@@ -1,0 +1,43 @@
+# Large data files
+*.pse
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# Generated files
+target_structures/
+ligands/
+extracted_ligands/
+
+# Large data directories
+pdb_cache/
+aligned_ligands/
+pair_viewer/structures/
+web_viewer/structures/
+
+# Logs
+*.log
+
+# PyMOL scripts (generated)
+*.pml

@@ -1,0 +1,63 @@
+HETATM    1  P   FMN 1   1      45.259 115.209  46.347  1.00  7.54      1.C  P  
+HETATM    2  O1P FMN 1   1      45.037 115.022  44.859  1.00  7.52      1.C  O  
+HETATM    3  O2P FMN 1   1      46.210 114.139  46.883  1.00  8.01      1.C  O1-
+HETATM    4  O3P FMN 1   1      45.654 116.601  46.741  1.00  7.94      1.C  O  
+HETATM    5  C5' FMN 1   1      42.934 113.995  46.771  1.00  7.26      1.C  C  
+HETATM    6  O5' FMN 1   1      43.867 115.038  47.092  1.00  7.66      1.C  O  
+HETATM    7  C4' FMN 1   1      41.632 114.565  46.243  1.00  7.20      1.C  C  
+HETATM    8  O4' FMN 1   1      41.053 115.305  47.332  1.00  8.07      1.C  O  
+HETATM    9  C3' FMN 1   1      41.848 115.468  45.041  1.00  7.18      1.C  C  
+HETATM   10  O3' FMN 1   1      42.550 114.686  44.061  1.00  7.55      1.C  O  
+HETATM   11  C2' FMN 1   1      40.567 115.935  44.347  1.00  7.25      1.C  C  
+HETATM   12  O2' FMN 1   1      39.752 116.664  45.270  1.00  8.19      1.C  O  
+HETATM   13  C1' FMN 1   1      40.992 116.809  43.138  1.00  7.40      1.C  C  
+HETATM   14  N1  FMN 1   1      40.023 119.282  42.444  1.00  7.43      1.C  N  
+HETATM   15  C2  FMN 1   1      39.618 120.498  42.042  1.00  8.39      1.C  C  
+HETATM   16  O2  FMN 1   1      40.112 121.543  42.537  1.00  9.21      1.C  O  
+HETATM   17  N3  FMN 1   1      38.690 120.664  41.050  1.00  7.80      1.C  N  
+HETATM   18  C4  FMN 1   1      38.059 119.629  40.408  1.00  7.68      1.C  C  
+HETATM   19  C4A FMN 1   1      38.476 118.320  40.793  1.00  7.28      1.C  C  
+HETATM   20  O4  FMN 1   1      37.193 119.872  39.560  1.00  7.67      1.C  O  
+HETATM   21  C5A FMN 1   1      38.619 116.074  40.342  1.00  6.70      1.C  C  
+HETATM   22  N5  FMN 1   1      37.980 117.262  40.124  1.00  7.27      1.C  N  
+HETATM   23  C6  FMN 1   1      38.342 115.005  39.486  1.00  6.75      1.C  C  
+HETATM   24  C7  FMN 1   1      39.078 113.840  39.514  1.00  6.36      1.C  C  
+HETATM   25  C7M FMN 1   1      38.862 112.738  38.507  1.00  6.61      1.C  C  
+HETATM   26  C8  FMN 1   1      40.038 113.683  40.537  1.00  6.61      1.C  C  
+HETATM   27  C8M FMN 1   1      40.866 112.425  40.598  1.00  7.02      1.C  C  
+HETATM   28  C9  FMN 1   1      40.228 114.681  41.481  1.00  6.45      1.C  C  
+HETATM   29  C9A FMN 1   1      39.569 115.900  41.363  1.00  6.52      1.C  C  
+HETATM   30  C10 FMN 1   1      39.493 118.231  41.798  1.00  7.13      1.C  C  
+HETATM   31  N10 FMN 1   1      39.914 116.989  42.159  1.00  6.93      1.C  N  
+CONECT    1    2    3    4    6
+CONECT    2    1
+CONECT    3    1
+CONECT    4    1
+CONECT    5    6    7
+CONECT    6    5    1
+CONECT    7    5    8    9
+CONECT    8    7
+CONECT    9    7   10   11
+CONECT   10    9
+CONECT   11    9   12   13
+CONECT   12   11
+CONECT   13   11   31
+CONECT   14   15   30
+CONECT   15   14   16   17
+CONECT   16   15
+CONECT   17   15   18
+CONECT   18   17   19   20
+CONECT   19   18   22   30
+CONECT   20   18
+CONECT   21   23   29   22
+CONECT   22   19   21
+CONECT   23   21   24
+CONECT   24   23   25   26
+CONECT   25   24
+CONECT   26   24   27   28
+CONECT   27   26
+CONECT   28   26   29
+CONECT   29   21   28   31
+CONECT   30   14   19   31
+CONECT   31   29   13   30
+END

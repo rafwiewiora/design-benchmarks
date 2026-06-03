@@ -1,0 +1,35 @@
+HETATM    1  N01 TKO 1   1     -18.119   8.649  18.309  1.00 38.96      1.B  N  
+HETATM    2  C02 TKO 1   1     -19.180   7.734  18.042  1.00 25.38      1.B  C  
+HETATM    3  N03 TKO 1   1     -19.006   6.387  18.517  1.00 29.50      1.B  N  
+HETATM    4  C04 TKO 1   1     -19.955   5.475  18.299  1.00 31.86      1.B  C  
+HETATM    5  C05 TKO 1   1     -19.656   4.072  18.846  1.00 31.77      1.B  C  
+HETATM    6  C06 TKO 1   1     -20.466   3.042  19.286  1.00 34.70      1.B  C  
+HETATM    7  C07 TKO 1   1     -19.633   1.945  19.691  1.00 43.71      1.B  C  
+HETATM    8  C08 TKO 1   1     -18.358   2.368  19.475  1.00 39.02      1.B  C  
+HETATM    9  O09 TKO 1   1     -18.329   3.648  18.965  1.00 34.39      1.B  O  
+HETATM   10  C10 TKO 1   1     -21.178   5.837  17.576  1.00 32.18      1.B  C  
+HETATM   11  C11 TKO 1   1     -22.246   4.948  17.292  1.00 31.99      1.B  C  
+HETATM   12  C12 TKO 1   1     -23.358   5.378  16.610  1.00 44.02      1.B  C  
+HETATM   13  C14 TKO 1   1     -23.498   6.705  16.158  1.00 35.02      1.B  C  
+HETATM   14  C15 TKO 1   1     -22.476   7.599  16.418  1.00 39.30      1.B  C  
+HETATM   15  C16 TKO 1   1     -21.293   7.192  17.131  1.00 33.02      1.B  C  
+HETATM   16  N17 TKO 1   1     -20.282   8.136  17.370  1.00 32.16      1.B  N  
+HETATM   17 BR13 TKO 1   1     -24.815   4.124  16.230  1.00 69.52      1.B BR  
+CONECT    1    2
+CONECT    2    1    3   16
+CONECT    3    2    4
+CONECT    4    3    5   10
+CONECT    5    4    6    9
+CONECT    6    5    7
+CONECT    7    6    8
+CONECT    8    7    9
+CONECT    9    5    8
+CONECT   10    4   11   15
+CONECT   11   10   12
+CONECT   12   11   13   17
+CONECT   13   12   14
+CONECT   14   13   15
+CONECT   15   10   14   16
+CONECT   16    2   15
+CONECT   17   12
+END

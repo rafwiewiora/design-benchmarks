@@ -1,0 +1,73 @@
+HETATM    1  PA  UPG 1   1      20.901 -18.308  -1.938  1.00 14.86      1.B  P  
+HETATM    2  PB  UPG 1   1      20.948 -16.002  -3.803  1.00 17.47      1.B  P  
+HETATM    3  C6' UPG 1   1      23.907 -19.408  -4.488  1.00 27.24      1.B  C  
+HETATM    4  O6' UPG 1   1      24.744 -20.476  -4.795  1.00 26.25      1.B  O  
+HETATM    5  C5' UPG 1   1      24.116 -18.418  -5.578  1.00 34.21      1.B  C  
+HETATM    6  O5' UPG 1   1      23.152 -17.315  -5.363  1.00 37.21      1.B  O  
+HETATM    7  C4' UPG 1   1      25.614 -18.069  -5.427  1.00 34.60      1.B  C  
+HETATM    8  O4' UPG 1   1      26.148 -17.663  -6.703  1.00 37.96      1.B  O  
+HETATM    9  C3' UPG 1   1      25.918 -17.038  -4.396  1.00 31.89      1.B  C  
+HETATM   10  O3' UPG 1   1      26.111 -17.678  -3.066  1.00 31.70      1.B  O  
+HETATM   11  C2' UPG 1   1      24.892 -15.987  -4.293  1.00 29.87      1.B  C  
+HETATM   12  O2' UPG 1   1      24.894 -15.175  -5.511  1.00 40.62      1.B  O  
+HETATM   13  C1' UPG 1   1      23.530 -16.677  -4.083  1.00 33.48      1.B  C  
+HETATM   14  C1C UPG 1   1      18.248 -16.107   2.853  1.00 15.03      1.B  C  
+HETATM   15  N1  UPG 1   1      16.850 -15.688   2.767  1.00 15.59      1.B  N  
+HETATM   16  O1A UPG 1   1      22.290 -18.906  -1.999  1.00 17.31      1.B  O1-
+HETATM   17  O1B UPG 1   1      20.608 -15.988  -5.276  1.00 18.26      1.B  O1-
+HETATM   18  C2  UPG 1   1      16.205 -15.179   3.791  1.00 13.71      1.B  C  
+HETATM   19  C2C UPG 1   1      18.486 -17.383   2.671  1.00 14.60      1.B  C  
+HETATM   20  O2  UPG 1   1      16.828 -15.073   4.994  1.00 15.29      1.B  O  
+HETATM   21  O2A UPG 1   1      19.843 -19.365  -1.741  1.00 13.52      1.B  O  
+HETATM   22  O2B UPG 1   1      20.149 -14.963  -3.075  1.00 18.63      1.B  O  
+HETATM   23  O2C UPG 1   1      18.400 -18.138   3.969  1.00 14.32      1.B  O  
+HETATM   24  C3C UPG 1   1      19.919 -17.401   2.153  1.00 14.85      1.B  C  
+HETATM   25  N3  UPG 1   1      14.942 -14.763   3.744  1.00 16.03      1.B  N  
+HETATM   26  O3A UPG 1   1      20.466 -17.499  -3.288  1.00 15.42      1.B  O  
+HETATM   27  O3B UPG 1   1      22.581 -15.809  -3.539  1.00 17.58      1.B  O  
+HETATM   28  O3C UPG 1   1      20.833 -17.228   3.165  1.00 16.45      1.B  O  
+HETATM   29  C4  UPG 1   1      14.291 -14.878   2.606  1.00 16.73      1.B  C  
+HETATM   30  C4C UPG 1   1      19.919 -16.154   1.214  1.00 13.51      1.B  C  
+HETATM   31  O4  UPG 1   1      12.972 -14.440   2.547  1.00 16.37      1.B  O  
+HETATM   32  O4C UPG 1   1      18.884 -15.442   1.537  1.00 15.38      1.B  O  
+HETATM   33  C5  UPG 1   1      14.907 -15.406   1.474  1.00 16.45      1.B  C  
+HETATM   34  C5C UPG 1   1      19.742 -16.655  -0.261  1.00 14.51      1.B  C  
+HETATM   35  O5C UPG 1   1      20.945 -17.271  -0.656  1.00 13.25      1.B  O  
+HETATM   36  C6  UPG 1   1      16.225 -15.814   1.598  1.00 15.18      1.B  C  
+CONECT    1   16   21   26   35
+CONECT    2   17   22   27   26
+CONECT    3    4    5
+CONECT    4    3
+CONECT    5    3    6    7
+CONECT    6    5   13
+CONECT    7    5    8    9
+CONECT    8    7
+CONECT    9    7   10   11
+CONECT   10    9
+CONECT   11    9   12   13
+CONECT   12   11
+CONECT   13    6   11   27
+CONECT   14   19   32   15
+CONECT   15   14   18   36
+CONECT   16    1
+CONECT   17    2
+CONECT   18   15   20   25
+CONECT   19   14   23   24
+CONECT   20   18
+CONECT   21    1
+CONECT   22    2
+CONECT   23   19
+CONECT   24   19   28   30
+CONECT   25   18   29
+CONECT   26    1    2
+CONECT   27    2   13
+CONECT   28   24
+CONECT   29   25   31   33
+CONECT   30   24   32   34
+CONECT   31   29
+CONECT   32   14   30
+CONECT   33   29   36
+CONECT   34   30   35
+CONECT   35   34    1
+CONECT   36   15   33
+END

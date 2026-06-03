@@ -1,0 +1,218 @@
+CRYST1   49.930  180.200   86.800  90.00 106.00  90.00 P 1 21 1      1
+HETATM    1  PA  NAD A 377      29.410   1.951   4.158  1.00 15.66           P  
+HETATM    2  PN  NAD A 377      26.471   2.015   4.399  1.00 13.39           P  
+HETATM    3  C1B NAD A 377      33.017   6.534   3.739  1.00 14.15           C  
+HETATM    4  C1D NAD A 377      23.824   3.923   8.442  1.00  9.43           C  
+HETATM    5  N1A NAD A 377      34.815  11.163   5.347  1.00 13.74           N  
+HETATM    6  N1N NAD A 377      22.393   3.488   8.110  1.00  9.45           N  
+HETATM    7  O1A NAD A 377      30.388   1.664   5.238  1.00 14.43           O1-
+HETATM    8  O1N NAD A 377      25.917   0.676   4.444  1.00 13.00           O1-
+HETATM    9  C2A NAD A 377      34.170  10.912   4.207  1.00 15.15           C  
+HETATM   10  C2B NAD A 377      33.593   5.112   3.501  1.00 14.83           C  
+HETATM   11  C2D NAD A 377      24.899   2.826   8.672  1.00 10.24           C  
+HETATM   12  C2N NAD A 377      21.348   4.188   8.671  1.00  8.29           C  
+HETATM   13  O2A NAD A 377      29.231   1.055   2.922  1.00 15.77           O  
+HETATM   14  O2B NAD A 377      34.726   5.139   2.764  1.00 14.06           O  
+HETATM   15  O2D NAD A 377      24.907   2.278   9.950  1.00  9.49           O  
+HETATM   16  O2N NAD A 377      26.238   2.809   3.138  1.00 13.55           O  
+HETATM   17  C3B NAD A 377      32.367   4.477   2.908  1.00 14.08           C  
+HETATM   18  C3D NAD A 377      26.158   3.683   8.400  1.00  9.04           C  
+HETATM   19  C3N NAD A 377      20.125   3.732   8.305  1.00  9.68           C  
+HETATM   20  N3A NAD A 377      33.712   9.647   3.858  1.00 14.84           N  
+HETATM   21  O3  NAD A 377      28.019   2.068   4.825  1.00 11.91           O  
+HETATM   22  O3B NAD A 377      32.417   4.489   1.421  1.00 13.71           O  
+HETATM   23  O3D NAD A 377      26.574   4.443   9.479  1.00  9.97           O  
+HETATM   24  C4A NAD A 377      34.011   8.641   4.790  1.00 14.38           C  
+HETATM   25  C4B NAD A 377      31.099   5.290   3.377  1.00 15.05           C  
+HETATM   26  C4D NAD A 377      25.822   4.676   7.240  1.00 10.39           C  
+HETATM   27  C4N NAD A 377      19.802   2.632   7.468  1.00 10.37           C  
+HETATM   28  O4B NAD A 377      31.693   6.452   4.130  1.00 14.40           O  
+HETATM   29  O4D NAD A 377      24.287   4.707   7.297  1.00  9.89           O  
+HETATM   30  C5A NAD A 377      34.704   8.908   5.980  1.00 14.66           C  
+HETATM   31  C5B NAD A 377      30.207   4.556   4.321  1.00 15.28           C  
+HETATM   32  C5D NAD A 377      26.176   4.274   5.855  1.00 11.21           C  
+HETATM   33  C5N NAD A 377      20.977   2.023   6.913  1.00  8.60           C  
+HETATM   34  O5B NAD A 377      29.670   3.400   3.555  1.00 17.33           O  
+HETATM   35  O5D NAD A 377      25.780   2.909   5.557  1.00 12.50           O  
+HETATM   36  C6A NAD A 377      35.129  10.289   6.320  1.00 15.13           C  
+HETATM   37  C6N NAD A 377      22.232   2.424   7.238  1.00 10.30           C  
+HETATM   38  N6A NAD A 377      35.794  10.632   7.390  1.00 14.92           N  
+HETATM   39  C7N NAD A 377      18.962   4.595   8.898  1.00 10.49           C  
+HETATM   40  N7A NAD A 377      34.854   7.768   6.671  1.00 14.98           N  
+HETATM   41  N7N NAD A 377      19.268   5.841   9.329  1.00  9.78           N  
+HETATM   42  O7N NAD A 377      17.833   4.137   8.824  1.00 11.09           O  
+HETATM   43  C8A NAD A 377      34.270   6.817   5.950  1.00 14.17           C  
+HETATM   44  N9A NAD A 377      33.704   7.245   4.774  1.00 14.44           N  
+HETATM   45  S1  SSB A 378      19.284  -0.223   9.734  1.00 12.24           S  
+HETATM   46  C2  SSB A 378      19.314   1.293  10.793  1.00 15.19           C  
+HETATM   47  C3  SSB A 378      19.216   0.828  12.275  1.00 15.86           C  
+HETATM   48  C4  SSB A 378      19.883  -0.573  12.362  1.00 15.45           C  
+HETATM   49  C5  SSB A 378      19.503  -1.396  11.113  1.00 13.47           C  
+HETATM   50  O6  SSB A 378      20.659  -0.146   9.277  1.00 10.78           O  
+HETATM   51  C7  SSB A 378      19.997   1.833  13.185  1.00 17.97           C  
+HETATM   52  C8  SSB A 378      19.351   3.262  13.141  1.00 19.84           C  
+HETATM   53  C9  SSB A 378      20.049   4.173  14.209  1.00 22.19           C  
+HETATM   54  C10 SSB A 378      19.829   5.694  13.865  1.00 21.83           C  
+HETATM   55  PA  NAD D 377      13.421  38.635  27.423  1.00 14.94           P  
+HETATM   56  PN  NAD D 377      13.191  38.833  24.482  1.00 12.87           P  
+HETATM   57  C1B NAD D 377      13.153  33.747  30.652  1.00 13.80           C  
+HETATM   58  C1D NAD D 377      16.516  36.786  20.994  1.00  9.50           C  
+HETATM   59  N1A NAD D 377      14.558  28.862  31.696  1.00 13.26           N  
+HETATM   60  N1N NAD D 377      15.971  37.458  19.688  1.00  9.70           N  
+HETATM   61  O1A NAD D 377      14.691  38.736  28.199  1.00 15.05           O1-
+HETATM   62  O1N NAD D 377      13.322  40.199  23.989  1.00 12.92           O1-
+HETATM   63  C2A NAD D 377      13.356  29.265  31.323  1.00 14.91           C  
+HETATM   64  C2B NAD D 377      13.156  35.115  31.389  1.00 14.85           C  
+HETATM   65  C2D NAD D 377      17.003  37.787  22.092  1.00 10.05           C  
+HETATM   66  C2N NAD D 377      16.290  36.811  18.499  1.00  8.56           C  
+HETATM   67  O2A NAD D 377      12.282  39.641  27.530  1.00 15.58           O  
+HETATM   68  O2B NAD D 377      12.538  35.080  32.601  1.00 13.92           O  
+HETATM   69  O2D NAD D 377      18.286  38.218  21.942  1.00  9.62           O  
+HETATM   70  O2N NAD D 377      11.848  38.233  24.468  1.00 13.41           O  
+HETATM   71  C3B NAD D 377      12.456  35.953  30.315  1.00 13.87           C  
+HETATM   72  C3D NAD D 377      16.893  36.798  23.295  1.00  9.50           C  
+HETATM   73  C3N NAD D 377      15.774  37.413  17.403  1.00  9.84           C  
+HETATM   74  N3A NAD D 377      13.061  30.611  31.043  1.00 15.03           N  
+HETATM   75  O3  NAD D 377      13.883  38.641  25.926  1.00 12.82           O  
+HETATM   76  O3B NAD D 377      11.023  36.055  30.529  1.00 12.91           O  
+HETATM   77  O3D NAD D 377      17.927  35.901  23.372  1.00 10.34           O  
+HETATM   78  C4A NAD D 377      14.135  31.469  31.223  1.00 14.03           C  
+HETATM   79  C4B NAD D 377      12.623  35.208  28.921  1.00 14.96           C  
+HETATM   80  C4D NAD D 377      15.571  36.015  23.107  1.00 10.70           C  
+HETATM   81  C4N NAD D 377      14.999  38.610  17.333  1.00  9.79           C  
+HETATM   82  O4B NAD D 377      13.399  33.996  29.312  1.00 14.36           O  
+HETATM   83  O4D NAD D 377      15.355  36.107  21.575  1.00  9.05           O  
+HETATM   84  C5A NAD D 377      15.404  31.027  31.646  1.00 14.47           C  
+HETATM   85  C5B NAD D 377      13.413  35.935  27.900  1.00 15.48           C  
+HETATM   86  C5D NAD D 377      14.343  36.515  23.710  1.00 11.58           C  
+HETATM   87  C5N NAD D 377      14.782  39.179  18.629  1.00  8.81           C  
+HETATM   88  O5B NAD D 377      12.727  37.215  27.550  1.00 16.96           O  
+HETATM   89  O5D NAD D 377      14.168  37.958  23.549  1.00 13.02           O  
+HETATM   90  C6A NAD D 377      15.666  29.584  31.910  1.00 15.30           C  
+HETATM   91  C6N NAD D 377      15.246  38.620  19.778  1.00 10.16           C  
+HETATM   92  N6A NAD D 377      16.829  29.091  32.304  1.00 14.90           N  
+HETATM   93  C7N NAD D 377      16.086  36.598  16.093  1.00 10.65           C  
+HETATM   94  N7A NAD D 377      16.226  32.065  31.718  1.00 14.46           N  
+HETATM   95  N7N NAD D 377      16.415  35.294  16.151  1.00 10.10           N  
+HETATM   96  O7N NAD D 377      15.919  37.179  15.010  1.00 11.43           O  
+HETATM   97  C8A NAD D 377      15.520  33.106  31.377  1.00 13.85           C  
+HETATM   98  N9A NAD D 377      14.203  32.870  31.064  1.00 13.99           N  
+HETATM   99  S1  SSB D 378      17.508  41.220  16.664  1.00 14.14           S  
+HETATM  100  C2  SSB D 378      18.342  39.579  16.491  1.00 15.05           C  
+HETATM  101  C3  SSB D 378      19.815  39.886  16.108  1.00 16.34           C  
+HETATM  102  C4  SSB D 378      20.199  41.208  16.878  1.00 15.46           C  
+HETATM  103  C5  SSB D 378      19.041  42.188  16.664  1.00 13.48           C  
+HETATM  104  O6  SSB D 378      17.154  41.258  18.038  1.00 11.64           O  
+HETATM  105  C7  SSB D 378      20.860  38.818  16.484  1.00 18.37           C  
+HETATM  106  C8  SSB D 378      20.498  37.409  15.936  1.00 20.14           C  
+HETATM  107  C9  SSB D 378      21.599  36.364  16.332  1.00 22.12           C  
+HETATM  108  C10 SSB D 378      21.042  34.923  16.060  1.00 21.73           C  
+CONECT    1    7   13   21   34
+CONECT    2    8   16   35   21
+CONECT    3   44   10   28
+CONECT    4    6   11   29
+CONECT    5    9   36
+CONECT    6    4   12   37
+CONECT    7    1
+CONECT    8    2
+CONECT    9    5   20
+CONECT   10    3   14   17
+CONECT   11    4   15   18
+CONECT   12    6   19
+CONECT   13    1
+CONECT   14   10
+CONECT   15   11
+CONECT   16    2
+CONECT   17   10   22   25
+CONECT   18   11   23   26
+CONECT   19   12   27   39
+CONECT   20    9   24
+CONECT   21    1    2
+CONECT   22   17
+CONECT   23   18
+CONECT   24   20   30   44
+CONECT   25   17   28   31
+CONECT   26   18   29   32
+CONECT   27   19   33
+CONECT   28   25    3
+CONECT   29   26    4
+CONECT   30   24   36   40
+CONECT   31   25   34
+CONECT   32   26   35
+CONECT   33   27   37
+CONECT   34    1   31
+CONECT   35    2   32
+CONECT   36   30    5   38
+CONECT   37    6   33
+CONECT   38   36
+CONECT   39   19   41   42
+CONECT   40   30   43
+CONECT   41   39
+CONECT   42   39
+CONECT   43   40   44
+CONECT   44    3   24   43
+CONECT   45   46   49   50
+CONECT   46   45   47
+CONECT   47   46   48   51
+CONECT   48   47   49
+CONECT   49   45   48
+CONECT   50   45
+CONECT   51   47   52
+CONECT   52   51   53
+CONECT   53   52   54
+CONECT   54   53
+CONECT   55   61   67   75   88
+CONECT   56   62   70   89   75
+CONECT   57   98   64   82
+CONECT   58   60   65   83
+CONECT   59   63   90
+CONECT   60   58   66   91
+CONECT   61   55
+CONECT   62   56
+CONECT   63   59   74
+CONECT   64   57   68   71
+CONECT   65   58   69   72
+CONECT   66   60   73
+CONECT   67   55
+CONECT   68   64
+CONECT   69   65
+CONECT   70   56
+CONECT   71   64   76   79
+CONECT   72   65   77   80
+CONECT   73   66   81   93
+CONECT   74   63   78
+CONECT   75   55   56
+CONECT   76   71
+CONECT   77   72
+CONECT   78   74   84   98
+CONECT   79   71   82   85
+CONECT   80   72   83   86
+CONECT   81   73   87
+CONECT   82   79   57
+CONECT   83   80   58
+CONECT   84   78   90   94
+CONECT   85   79   88
+CONECT   86   80   89
+CONECT   87   81   91
+CONECT   88   55   85
+CONECT   89   56   86
+CONECT   90   84   59   92
+CONECT   91   60   87
+CONECT   92   90
+CONECT   93   73   95   96
+CONECT   94   84   97
+CONECT   95   93
+CONECT   96   93
+CONECT   97   94   98
+CONECT   98   57   78   97
+CONECT   99  100  103  104
+CONECT  100   99  101
+CONECT  101  100  102  105
+CONECT  102  101  103
+CONECT  103   99  102
+CONECT  104   99
+CONECT  105  101  106
+CONECT  106  105  107
+CONECT  107  106  108
+CONECT  108  107
+END

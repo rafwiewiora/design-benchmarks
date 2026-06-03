@@ -1,0 +1,77 @@
+HETATM    1  CAA 5ZH 1   1      -0.382 -15.358 -47.812  1.00 71.33      1.D  C  
+HETATM    2  CAB 5ZH 1   1       0.005 -15.954 -46.543  1.00 74.98      1.D  C  
+HETATM    3  CAC 5ZH 1   1       0.012 -17.331 -46.403  1.00 73.00      1.D  C  
+HETATM    4  CAD 5ZH 1   1      -0.357 -18.175 -47.520  1.00 67.69      1.D  C  
+HETATM    5  CAE 5ZH 1   1      -0.737 -17.610 -48.730  1.00 78.31      1.D  C  
+HETATM    6  CAF 5ZH 1   1      -0.748 -16.163 -48.880  1.00 77.69      1.D  C  
+HETATM    7  CAG 5ZH 1   1      -1.146 -15.482 -50.181  1.00 73.55      1.D  C  
+HETATM    8  CAH 5ZH 1   1      -1.118 -14.018 -50.205  1.00 77.40      1.D  C  
+HETATM    9  CAI 5ZH 1   1      -0.716 -13.266 -49.013  1.00 71.49      1.D  C  
+HETATM   10  CAN 5ZH 1   1      -1.762 -17.197 -51.952  1.00 63.77      1.D  C  
+HETATM   11  CAO 5ZH 1   1      -2.687 -18.084 -51.301  1.00 54.22      1.D  C  
+HETATM   12  CAP 5ZH 1   1      -2.916 -19.426 -51.833  1.00 49.02      1.D  C  
+HETATM   13  CAQ 5ZH 1   1      -2.265 -19.836 -52.946  1.00 60.60      1.D  C  
+HETATM   14  CAR 5ZH 1   1      -1.301 -18.908 -53.642  1.00 65.11      1.D  C  
+HETATM   15  CAS 5ZH 1   1      -1.081 -17.635 -53.138  1.00 62.85      1.D  C  
+HETATM   16  CAU 5ZH 1   1      -2.245 -22.263 -52.568  1.00 69.66      1.D  C  
+HETATM   17  CAV 5ZH 1   1      -2.165 -23.641 -53.349  1.00 61.32      1.D  C  
+HETATM   18  CAX 5ZH 1   1      -3.534 -22.735 -55.091  1.00 78.31      1.D  C  
+HETATM   19  CAY 5ZH 1   1      -3.632 -21.346 -54.284  1.00 77.73      1.D  C  
+HETATM   20  CAZ 5ZH 1   1      -0.586 -19.369 -54.883  1.00 77.06      1.D  C  
+HETATM   21  NAJ 5ZH 1   1      -0.374 -13.905 -47.892  1.00 68.39      1.D  N  
+HETATM   22  NAK 5ZH 1   1      -1.556 -15.876 -51.452  1.00 78.34      1.D  N  
+HETATM   23  NAL 5ZH 1   1      -1.771 -14.772 -52.188  1.00 93.77      1.D  N  
+HETATM   24  NAM 5ZH 1   1      -1.514 -13.661 -51.484  1.00 85.84      1.D  N  
+HETATM   25  NAT 5ZH 1   1      -2.504 -21.138 -53.440  1.00 72.79      1.D  N  
+HETATM   26  NAW 5ZH 1   1      -3.333 -23.845 -54.205  1.00 76.53      1.D  N  
+HETATM   27  CBE 5ZH 1   1      -0.351 -19.717 -47.328  1.00 62.20      1.D  C  
+HETATM   28  CBF 5ZH 1   1       0.385 -20.288 -46.281  1.00 53.03      1.D  C  
+HETATM   29  CBH 5ZH 1   1      -0.352 -22.408 -46.917  1.00 58.12      1.D  C  
+HETATM   30  CBI 5ZH 1   1      -1.083 -21.959 -47.919  1.00 65.01      1.D  C  
+HETATM   31  CBJ 5ZH 1   1      -1.104 -20.534 -48.155  1.00 56.47      1.D  C  
+HETATM   32  CBL 5ZH 1   1       0.256 -24.205 -45.403  1.00 54.68      1.D  C  
+HETATM   33  NBG 5ZH 1   1       0.371 -21.563 -46.108  1.00 47.96      1.D  N  
+HETATM   34  OBD 5ZH 1   1      -0.686 -11.819 -49.045  1.00 75.65      1.D  O  
+HETATM   35  OBK 5ZH 1   1      -0.312 -23.890 -46.642  1.00 50.96      1.D  O  
+HETATM   36  FBA 5ZH 1   1      -1.512 -19.683 -55.854  1.00 87.26      1.D  F  
+HETATM   37  FBB 5ZH 1   1       0.202 -18.445 -55.318  1.00 89.32      1.D  F  
+HETATM   38  FBC 5ZH 1   1       0.106 -20.437 -54.612  1.00 63.33      1.D  F  
+CONECT    1    2    6   21
+CONECT    2    1    3
+CONECT    3    2    4
+CONECT    4    3   27    5
+CONECT    5    4    6
+CONECT    6    1    5    7
+CONECT    7    6    8   22
+CONECT    8    7    9   24
+CONECT    9    8   21   34
+CONECT   10   22   11   15
+CONECT   11   10   12
+CONECT   12   11   13
+CONECT   13   12   14   25
+CONECT   14   13   15   20
+CONECT   15   14   10
+CONECT   16   17   25
+CONECT   17   16   26
+CONECT   18   19   26
+CONECT   19   18   25
+CONECT   20   14   36   37   38
+CONECT   21    9    1
+CONECT   22   10    7   23
+CONECT   23   22   24
+CONECT   24   23    8
+CONECT   25   16   19   13
+CONECT   26   17   18
+CONECT   27    4   28   31
+CONECT   28   27   33
+CONECT   29   35   30   33
+CONECT   30   29   31
+CONECT   31   27   30
+CONECT   32   35
+CONECT   33   28   29
+CONECT   34    9
+CONECT   35   29   32
+CONECT   36   20
+CONECT   37   20
+CONECT   38   20
+END

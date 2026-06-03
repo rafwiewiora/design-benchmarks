@@ -1,0 +1,221 @@
+CRYST1   48.920  111.978  142.081  90.00  90.00  90.00 P 21 21 21    1
+HETATM    1  P2B NAP A 402      39.440  68.187  56.430  1.00 35.61           P  
+ANISOU    1  P2B NAP A 402     4436   4723   4370      4     60   -255       P  
+HETATM    2  PA  NAP A 402      32.928  65.763  54.091  1.00 27.46           P  
+ANISOU    2  PA  NAP A 402     3641   3402   3388     46     10   -137       P  
+HETATM    3  PN  NAP A 402      31.602  63.985  52.191  1.00 26.26           P  
+ANISOU    3  PN  NAP A 402     3642   3079   3253     80    -69    -13       P  
+HETATM    4  C1B NAP A 402      38.302  64.939  54.777  1.00 30.93           C  
+ANISOU    4  C1B NAP A 402     4053   3995   3702    138     11    -31       C  
+HETATM    5  C1D NAP A 402      26.450  66.134  52.544  1.00 32.05           C  
+ANISOU    5  C1D NAP A 402     4173   3937   4065    -18    -21   -130       C  
+HETATM    6  N1A NAP A 402      42.285  64.131  51.553  1.00 35.20           N  
+ANISOU    6  N1A NAP A 402     4533   4725   4114    433      9     11       N  
+HETATM    7  N1N NAP A 402      25.653  65.618  51.416  1.00 31.37           N  
+ANISOU    7  N1N NAP A 402     4154   3772   3991    -27    -52    -41       N  
+HETATM    8  O1A NAP A 402      32.058  65.885  55.320  1.00 30.92           O1-
+ANISOU    8  O1A NAP A 402     3990   3988   3769    -11     19   -192       O1-
+HETATM    9  O1N NAP A 402      32.197  64.441  50.883  1.00 23.56           O1-
+ANISOU    9  O1N NAP A 402     3321   2695   2936    141    -53    -29       O1-
+HETATM   10  O1X NAP A 402      38.226  68.936  56.902  1.00 39.87           O  
+ANISOU   10  O1X NAP A 402     4927   5243   4978    -22     56   -399       O  
+HETATM   11  C2A NAP A 402      42.220  63.979  52.888  1.00 34.97           C  
+ANISOU   11  C2A NAP A 402     4518   4656   4113    377      0     32       C  
+HETATM   12  C2B NAP A 402      37.928  66.247  55.451  1.00 33.60           C  
+ANISOU   12  C2B NAP A 402     4322   4376   4066     71     43   -125       C  
+HETATM   13  C2D NAP A 402      26.179  65.439  53.875  1.00 30.27           C  
+ANISOU   13  C2D NAP A 402     3881   3907   3711    -84    -28   -113       C  
+HETATM   14  C2N NAP A 402      25.229  66.513  50.516  1.00 27.42           C  
+ANISOU   14  C2N NAP A 402     3635   3195   3586      5    -44    -50       C  
+HETATM   15  O2A NAP A 402      32.979  66.897  53.104  1.00 27.02           O  
+ANISOU   15  O2A NAP A 402     3580   3246   3439     76     23   -169       O  
+HETATM   16  O2B NAP A 402      38.981  66.653  56.322  1.00 33.00           O  
+ANISOU   16  O2B NAP A 402     4177   4409   3952     39     55   -152       O  
+HETATM   17  O2D NAP A 402      25.028  65.970  54.535  1.00 32.49           O  
+ANISOU   17  O2D NAP A 402     4034   4354   3956    -98     -7   -195       O  
+HETATM   18  O2N NAP A 402      31.242  62.527  52.379  1.00 28.42           O  
+ANISOU   18  O2N NAP A 402     3961   3316   3520     57   -151     62       O  
+HETATM   19  O2X NAP A 402      40.563  68.102  57.428  1.00 44.76           O1-
+ANISOU   19  O2X NAP A 402     5532   6030   5442    -28     66   -261       O1-
+HETATM   20  C3B NAP A 402      36.678  65.901  56.244  1.00 31.29           C  
+ANISOU   20  C3B NAP A 402     4007   4142   3738     24     37   -147       C  
+HETATM   21  C3D NAP A 402      27.443  65.722  54.658  1.00 33.12           C  
+ANISOU   21  C3D NAP A 402     4211   4321   4051    -72     -5   -175       C  
+HETATM   22  C3N NAP A 402      24.457  66.127  49.425  1.00 29.10           C  
+ANISOU   22  C3N NAP A 402     3891   3369   3796     -8    -70     28       C  
+HETATM   23  N3A NAP A 402      41.121  64.276  53.601  1.00 32.35           N  
+ANISOU   23  N3A NAP A 402     4213   4255   3821    292      3     27       N  
+HETATM   24  O3  NAP A 402      32.610  64.335  53.410  1.00 24.97           O  
+ANISOU   24  O3  NAP A 402     3417   3017   3054     62    -42    -35       O  
+HETATM   25  O3B NAP A 402      37.024  65.835  57.627  1.00 32.97           O  
+ANISOU   25  O3B NAP A 402     4128   4542   3856    -34     42   -165       O  
+HETATM   26  O3D NAP A 402      27.358  66.971  55.374  1.00 30.57           O  
+ANISOU   26  O3D NAP A 402     3763   4092   3759    -39     32   -361       O  
+HETATM   27  O3X NAP A 402      39.870  68.541  55.022  1.00 40.08           O  
+ANISOU   27  O3X NAP A 402     5037   5180   5010     36     48   -168       O  
+HETATM   28  C4A NAP A 402      39.984  64.671  52.986  1.00 30.99           C  
+ANISOU   28  C4A NAP A 402     4076   4008   3690    271     10      1       C  
+HETATM   29  C4B NAP A 402      36.246  64.507  55.799  1.00 28.36           C  
+ANISOU   29  C4B NAP A 402     3712   3707   3355     47     -9    -31       C  
+HETATM   30  C4D NAP A 402      28.514  65.835  53.584  1.00 32.49           C  
+ANISOU   30  C4D NAP A 402     4235   4049   4058    -16     -9   -148       C  
+HETATM   31  C4N NAP A 402      24.102  64.782  49.291  1.00 35.50           C  
+ANISOU   31  C4N NAP A 402     4772   4192   4522    -53   -114     89       C  
+HETATM   32  O4B NAP A 402      37.112  64.147  54.724  1.00 27.79           O  
+ANISOU   32  O4B NAP A 402     3700   3541   3315    128    -22     -3       O  
+HETATM   33  O4D NAP A 402      27.857  65.978  52.329  1.00 31.09           O  
+ANISOU   33  O4D NAP A 402     4109   3751   3949      6    -20   -112       O  
+HETATM   34  C5A NAP A 402      39.968  64.821  51.526  1.00 32.59           C  
+ANISOU   34  C5A NAP A 402     4281   4217   3885    323     13      0       C  
+HETATM   35  C5B NAP A 402      34.774  64.418  55.414  1.00 26.50           C  
+ANISOU   35  C5B NAP A 402     3503   3416   3148     29    -20    -36       C  
+HETATM   36  C5D NAP A 402      29.420  64.627  53.522  1.00 29.85           C  
+ANISOU   36  C5D NAP A 402     3981   3685   3676    -24    -47    -46       C  
+HETATM   37  C5N NAP A 402      24.640  63.843  50.173  1.00 31.29           C  
+ANISOU   37  C5N NAP A 402     4267   3687   3933    -83   -143    106       C  
+HETATM   38  O5B NAP A 402      34.445  65.474  54.522  1.00 26.38           O  
+ANISOU   38  O5B NAP A 402     3500   3314   3208     59     11   -111       O  
+HETATM   39  O5D NAP A 402      30.298  64.882  52.439  1.00 27.77           O  
+ANISOU   39  O5D NAP A 402     3778   3305   3469     39    -40    -53       O  
+HETATM   40  C6A NAP A 402      41.218  64.503  50.816  1.00 30.26           C  
+ANISOU   40  C6A NAP A 402     3936   4043   3515    406     13      2       C  
+HETATM   41  C6N NAP A 402      25.372  64.304  51.273  1.00 32.30           C  
+ANISOU   41  C6N NAP A 402     4338   3885   4046    -74   -105     53       C  
+HETATM   42  N6A NAP A 402      41.289  64.611  49.476  1.00 32.91           N  
+ANISOU   42  N6A NAP A 402     4231   4474   3795    450     18     -1       N  
+HETATM   43  C7N NAP A 402      23.979  67.169  48.442  1.00 32.56           C  
+ANISOU   43  C7N NAP A 402     4280   3748   4342     14    -72     58       C  
+HETATM   44  N7A NAP A 402      38.762  65.313  51.189  1.00 29.69           N  
+ANISOU   44  N7A NAP A 402     3937   3776   3568    279     17     -6       N  
+HETATM   45  N7N NAP A 402      24.225  68.467  48.661  1.00 33.66           N  
+ANISOU   45  N7N NAP A 402     4335   3831   4623     50    -67      9       N  
+HETATM   46  O7N NAP A 402      23.389  66.819  47.435  1.00 30.89           O  
+ANISOU   46  O7N NAP A 402     4096   3535   4104     -4    -94    134       O  
+HETATM   47  C8A NAP A 402      38.045  65.409  52.336  1.00 31.97           C  
+ANISOU   47  C8A NAP A 402     4237   4017   3892    218     17    -28       C  
+HETATM   48  N9A NAP A 402      38.809  65.122  53.406  1.00 30.34           N  
+ANISOU   48  N9A NAP A 402     4004   3874   3648    204     17    -23       N  
+HETATM   49 HO2N NAP A 402      24.443  65.245  54.797  1.00 32.38           H  
+ANISOU   49 HO2N NAP A 402     4004   4436   3860   -158    -32   -106       H  
+HETATM   50 HO3A NAP A 402      36.246  66.036  58.164  1.00 33.06           H  
+ANISOU   50 HO3A NAP A 402     4086   4638   3837    -71     48   -220       H  
+HETATM   51 HO3N NAP A 402      26.680  67.532  54.973  1.00 31.67           H  
+ANISOU   51 HO3N NAP A 402     3880   4179   3974     -9     34   -413       H  
+HETATM   52  H1B NAP A 402      39.059  64.430  55.390  1.00 31.11           H  
+ANISOU   52  H1B NAP A 402     4054   4083   3683    139     -1      8       H  
+HETATM   53  H1D NAP A 402      26.228  67.202  52.676  1.00 31.66           H  
+ANISOU   53  H1D NAP A 402     4050   3883   4094     13     -1   -227       H  
+HETATM   54  H2A NAP A 402      43.101  63.633  53.414  1.00 34.81           H  
+ANISOU   54  H2A NAP A 402     4465   4695   4067    399     -8     55       H  
+HETATM   55  H2B NAP A 402      37.703  67.016  54.698  1.00 32.29           H  
+ANISOU   55  H2B NAP A 402     4161   4131   3977     80     48   -149       H  
+HETATM   56  H2D NAP A 402      26.080  64.356  53.723  1.00 31.51           H  
+ANISOU   56  H2D NAP A 402     4097   4046   3828   -129    -75      6       H  
+HETATM   57  H3B NAP A 402      35.884  66.638  56.058  1.00 31.34           H  
+ANISOU   57  H3B NAP A 402     3997   4109   3800     17     48   -224       H  
+HETATM   58  H2N NAP A 402      25.465  67.558  50.659  1.00 29.04           H  
+ANISOU   58  H2N NAP A 402     3779   3371   3884     38    -29   -116       H  
+HETATM   59  H3D NAP A 402      27.667  64.885  55.333  1.00 32.31           H  
+ANISOU   59  H3D NAP A 402     4096   4321   3857   -126    -30    -94       H  
+HETATM   60  H4B NAP A 402      36.415  63.817  56.638  1.00 28.99           H  
+ANISOU   60  H4B NAP A 402     3758   3875   3381      9    -38     37       H  
+HETATM   61  H4D NAP A 402      29.126  66.724  53.787  1.00 31.79           H  
+ANISOU   61  H4D NAP A 402     4105   3951   4021     10     14   -234       H  
+HETATM   62  H4N NAP A 402      23.553  64.449  48.419  1.00 32.82           H  
+ANISOU   62  H4N NAP A 402     4465   3826   4178    -65   -142    131       H  
+HETATM   63  H5N NAP A 402      24.384  62.796  50.082  1.00 32.85           H  
+ANISOU   63  H5N NAP A 402     4511   3859   4111   -123   -206    165       H  
+HETATM   64  H6N NAP A 402      25.748  63.591  51.996  1.00 32.11           H  
+ANISOU   64  H6N NAP A 402     4317   3907   3975   -109   -132     92       H  
+HETATM   65  H8A NAP A 402      37.008  65.715  52.387  1.00 30.73           H  
+ANISOU   65  H8A NAP A 402     4090   3809   3775    183     18    -47       H  
+HETATM   66 H51A NAP A 402      34.155  64.487  56.311  1.00 27.43           H  
+ANISOU   66 H51A NAP A 402     3554   3651   3214    -29    -16    -48       H  
+HETATM   67 H52A NAP A 402      34.576  63.455  54.938  1.00 26.98           H  
+ANISOU   67 H52A NAP A 402     3623   3400   3226     49    -68     35       H  
+HETATM   68 H51N NAP A 402      29.980  64.515  54.453  1.00 30.37           H  
+ANISOU   68 H51N NAP A 402     4001   3849   3690    -48    -42    -48       H  
+HETATM   69 H52N NAP A 402      28.840  63.719  53.341  1.00 30.18           H  
+ANISOU   69 H52N NAP A 402     4059   3706   3700    -54    -94     33       H  
+HETATM   70 H61A NAP A 402      40.491  64.941  48.955  1.00 32.07           H  
+ANISOU   70 H61A NAP A 402     4137   4338   3709    419     19      9       H  
+HETATM   71 H62A NAP A 402      42.154  64.405  48.998  1.00 32.86           H  
+ANISOU   71 H62A NAP A 402     4167   4599   3717    511     20    -11       H  
+HETATM   72 H71N NAP A 402      23.911  69.156  47.992  1.00 33.65           H  
+ANISOU   72 H71N NAP A 402     4289   3773   4722     57    -89     59       H  
+HETATM   73 H72N NAP A 402      24.722  68.762  49.487  1.00 33.41           H  
+ANISOU   73 H72N NAP A 402     4274   3807   4611     65    -54    -75       H  
+CONECT    1   10   19   27   16
+CONECT    2    8   15   24   38
+CONECT    3    9   18   39   24
+CONECT    4   48   52   12   32
+CONECT    5    7   53   13   33
+CONECT    6   11   40
+CONECT    7    5   14   41
+CONECT    8    2
+CONECT    9    3
+CONECT   10    1
+CONECT   11    6   23   54
+CONECT   12    4   16   55   20
+CONECT   13    5   17   56   21
+CONECT   14    7   22   58
+CONECT   15    2
+CONECT   16   12    1
+CONECT   17   13   49
+CONECT   18    3
+CONECT   19    1
+CONECT   20   12   25   57   29
+CONECT   21   13   26   59   30
+CONECT   22   14   31   43
+CONECT   23   11   28
+CONECT   24    2    3
+CONECT   25   20   50
+CONECT   26   21   51
+CONECT   27    1
+CONECT   28   23   34   48
+CONECT   29   20   32   60   35
+CONECT   30   21   33   61   36
+CONECT   31   22   37   62
+CONECT   32   29    4
+CONECT   33   30    5
+CONECT   34   28   40   44
+CONECT   35   29   66   67   38
+CONECT   36   30   68   69   39
+CONECT   37   31   41   63
+CONECT   38    2   35
+CONECT   39    3   36
+CONECT   40   34    6   42
+CONECT   41    7   37   64
+CONECT   42   40   70   71
+CONECT   43   22   45   46
+CONECT   44   34   47
+CONECT   45   43   72   73
+CONECT   46   43
+CONECT   47   44   65   48
+CONECT   48    4   28   47
+CONECT   49   17
+CONECT   50   25
+CONECT   51   26
+CONECT   52    4
+CONECT   53    5
+CONECT   54   11
+CONECT   55   12
+CONECT   56   13
+CONECT   57   20
+CONECT   58   14
+CONECT   59   21
+CONECT   60   29
+CONECT   61   30
+CONECT   62   31
+CONECT   63   37
+CONECT   64   41
+CONECT   65   47
+CONECT   66   35
+CONECT   67   35
+CONECT   68   36
+CONECT   69   36
+CONECT   70   42
+CONECT   71   42
+CONECT   72   45
+CONECT   73   45
+END

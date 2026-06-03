@@ -1,0 +1,123 @@
+HETATM    1  N   SNC 1 286     -15.813 -19.305  -5.744  1.00 12.54      1.A  N  
+HETATM    2  CA  SNC 1 286     -16.292 -18.211  -6.578  1.00 12.84      1.A  C  
+HETATM    3  C   SNC 1 286     -17.441 -17.475  -5.917  1.00 12.91      1.A  C  
+HETATM    4  O   SNC 1 286     -18.226 -18.066  -5.187  1.00 13.57      1.A  O  
+HETATM    5  CB  SNC 1 286     -16.711 -18.682  -7.953  1.00 13.65      1.A  C  
+HETATM    6  SG  SNC 1 286     -17.911 -20.053  -7.926  1.00 16.61      1.A  S  
+HETATM    7  ND  SNC 1 286     -19.399 -19.162  -7.967  1.00 18.88      1.A  N  
+HETATM    8  OE  SNC 1 286     -19.844 -19.059  -9.206  1.00 29.69      1.A  O  
+TER   
+HETATM    9  N   SNC 1 286      11.959  23.403   2.870  1.00 13.83      1.B  N  
+HETATM   10  CA  SNC 1 286      10.625  23.588   3.391  1.00 15.69      1.B  C  
+HETATM   11  C   SNC 1 286       9.763  24.242   2.331  1.00 15.46      1.B  C  
+HETATM   12  O   SNC 1 286      10.235  25.002   1.498  1.00 15.88      1.B  O  
+HETATM   13  CB  SNC 1 286      10.622  24.284   4.725  1.00 20.38      1.B  C  
+HETATM   14  SG  SNC 1 286      11.319  25.933   4.632  1.00 25.66      1.B  S  
+HETATM   15  ND  SNC 1 286       9.983  26.898   4.665  1.00 33.14      1.B  N  
+HETATM   16  OE  SNC 1 286       9.235  27.187   3.676  1.00 26.85      1.B  O  
+TER   
+HETATM   17  PA  NAD 1   1      -1.182  17.888  14.229  1.00 11.14      1.R  P  
+HETATM   18  PN  NAD 1   1      -0.184  15.168  14.844  1.00 10.96      1.R  P  
+HETATM   19  C1B NAD 1   1      -0.510  20.353   9.075  1.00 10.64      1.R  C  
+HETATM   20  C1D NAD 1   1      -2.718  11.356  12.912  1.00  9.84      1.R  C  
+HETATM   21  N1A NAD 1   1      -2.503  22.597   4.974  1.00 13.01      1.R  N  
+HETATM   22  N1N NAD 1   1      -2.144  10.376  13.835  1.00  9.82      1.R  N  
+HETATM   23  O1A NAD 1   1      -2.529  18.424  13.884  1.00 11.45      1.R  O1-
+HETATM   24  O1N NAD 1   1       1.201  15.549  14.502  1.00 11.01      1.R  O1-
+HETATM   25  C2A NAD 1   1      -1.255  22.496   5.435  1.00 13.36      1.R  C  
+HETATM   26  C2B NAD 1   1      -0.754  21.220  10.333  1.00 11.76      1.R  C  
+HETATM   27  C2D NAD 1   1      -3.371  12.576  13.534  1.00 10.90      1.R  C  
+HETATM   28  C2N NAD 1   1      -2.231   9.081  13.471  1.00  9.54      1.R  C  
+HETATM   29  O2A NAD 1   1      -0.532  18.358  15.499  1.00 12.02      1.R  O  
+HETATM   30  O2B NAD 1   1      -0.555  22.605  10.120  1.00 12.49      1.R  O  
+HETATM   31  O2D NAD 1   1      -4.755  12.420  13.738  1.00 11.48      1.R  O  
+HETATM   32  O2N NAD 1   1      -0.647  14.952  16.271  1.00 13.31      1.R  O  
+HETATM   33  C3B NAD 1   1       0.179  20.570  11.353  1.00 11.63      1.R  C  
+HETATM   34  C3D NAD 1   1      -3.130  13.628  12.445  1.00 10.69      1.R  C  
+HETATM   35  C3N NAD 1   1      -1.382   8.151  14.084  1.00  9.42      1.R  C  
+HETATM   36  N3A NAD 1   1      -0.789  21.810   6.470  1.00 12.08      1.R  N  
+HETATM   37  O3  NAD 1   1      -1.193  16.270  14.242  1.00  9.47      1.R  O  
+HETATM   38  O3B NAD 1   1       1.424  21.213  11.506  1.00 12.05      1.R  O  
+HETATM   39  O3D NAD 1   1      -4.093  13.544  11.397  1.00 10.82      1.R  O  
+HETATM   40  C4A NAD 1   1      -1.788  21.172   7.094  1.00 11.37      1.R  C  
+HETATM   41  C4B NAD 1   1       0.224  19.104  10.882  1.00 11.03      1.R  C  
+HETATM   42  C4D NAD 1   1      -1.739  13.237  11.905  1.00 10.75      1.R  C  
+HETATM   43  C4N NAD 1   1      -0.602   8.542  15.127  1.00 10.01      1.R  C  
+HETATM   44  O4B NAD 1   1      -0.307  19.058   9.550  1.00 11.29      1.R  O  
+HETATM   45  O4D NAD 1   1      -1.612  11.832  12.156  1.00 10.23      1.R  O  
+HETATM   46  C5A NAD 1   1      -3.116  21.162   6.733  1.00 11.50      1.R  C  
+HETATM   47  C5B NAD 1   1      -0.593  18.121  11.698  1.00 10.95      1.R  C  
+HETATM   48  C5D NAD 1   1      -0.543  13.923  12.520  1.00 10.65      1.R  C  
+HETATM   49  C5N NAD 1   1      -0.505   9.865  15.457  1.00  8.93      1.R  C  
+HETATM   50  O5B NAD 1   1      -0.196  18.268  13.077  1.00 11.53      1.R  O  
+HETATM   51  O5D NAD 1   1      -0.729  13.948  13.965  1.00 10.38      1.R  O  
+HETATM   52  C6A NAD 1   1      -3.487  21.910   5.603  1.00 12.72      1.R  C  
+HETATM   53  C6N NAD 1   1      -1.287  10.772  14.816  1.00  9.36      1.R  C  
+HETATM   54  N6A NAD 1   1      -4.745  22.086   5.201  1.00 15.08      1.R  N  
+HETATM   55  C7N NAD 1   1      -1.331   6.735  13.571  1.00  9.93      1.R  C  
+HETATM   56  N7A NAD 1   1      -3.822  20.359   7.623  1.00 11.82      1.R  N  
+HETATM   57  N7N NAD 1   1      -1.679   6.536  12.295  1.00 10.31      1.R  N  
+HETATM   58  O7N NAD 1   1      -0.929   5.808  14.330  1.00 11.74      1.R  O  
+HETATM   59  C8A NAD 1   1      -2.914  19.940   8.476  1.00 12.16      1.R  C  
+HETATM   60  N9A NAD 1   1      -1.661  20.370   8.200  1.00 11.75      1.R  N  
+CONECT    1    2
+CONECT    2    1    3    5
+CONECT    3    2    4
+CONECT    4    3
+CONECT    5    2    6
+CONECT    6    5    7
+CONECT    7    6    8
+CONECT    8    7
+CONECT    9   10
+CONECT   10    9   11   13
+CONECT   11   10   12
+CONECT   12   11
+CONECT   13   10   14
+CONECT   14   13   15
+CONECT   15   14   16
+CONECT   16   15
+CONECT   17   23   29   37   50
+CONECT   18   24   32   51   37
+CONECT   19   60   26   44
+CONECT   20   22   27   45
+CONECT   21   25   52
+CONECT   22   20   28   53
+CONECT   23   17
+CONECT   24   18
+CONECT   25   21   36
+CONECT   26   19   30   33
+CONECT   27   20   31   34
+CONECT   28   22   35
+CONECT   29   17
+CONECT   30   26
+CONECT   31   27
+CONECT   32   18
+CONECT   33   26   38   41
+CONECT   34   27   39   42
+CONECT   35   28   43   55
+CONECT   36   25   40
+CONECT   37   17   18
+CONECT   38   33
+CONECT   39   34
+CONECT   40   36   46   60
+CONECT   41   33   44   47
+CONECT   42   34   45   48
+CONECT   43   35   49
+CONECT   44   41   19
+CONECT   45   42   20
+CONECT   46   40   52   56
+CONECT   47   41   50
+CONECT   48   42   51
+CONECT   49   43   53
+CONECT   50   17   47
+CONECT   51   18   48
+CONECT   52   46   21   54
+CONECT   53   22   49
+CONECT   54   52
+CONECT   55   35   57   58
+CONECT   56   46   59
+CONECT   57   55
+CONECT   58   55
+CONECT   59   56   60
+CONECT   60   19   40   59
+END

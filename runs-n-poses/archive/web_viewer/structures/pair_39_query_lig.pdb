@@ -1,0 +1,79 @@
+HETATM    1  CAA Q4J 1   1      24.645  15.059 -26.707  1.00 24.03      1.D  C  
+HETATM    2  CAB Q4J 1   1      25.940  14.686 -26.609  1.00 22.58      1.D  C  
+HETATM    3  CAE Q4J 1   1      24.538  16.034 -27.729  1.00 24.88      1.D  C  
+HETATM    4  CAM Q4J 1   1      18.726  18.271 -28.735  1.00 27.39      1.D  C  
+HETATM    5  CAN Q4J 1   1      19.992  14.912 -25.390  1.00 26.81      1.D  C  
+HETATM    6  CAO Q4J 1   1      19.192  13.729 -25.945  1.00 28.89      1.D  C  
+HETATM    7  CAP Q4J 1   1      18.612  12.945 -24.759  1.00 31.46      1.D  C  
+HETATM    8  CAQ Q4J 1   1      19.728  12.394 -23.824  1.00 30.09      1.D  C  
+HETATM    9  CAR Q4J 1   1      20.681  13.525 -23.411  1.00 26.67      1.D  C  
+HETATM   10  CAS Q4J 1   1      21.191  14.338 -24.604  1.00 27.48      1.D  C  
+HETATM   11  CAT Q4J 1   1      19.182  11.886 -22.500  1.00 31.57      1.D  C  
+HETATM   12  CAV Q4J 1   1      20.056  10.197 -24.990  1.00 31.18      1.D  C  
+HETATM   13  CAY Q4J 1   1      19.486  10.422 -20.495  1.00 31.13      1.D  C  
+HETATM   14  CAZ Q4J 1   1      20.782  10.254 -19.686  1.00 31.92      1.D  C  
+HETATM   15  NAC Q4J 1   1      26.636  15.368 -27.531  1.00 23.98      1.D  N  
+HETATM   16  NAD Q4J 1   1      25.748  16.199 -28.210  1.00 22.40      1.D  N  
+HETATM   17  NAF Q4J 1   1      23.439  16.764 -28.258  1.00 26.40      1.D  N  
+HETATM   18  NAW Q4J 1   1      19.895  10.958 -21.815  1.00 35.37      1.D  N  
+HETATM   19  OAU Q4J 1   1      20.568  11.450 -24.507  1.00 31.02      1.D  O  
+HETATM   20  OAX Q4J 1   1      18.145  12.329 -22.046  1.00 30.75      1.D  O  
+HETATM   21  CBA Q4J 1   1      18.576   9.206 -20.749  1.00 31.25      1.D  C  
+HETATM   22  CBB Q4J 1   1      21.172   9.096 -18.979  1.00 33.72      1.D  C  
+HETATM   23  CBC Q4J 1   1      22.393   9.077 -18.296  1.00 31.70      1.D  C  
+HETATM   24  CBD Q4J 1   1      23.224  10.210 -18.314  1.00 32.32      1.D  C  
+HETATM   25  CBF Q4J 1   1      21.676  11.340 -19.650  1.00 29.75      1.D  C  
+HETATM   26  CBI Q4J 1   1      26.119   9.585 -16.343  1.00 33.81      1.D  C  
+HETATM   27  CBJ Q4J 1   1      26.477  10.779 -16.967  1.00 30.01      1.D  C  
+HETATM   28  CBK Q4J 1   1      25.453  11.155 -17.765  1.00 30.46      1.D  C  
+HETATM   29  CBM Q4J 1   1      26.519  13.672 -25.658  1.00 22.29      1.D  C  
+HETATM   30  NBE Q4J 1   1      22.830  11.286 -18.997  1.00 31.06      1.D  N  
+HETATM   31  NBG Q4J 1   1      24.464  10.219 -17.645  1.00 33.75      1.D  N  
+HETATM   32  NBH Q4J 1   1      24.927   9.247 -16.743  1.00 38.20      1.D  N  
+HETATM   33  N1  Q4J 1   1      21.675  15.900 -26.885  1.00 23.83      1.D  N  
+HETATM   34  C2  Q4J 1   1      20.402  15.832 -26.510  1.00 25.57      1.D  C  
+HETATM   35  N3  Q4J 1   1      19.472  16.589 -27.088  1.00 27.55      1.D  N  
+HETATM   36  C4  Q4J 1   1      19.796  17.435 -28.078  1.00 27.13      1.D  C  
+HETATM   37  C5  Q4J 1   1      21.129  17.518 -28.501  1.00 23.55      1.D  C  
+HETATM   38  C6  Q4J 1   1      22.100  16.707 -27.861  1.00 24.23      1.D  C  
+HETATM   39  FBL Q4J 1   1      27.642  11.433 -16.790  1.00 30.09      1.D  F  
+CONECT    1    2    3
+CONECT    2    1   15   29
+CONECT    3    1   17   16
+CONECT    4   36
+CONECT    5    6   10   34
+CONECT    6    5    7
+CONECT    7    6    8
+CONECT    8    7   11   19    9
+CONECT    9    8   10
+CONECT   10    5    9
+CONECT   11    8   18   20
+CONECT   12   19
+CONECT   13   14   18   21
+CONECT   14   13   25   22
+CONECT   15    2   16
+CONECT   16   15    3
+CONECT   17    3   38
+CONECT   18   11   13
+CONECT   19    8   12
+CONECT   20   11
+CONECT   21   13
+CONECT   22   14   23
+CONECT   23   22   24
+CONECT   24   23   30   31
+CONECT   25   14   30
+CONECT   26   27   32
+CONECT   27   26   28   39
+CONECT   28   27   31
+CONECT   29    2
+CONECT   30   24   25
+CONECT   31   24   28   32
+CONECT   32   31   26
+CONECT   33   34   38
+CONECT   34   33    5   35
+CONECT   35   34   36
+CONECT   36    4   35   37
+CONECT   37   36   38
+CONECT   38   17   33   37
+CONECT   39   27
+END

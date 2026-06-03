@@ -1,0 +1,112 @@
+HETATM    1  CAA HEM 3   1      40.701   1.166   0.665  1.00 10.39      3.C  C  
+HETATM    2  CAB HEM 3   1      34.568  -5.004   5.576  1.00 15.70      3.C  C  
+HETATM    3  CAC HEM 3   1      32.171   2.358   7.452  1.00 15.08      3.C  C  
+HETATM    4  CAD HEM 3   1      37.705   5.334   2.216  1.00 12.26      3.C  C  
+HETATM    5  NA  HEM 3   1      37.838  -0.071   2.824  1.00 13.52      3.C  N  
+HETATM    6  CBA HEM 3   1      40.086   1.760  -0.603  1.00 12.61      3.C  C  
+HETATM    7  CBB HEM 3   1      35.023  -6.253   5.757  1.00 16.68      3.C  C  
+HETATM    8  CBC HEM 3   1      32.444   3.654   7.639  1.00 17.53      3.C  C  
+HETATM    9  CBD HEM 3   1      39.034   5.760   2.835  1.00 13.15      3.C  C  
+HETATM   10  NB  HEM 3   1      36.126  -1.837   4.332  1.00 13.81      3.C  N  
+HETATM   11  CGA HEM 3   1      40.907   2.984  -0.940  1.00 13.90      3.C  C  
+HETATM   12  CGD HEM 3   1      39.652   6.832   1.975  1.00 13.68      3.C  C  
+HETATM   13  ND  HEM 3   1      36.457   2.183   3.931  1.00 13.20      3.C  N  
+HETATM   14  CHA HEM 3   1      38.371   2.277   2.369  1.00 11.98      3.C  C  
+HETATM   15  CHB HEM 3   1      37.894  -2.518   2.736  1.00 13.70      3.C  C  
+HETATM   16  CHC HEM 3   1      34.301  -1.950   5.975  1.00 13.28      3.C  C  
+HETATM   17  CHD HEM 3   1      34.571   2.850   5.387  1.00 15.14      3.C  C  
+HETATM   18  CMA HEM 3   1      40.383  -2.054   0.849  1.00 15.57      3.C  C  
+HETATM   19  CMB HEM 3   1      36.963  -5.364   3.332  1.00 17.22      3.C  C  
+HETATM   20  CMC HEM 3   1      32.046  -0.785   7.760  1.00 16.38      3.C  C  
+HETATM   21  CMD HEM 3   1      35.117   5.714   4.290  1.00 13.19      3.C  C  
+HETATM   22  C1A HEM 3   1      38.593   0.936   2.240  1.00 11.64      3.C  C  
+HETATM   23  C1B HEM 3   1      36.863  -2.762   3.609  1.00 14.16      3.C  C  
+HETATM   24  C1C HEM 3   1      34.060  -0.598   6.090  1.00 13.12      3.C  C  
+HETATM   25  C1D HEM 3   1      35.572   3.101   4.486  1.00 14.32      3.C  C  
+HETATM   26  O1A HEM 3   1      40.571   4.069  -0.393  1.00 14.16      3.C  O  
+HETATM   27  O1D HEM 3   1      40.607   7.484   2.467  1.00 13.60      3.C  O  
+HETATM   28  C2A HEM 3   1      39.636   0.348   1.444  1.00 11.39      3.C  C  
+HETATM   29  C2B HEM 3   1      36.393  -4.075   3.953  1.00 14.48      3.C  C  
+HETATM   30  C2C HEM 3   1      33.039   0.010   6.888  1.00 13.68      3.C  C  
+HETATM   31  C2D HEM 3   1      35.863   4.412   3.973  1.00 12.54      3.C  C  
+HETATM   32  O2A HEM 3   1      41.909   2.906  -1.713  1.00 12.20      3.C  O  
+HETATM   33  O2D HEM 3   1      39.204   7.042   0.829  1.00 13.65      3.C  O  
+HETATM   34  C3A HEM 3   1      39.505  -0.989   1.542  1.00 12.84      3.C  C  
+HETATM   35  C3B HEM 3   1      35.402  -3.929   4.853  1.00 15.76      3.C  C  
+HETATM   36  C3C HEM 3   1      33.101   1.344   6.749  1.00 13.84      3.C  C  
+HETATM   37  C3D HEM 3   1      37.024   4.242   3.042  1.00 12.14      3.C  C  
+HETATM   38  C4A HEM 3   1      38.372  -1.266   2.401  1.00 13.89      3.C  C  
+HETATM   39  C4B HEM 3   1      35.225  -2.522   5.126  1.00 14.69      3.C  C  
+HETATM   40  C4C HEM 3   1      34.180   1.616   5.822  1.00 13.54      3.C  C  
+HETATM   41  C4D HEM 3   1      37.339   2.839   3.072  1.00 11.96      3.C  C  
+HETATM   42  NC  HEM 3   1      34.755   0.423   5.438  1.00 14.00      3.C  N  
+HETATM   43 FE   HEM 3   1      36.336   0.175   4.174  1.00 13.44      3.C FE  
+HETATM   44  N1  IMD 3   1      34.923   0.084   2.559  1.00 15.70      3.D  N  
+HETATM   45  C2  IMD 3   1      33.611   0.414   2.588  1.00 17.74      3.D  C  
+HETATM   46  N3  IMD 3   1      33.093   0.120   1.375  1.00 21.12      3.D  N  
+HETATM   47  C4  IMD 3   1      34.087  -0.379   0.614  1.00 14.18      3.D  C  
+HETATM   48  C5  IMD 3   1      35.245  -0.409   1.361  1.00 16.07      3.D  C  
+HETATM   49  CM  MPD 3   1      30.361  -1.976  -1.195  1.00 29.11      3.E  C  
+HETATM   50  C1  MPD 3   1      31.562  -2.125  -3.372  1.00 34.85      3.E  C  
+HETATM   51  C2  MPD 3   1      31.720  -1.827  -1.885  1.00 28.75      3.E  C  
+HETATM   52  O2  MPD 3   1      32.145  -0.443  -1.724  1.00 24.40      3.E  O  
+HETATM   53  C3  MPD 3   1      32.718  -2.791  -1.234  1.00 25.62      3.E  C  
+HETATM   54  C4  MPD 3   1      34.131  -2.804  -1.827  1.00 27.12      3.E  C  
+HETATM   55  O4  MPD 3   1      34.675  -1.506  -1.869  1.00 23.68      3.E  O  
+HETATM   56  C5  MPD 3   1      35.067  -3.674  -1.000  1.00 26.59      3.E  C  
+CONECT    1    6   28
+CONECT    2    7   35
+CONECT    3    8   36
+CONECT    4    9   37
+CONECT    5   22   38
+CONECT    6    1   11
+CONECT    7    2
+CONECT    8    3
+CONECT    9    4   12
+CONECT   10   23   39
+CONECT   11    6   26   32
+CONECT   12    9   27   33
+CONECT   13   25   41
+CONECT   14   22   41
+CONECT   15   23   38
+CONECT   16   24   39
+CONECT   17   25   40
+CONECT   18   34
+CONECT   19   29
+CONECT   20   30
+CONECT   21   31
+CONECT   22   14    5   28
+CONECT   23   15   10   29
+CONECT   24   16   30   42
+CONECT   25   17   13   31
+CONECT   26   11
+CONECT   27   12
+CONECT   28   22    1   34
+CONECT   29   23   19   35
+CONECT   30   24   20   36
+CONECT   31   25   21   37
+CONECT   32   11
+CONECT   33   12
+CONECT   34   28   18   38
+CONECT   35   29    2   39
+CONECT   36   30    3   40
+CONECT   37   31    4   41
+CONECT   38   15   34    5
+CONECT   39   16   35   10
+CONECT   40   17   36   42
+CONECT   41   14   37   13
+CONECT   42   24   40
+CONECT   44   45   48
+CONECT   45   44   46
+CONECT   46   45   47
+CONECT   47   46   48
+CONECT   48   44   47
+CONECT   49   51
+CONECT   50   51
+CONECT   51   50   49   52   53
+CONECT   52   51
+CONECT   53   51   54
+CONECT   54   53   55   56
+CONECT   55   54
+CONECT   56   54
+END

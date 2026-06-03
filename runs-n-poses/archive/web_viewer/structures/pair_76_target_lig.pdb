@@ -1,0 +1,42 @@
+CRYST1   51.502   74.181   87.574  86.10  84.20  88.20 P 1           1
+HETATM    1  C1  DAN B 701      26.612  13.241   7.731  0.70 22.27           C  
+HETATM    2  O1A DAN B 701      25.782  14.178   7.711  0.70 16.17           O  
+HETATM    3  O1B DAN B 701      27.834  13.506   7.767  0.70 22.07           O  
+HETATM    4  C2  DAN B 701      26.210  11.938   7.690  0.70 17.22           C  
+HETATM    5  C3  DAN B 701      27.210  10.846   7.670  0.70 14.76           C  
+HETATM    6  C4  DAN B 701      26.689   9.509   7.213  0.70 15.14           C  
+HETATM    7  O4  DAN B 701      27.595   8.922   6.294  0.70 11.37           O  
+HETATM    8  C5  DAN B 701      25.301   9.546   6.602  0.70 18.21           C  
+HETATM    9  N5  DAN B 701      24.783   8.156   6.512  0.70 16.87           N  
+HETATM   10  C6  DAN B 701      24.363  10.384   7.464  0.70 19.99           C  
+HETATM   11  O6  DAN B 701      24.838  11.717   7.666  0.70 16.37           O  
+HETATM   12  C7  DAN B 701      22.957  10.550   6.848  0.70 22.97           C  
+HETATM   13  O7  DAN B 701      22.946  11.601   5.853  0.70 26.16           O  
+HETATM   14  C8  DAN B 701      22.043  10.882   8.032  0.70 22.59           C  
+HETATM   15  O8  DAN B 701      22.161   9.680   8.834  0.70 19.89           O  
+HETATM   16  C9  DAN B 701      20.614  11.401   7.607  0.70 19.06           C  
+HETATM   17  O9  DAN B 701      19.843  10.540   6.782  0.70 11.67           O  
+HETATM   18  C10 DAN B 701      24.361   7.515   5.383  0.70 15.95           C  
+HETATM   19  O10 DAN B 701      24.346   8.109   4.247  0.70 20.32           O  
+HETATM   20  C11 DAN B 701      23.933   6.100   5.547  0.70  7.93           C  
+CONECT    1    2    3    4
+CONECT    2    1
+CONECT    3    1
+CONECT    4    1    5   11
+CONECT    5    4    6
+CONECT    6    5    7    8
+CONECT    7    6
+CONECT    8    6    9   10
+CONECT    9    8   18
+CONECT   10    8   11   12
+CONECT   11    4   10
+CONECT   12   10   13   14
+CONECT   13   12
+CONECT   14   12   15   16
+CONECT   15   14
+CONECT   16   14   17
+CONECT   17   16
+CONECT   18    9   19   20
+CONECT   19   18
+CONECT   20   18
+END

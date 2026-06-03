@@ -1,0 +1,70 @@
+HETATM    1  N   CSO 1  10     -21.920  69.460   2.508  1.00 32.52      1.A  N  
+HETATM    2  CA  CSO 1  10     -21.430  68.744   3.689  1.00 34.01      1.A  C  
+HETATM    3  C   CSO 1  10     -20.165  69.371   4.287  1.00 31.84      1.A  C  
+HETATM    4  O   CSO 1  10     -20.155  70.536   4.703  1.00 32.52      1.A  O  
+HETATM    5  CB  CSO 1  10     -21.190  67.264   3.348  1.00 34.90      1.A  C  
+HETATM    6  SG  CSO 1  10     -20.842  66.332   4.870  1.00 44.24      1.A  S  
+HETATM    7  OD  CSO 1  10     -22.338  66.116   5.804  1.00 38.45      1.A  O  
+TER   
+HETATM    8  PA  ADP 1   1     -18.615  61.651  -0.508  1.00 43.90      1.D  P  
+HETATM    9  PB  ADP 1   1     -20.701  62.742   1.189  1.00 54.35      1.D  P  
+HETATM   10  C5' ADP 1   1     -17.287  60.388   1.369  1.00 38.10      1.D  C  
+HETATM   11  O5' ADP 1   1     -17.952  60.322   0.102  1.00 40.73      1.D  O  
+HETATM   12  C4' ADP 1   1     -17.161  58.953   1.874  1.00 42.51      1.D  C  
+HETATM   13  O4' ADP 1   1     -16.423  58.174   0.921  1.00 37.67      1.D  O  
+HETATM   14  C3' ADP 1   1     -16.462  58.840   3.224  1.00 39.52      1.D  C  
+HETATM   15  O3' ADP 1   1     -17.313  58.113   4.114  1.00 41.52      1.D  O  
+HETATM   16  C2' ADP 1   1     -15.245  57.994   2.944  1.00 41.38      1.D  C  
+HETATM   17  O2' ADP 1   1     -14.964  57.077   4.009  1.00 42.71      1.D  O  
+HETATM   18  C1' ADP 1   1     -15.601  57.269   1.651  1.00 37.12      1.D  C  
+HETATM   19  N1  ADP 1   1     -12.290  53.509   0.403  1.00 33.29      1.D  N  
+HETATM   20  O1A ADP 1   1     -19.652  61.251  -1.550  1.00 34.43      1.D  O1-
+HETATM   21  O1B ADP 1   1     -21.372  63.002  -0.133  1.00 43.46      1.D  O  
+HETATM   22  C2  ADP 1   1     -13.473  53.439   1.042  1.00 35.10      1.D  C  
+HETATM   23  O2A ADP 1   1     -17.527  62.668  -0.790  1.00 35.36      1.D  O  
+HETATM   24  O2B ADP 1   1     -21.394  61.684   2.030  1.00 48.54      1.D  O1-
+HETATM   25  N3  ADP 1   1     -14.236  54.521   1.282  1.00 33.75      1.D  N  
+HETATM   26  O3A ADP 1   1     -19.301  62.008   0.905  1.00 45.51      1.D  O  
+HETATM   27  O3B ADP 1   1     -20.280  63.988   1.937  1.00 49.66      1.D  O  
+HETATM   28  C4  ADP 1   1     -13.819  55.749   0.891  1.00 35.54      1.D  C  
+HETATM   29  C5  ADP 1   1     -12.546  55.903   0.185  1.00 34.93      1.D  C  
+HETATM   30  C6  ADP 1   1     -11.770  54.671  -0.041  1.00 33.62      1.D  C  
+HETATM   31  N6  ADP 1   1     -10.580  54.724  -0.685  1.00 35.70      1.D  N  
+HETATM   32  N7  ADP 1   1     -12.396  57.212  -0.095  1.00 33.89      1.D  N  
+HETATM   33  C8  ADP 1   1     -13.484  57.848   0.405  1.00 36.23      1.D  C  
+HETATM   34  N9  ADP 1   1     -14.327  56.968   0.977  1.00 35.28      1.D  N  
+CONECT    1    2
+CONECT    2    1    3    5
+CONECT    3    2    4
+CONECT    4    3
+CONECT    5    2    6
+CONECT    6    5    7
+CONECT    7    6
+CONECT    8   11   20   23   26
+CONECT    9   21   24   26   27
+CONECT   10   12   11
+CONECT   11    8   10
+CONECT   12   10   13   14
+CONECT   13   12   18
+CONECT   14   12   15   16
+CONECT   15   14
+CONECT   16   14   17   18
+CONECT   17   16
+CONECT   18   13   16   34
+CONECT   19   22   30
+CONECT   20    8
+CONECT   21    9
+CONECT   22   19   25
+CONECT   23    8
+CONECT   24    9
+CONECT   25   22   28
+CONECT   26    8    9
+CONECT   27    9
+CONECT   28   25   29   34
+CONECT   29   28   30   32
+CONECT   30   29   19   31
+CONECT   31   30
+CONECT   32   29   33
+CONECT   33   32   34
+CONECT   34   18   28   33
+END

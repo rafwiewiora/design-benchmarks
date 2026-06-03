@@ -1,0 +1,37 @@
+HETATM    1  C1  KDM 1   1      38.831   0.933 104.123  0.80 10.59      1.C  C  
+HETATM    2  O1A KDM 1   1      39.842   1.630 104.246  0.80 11.46      1.C  O  
+HETATM    3  O1B KDM 1   1      38.811  -0.163 103.569  0.80 11.09      1.C  O  
+HETATM    4  C2  KDM 1   1      37.526   1.475 104.635  0.80 10.65      1.C  C  
+HETATM    5  O2  KDM 1   1      37.235   0.749 105.788  0.80 11.66      1.C  O  
+HETATM    6  C3  KDM 1   1      37.620   2.969 104.895  0.80 10.47      1.C  C  
+HETATM    7  C4  KDM 1   1      36.268   3.683 104.777  0.80  9.00      1.C  C  
+HETATM    8  O4  KDM 1   1      36.197   4.725 105.743  0.80  6.79      1.C  O  
+HETATM    9  C5  KDM 1   1      35.060   2.769 104.908  0.80  9.25      1.C  C  
+HETATM   10  O5  KDM 1   1      33.834   3.515 104.805  0.80  8.45      1.C  O  
+HETATM   11  C6  KDM 1   1      35.166   1.711 103.788  0.80  9.95      1.C  C  
+HETATM   12  O6  KDM 1   1      36.502   1.136 103.689  0.80 10.86      1.C  O  
+HETATM   13  C7  KDM 1   1      34.216   0.529 103.920  0.80 11.02      1.C  C  
+HETATM   14  O7  KDM 1   1      34.475  -0.171 105.138  0.80 12.36      1.C  O  
+HETATM   15  C8  KDM 1   1      34.311  -0.476 102.791  0.80 11.44      1.C  C  
+HETATM   16  O8  KDM 1   1      34.022   0.172 101.562  0.80 11.92      1.C  O  
+HETATM   17  C9  KDM 1   1      33.351  -1.632 102.970  0.80 12.48      1.C  C  
+HETATM   18  O9  KDM 1   1      32.004  -1.163 103.009  0.80 14.23      1.C  O  
+CONECT    1    2    3    4
+CONECT    2    1
+CONECT    3    1
+CONECT    4    1    5    6   12
+CONECT    5    4
+CONECT    6    4    7
+CONECT    7    6    8    9
+CONECT    8    7
+CONECT    9    7   10   11
+CONECT   10    9
+CONECT   11    9   12   13
+CONECT   12    4   11
+CONECT   13   11   14   15
+CONECT   14   13
+CONECT   15   13   16   17
+CONECT   16   15
+CONECT   17   15   18
+CONECT   18   17
+END

@@ -1,0 +1,64 @@
+CRYST1  147.418  148.948   65.118  90.00  90.00  90.00 P 21 21 2     1
+HETATM    1  PA  ANP A1531     -17.245  61.503  -0.557  1.00 61.80           P  
+HETATM    2  PB  ANP A1531     -19.421  62.415   0.984  1.00 68.76           P  
+HETATM    3  PG  ANP A1531     -21.096  62.329  -1.604  1.00 74.78           P  
+HETATM    4  C5' ANP A1531     -15.782  60.147   1.081  1.00 52.35           C  
+HETATM    5  O5' ANP A1531     -16.266  60.274  -0.247  1.00 57.31           O  
+HETATM    6  C4' ANP A1531     -16.131  58.780   1.636  1.00 47.83           C  
+HETATM    7  O4' ANP A1531     -15.506  57.802   0.808  1.00 45.89           O  
+HETATM    8  C3' ANP A1531     -15.583  58.626   3.045  1.00 45.96           C  
+HETATM    9  O3' ANP A1531     -16.593  58.088   3.909  1.00 43.77           O  
+HETATM   10  C2' ANP A1531     -14.414  57.670   2.874  1.00 45.33           C  
+HETATM   11  O2' ANP A1531     -14.242  56.812   4.011  1.00 45.09           O  
+HETATM   12  C1' ANP A1531     -14.741  56.896   1.597  1.00 45.31           C  
+HETATM   13  N1  ANP A1531     -11.843  52.699   0.214  1.00 45.06           N  
+HETATM   14  O1A ANP A1531     -16.433  62.755  -0.353  1.00 62.07           O1-
+HETATM   15  O1B ANP A1531     -18.770  63.502   1.810  1.00 68.60           O  
+HETATM   16  O1G ANP A1531     -21.475  63.325  -2.667  1.00 74.14           O  
+HETATM   17  C2  ANP A1531     -13.027  52.770   0.857  1.00 44.79           C  
+HETATM   18  O2A ANP A1531     -17.945  61.293  -1.884  1.00 61.12           O  
+HETATM   19  O2B ANP A1531     -20.610  61.670   1.568  1.00 67.86           O  
+HETATM   20  O2G ANP A1531     -22.218  62.000  -0.622  1.00 73.48           O  
+HETATM   21  N3  ANP A1531     -13.654  53.931   1.134  1.00 44.37           N  
+HETATM   22  N3B ANP A1531     -19.866  63.079  -0.585  1.00 71.16           N  
+HETATM   23  O3A ANP A1531     -18.268  61.335   0.684  1.00 65.27           O  
+HETATM   24  O3G ANP A1531     -20.400  61.167  -2.284  1.00 74.34           O  
+HETATM   25  C4  ANP A1531     -13.130  55.127   0.780  1.00 44.22           C  
+HETATM   26  C5  ANP A1531     -11.845  55.132   0.066  1.00 44.36           C  
+HETATM   27  C6  ANP A1531     -11.210  53.825  -0.207  1.00 45.00           C  
+HETATM   28  N6  ANP A1531     -10.031  53.777  -0.862  1.00 45.17           N  
+HETATM   29  N7  ANP A1531     -11.540  56.413  -0.183  1.00 45.07           N  
+HETATM   30  C8  ANP A1531     -12.550  57.168   0.337  1.00 45.37           C  
+HETATM   31  N9  ANP A1531     -13.503  56.406   0.913  1.00 45.16           N  
+CONECT    1    5   14   18   23
+CONECT    2   15   19   22   23
+CONECT    3   16   20   22   24
+CONECT    4    6    5
+CONECT    5    1    4
+CONECT    6    4    7    8
+CONECT    7    6   12
+CONECT    8    6    9   10
+CONECT    9    8
+CONECT   10    8   11   12
+CONECT   11   10
+CONECT   12    7   10   31
+CONECT   13   17   27
+CONECT   14    1
+CONECT   15    2
+CONECT   16    3
+CONECT   17   13   21
+CONECT   18    1
+CONECT   19    2
+CONECT   20    3
+CONECT   21   17   25
+CONECT   22    2    3
+CONECT   23    1    2
+CONECT   24    3
+CONECT   25   21   26   31
+CONECT   26   25   27   29
+CONECT   27   26   13   28
+CONECT   28   27
+CONECT   29   26   30
+CONECT   30   29   31
+CONECT   31   12   25   30
+END

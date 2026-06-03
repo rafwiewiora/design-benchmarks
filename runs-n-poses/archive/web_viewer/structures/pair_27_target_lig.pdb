@@ -1,0 +1,64 @@
+CRYST1   61.952   61.952  166.367  90.00  90.00  90.00 P 41 21 2     1
+HETATM    1  PA  ANP A 501       6.982 -18.938 -22.789  1.00  9.33           P  
+HETATM    2  PB  ANP A 501       9.697 -18.302 -22.104  1.00  8.31           P  
+HETATM    3  PG  ANP A 501      10.705 -15.539 -21.583  1.00  8.60           P  
+HETATM    4  C5' ANP A 501       6.398 -18.480 -25.373  1.00 11.51           C  
+HETATM    5  O5' ANP A 501       6.478 -19.392 -24.269  1.00  9.86           O  
+HETATM    6  C4' ANP A 501       5.128 -18.778 -26.172  1.00 13.29           C  
+HETATM    7  O4' ANP A 501       5.289 -20.064 -26.781  1.00 13.43           O  
+HETATM    8  C3' ANP A 501       3.901 -18.849 -25.292  1.00 15.11           C  
+HETATM    9  O3' ANP A 501       2.792 -18.191 -25.961  1.00 18.52           O  
+HETATM   10  C2' ANP A 501       3.660 -20.324 -25.114  1.00 14.93           C  
+HETATM   11  O2' ANP A 501       2.274 -20.617 -24.845  1.00 15.88           O  
+HETATM   12  C1' ANP A 501       4.243 -20.942 -26.381  1.00 14.31           C  
+HETATM   13  N1  ANP A 501       3.717 -26.093 -27.111  1.00 13.96           N  
+HETATM   14  O1A ANP A 501       6.955 -20.183 -21.983  1.00  9.08           O1-
+HETATM   15  O1B ANP A 501      10.748 -19.329 -22.461  1.00  8.53           O  
+HETATM   16  O1G ANP A 501      10.499 -14.275 -22.367  1.00  8.86           O  
+HETATM   17  C2  ANP A 501       2.936 -25.100 -27.536  1.00 14.23           C  
+HETATM   18  O2A ANP A 501       6.311 -17.661 -22.359  1.00  9.27           O  
+HETATM   19  O2B ANP A 501       9.125 -18.317 -20.685  1.00  8.27           O  
+HETATM   20  O2G ANP A 501      12.227 -15.768 -21.290  1.00  8.39           O  
+HETATM   21  N3  ANP A 501       3.206 -23.794 -27.292  1.00 15.00           N  
+HETATM   22  N3B ANP A 501      10.218 -16.781 -22.557  1.00  8.27           N  
+HETATM   23  O3A ANP A 501       8.523 -18.604 -23.187  1.00  8.59           O  
+HETATM   24  O3G ANP A 501       9.980 -15.495 -20.273  1.00  8.30           O  
+HETATM   25  C4  ANP A 501       4.293 -23.438 -26.544  1.00 14.06           C  
+HETATM   26  C5  ANP A 501       5.184 -24.452 -26.048  1.00 13.57           C  
+HETATM   27  C6  ANP A 501       4.838 -25.852 -26.367  1.00 13.59           C  
+HETATM   28  N6  ANP A 501       5.596 -26.866 -25.964  1.00 12.84           N  
+HETATM   29  N7  ANP A 501       6.162 -23.818 -25.354  1.00 12.41           N  
+HETATM   30  C8  ANP A 501       5.912 -22.515 -25.407  1.00 13.19           C  
+HETATM   31  N9  ANP A 501       4.806 -22.273 -26.135  1.00 13.65           N  
+CONECT    1    5   14   18   23
+CONECT    2   15   19   22   23
+CONECT    3   16   20   22   24
+CONECT    4    6    5
+CONECT    5    1    4
+CONECT    6    4    7    8
+CONECT    7    6   12
+CONECT    8    6    9   10
+CONECT    9    8
+CONECT   10    8   11   12
+CONECT   11   10
+CONECT   12    7   10   31
+CONECT   13   17   27
+CONECT   14    1
+CONECT   15    2
+CONECT   16    3
+CONECT   17   13   21
+CONECT   18    1
+CONECT   19    2
+CONECT   20    3
+CONECT   21   17   25
+CONECT   22    2    3
+CONECT   23    1    2
+CONECT   24    3
+CONECT   25   21   26   31
+CONECT   26   25   27   29
+CONECT   27   26   13   28
+CONECT   28   27
+CONECT   29   26   30
+CONECT   30   29   31
+CONECT   31   12   25   30
+END

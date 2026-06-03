@@ -1,0 +1,486 @@
+CRYST1   58.774   71.363   91.729  90.00  90.00  90.00 P 21 21 21    1
+HETATM    1  N   PCA A   0      34.934   2.037  24.077  1.00 13.45           N  
+HETATM    2  CA  PCA A   0      34.979   2.646  25.418  1.00 16.42           C  
+HETATM    3  CB  PCA A   0      33.743   3.527  25.535  1.00 14.91           C  
+HETATM    4  CG  PCA A   0      33.500   3.885  24.078  1.00 14.59           C  
+HETATM    5  CD  PCA A   0      33.798   2.588  23.325  1.00 13.97           C  
+HETATM    6  OE  PCA A   0      33.821   2.583  22.080  1.00 16.40           O  
+HETATM    7  C   PCA A   0      34.993   1.573  26.504  1.00 17.46           C  
+HETATM    8  O   PCA A   0      34.557   0.447  26.280  1.00 17.84           O  
+TER   
+HETATM    9 MN    MN A 301      43.904   3.210  -2.615  1.00 14.72          MN  
+HETATM   10  CAA HEM A 396      40.936   0.054   0.225  1.00  5.45           C  
+HETATM   11  CAB HEM A 396      34.947  -6.207   4.676  1.00 11.50           C  
+HETATM   12  CAC HEM A 396      32.256   1.338   6.324  1.00  7.41           C  
+HETATM   13  CAD HEM A 396      37.766   4.308   1.520  1.00  5.18           C  
+HETATM   14  NA  HEM A 396      38.127  -1.103   2.413  1.00  6.31           N  
+HETATM   15  CBA HEM A 396      40.355   0.615  -1.069  1.00  4.69           C  
+HETATM   16  CBB HEM A 396      33.895  -6.333   5.558  1.00 21.14           C  
+HETATM   17  CBC HEM A 396      30.876   1.370   6.743  1.00 11.13           C  
+HETATM   18  CBD HEM A 396      39.055   4.903   2.096  1.00  4.32           C  
+HETATM   19  NB  HEM A 396      36.352  -2.902   3.784  1.00  7.80           N  
+HETATM   20  CGA HEM A 396      41.040   1.884  -1.489  1.00  6.71           C  
+HETATM   21  CGD HEM A 396      39.705   5.928   1.183  1.00  4.26           C  
+HETATM   22  ND  HEM A 396      36.566   1.185   3.280  1.00  6.04           N  
+HETATM   23  CHA HEM A 396      38.470   1.241   1.710  1.00  5.10           C  
+HETATM   24  CHB HEM A 396      38.207  -3.562   2.326  1.00  6.16           C  
+HETATM   25  CHC HEM A 396      34.163  -2.989   4.879  1.00  6.01           C  
+HETATM   26  CHD HEM A 396      34.547   1.849   4.502  1.00  7.98           C  
+HETATM   27  CMA HEM A 396      40.648  -3.112   0.473  1.00  3.85           C  
+HETATM   28  CMB HEM A 396      37.432  -6.484   3.190  1.00  9.02           C  
+HETATM   29  CMC HEM A 396      31.510  -1.853   5.944  1.00  7.87           C  
+HETATM   30  CMD HEM A 396      35.178   4.703   3.333  1.00  5.13           C  
+HETATM   31  C1A HEM A 396      38.791  -0.121   1.704  1.00  5.68           C  
+HETATM   32  C1B HEM A 396      37.137  -3.843   3.159  1.00  7.82           C  
+HETATM   33  C1C HEM A 396      33.944  -1.614   5.037  1.00  7.80           C  
+HETATM   34  C1D HEM A 396      35.657   2.127   3.714  1.00  6.91           C  
+HETATM   35  O1A HEM A 396      40.570   2.973  -1.091  1.00  7.53           O  
+HETATM   36  O1D HEM A 396      40.587   6.668   1.654  1.00  8.01           O  
+HETATM   37  C2A HEM A 396      39.887  -0.717   0.972  1.00  4.08           C  
+HETATM   38  C2B HEM A 396      36.700  -5.174   3.528  1.00  9.23           C  
+HETATM   39  C2C HEM A 396      32.749  -1.037   5.609  1.00  8.84           C  
+HETATM   40  C2D HEM A 396      35.973   3.417   3.133  1.00  6.22           C  
+HETATM   41  O2A HEM A 396      42.042   1.804  -2.234  1.00  3.89           O  
+HETATM   42  O2D HEM A 396      39.345   6.000  -0.005  1.00  4.50           O  
+HETATM   43  C3A HEM A 396      39.783  -2.053   1.110  1.00  5.52           C  
+HETATM   44  C3B HEM A 396      35.554  -5.028   4.232  1.00 10.61           C  
+HETATM   45  C3C HEM A 396      32.959   0.305   5.696  1.00  9.65           C  
+HETATM   46  C3D HEM A 396      37.070   3.246   2.357  1.00  3.18           C  
+HETATM   47  C4A HEM A 396      38.668  -2.302   1.984  1.00  6.29           C  
+HETATM   48  C4B HEM A 396      35.286  -3.592   4.314  1.00  7.51           C  
+HETATM   49  C4C HEM A 396      34.156   0.587   4.944  1.00  7.76           C  
+HETATM   50  C4D HEM A 396      37.434   1.843   2.429  1.00  6.33           C  
+HETATM   51  NC  HEM A 396      34.805  -0.601   4.662  1.00  5.17           N  
+HETATM   52 FE   HEM A 396      36.534  -0.853   3.659  1.00  8.61          FE  
+HETATM   53  C1  NAG A 512      21.103  -1.859  25.745  1.00 41.29           C  
+HETATM   54  C2  NAG A 512      20.245  -2.422  24.621  1.00 43.89           C  
+HETATM   55  N2  NAG A 512      20.781  -2.253  23.288  1.00 46.43           N  
+HETATM   56  C3  NAG A 512      18.895  -1.762  24.612  1.00 45.92           C  
+HETATM   57  O3  NAG A 512      18.117  -2.225  23.529  1.00 46.83           O  
+HETATM   58  C4  NAG A 512      18.191  -2.041  25.945  1.00 46.20           C  
+HETATM   59  O4  NAG A 512      16.898  -1.455  25.900  1.00 50.50           O  
+HETATM   60  C5  NAG A 512      19.067  -1.456  27.087  1.00 45.33           C  
+HETATM   61  O5  NAG A 512      20.413  -2.013  27.005  1.00 41.89           O  
+HETATM   62  C6  NAG A 512      18.480  -1.805  28.462  1.00 45.56           C  
+HETATM   63  O6  NAG A 512      19.485  -1.796  29.454  1.00 49.48           O  
+HETATM   64  C7  NAG A 512      21.396  -3.241  22.648  1.00 49.73           C  
+HETATM   65  O7  NAG A 512      21.582  -4.346  23.157  1.00 51.97           O  
+HETATM   66  C8  NAG A 512      21.904  -2.939  21.245  1.00 49.93           C  
+HETATM   67  C1  MAN A 738      21.610  -0.661  -5.280  1.00 27.47           C  
+HETATM   68  C2  MAN A 738      20.263  -1.091  -4.710  1.00 32.86           C  
+HETATM   69  O2  MAN A 738      19.234  -0.808  -5.620  1.00 34.83           O  
+HETATM   70  C3  MAN A 738      20.230  -2.594  -4.430  1.00 36.39           C  
+HETATM   71  O3  MAN A 738      18.910  -2.998  -4.149  1.00 37.14           O  
+HETATM   72  C4  MAN A 738      20.708  -3.394  -5.636  1.00 37.89           C  
+HETATM   73  O4  MAN A 738      20.736  -4.737  -5.236  1.00 42.80           O  
+HETATM   74  C5  MAN A 738      22.094  -2.906  -6.055  1.00 36.92           C  
+HETATM   75  O5  MAN A 738      21.980  -1.492  -6.387  1.00 28.76           O  
+HETATM   76  C6  MAN A 738      22.693  -3.667  -7.232  1.00 38.08           C  
+HETATM   77  O6  MAN A 738      23.912  -3.062  -7.622  1.00 43.14           O  
+HETATM   78  C1  MAN A 739      18.157   4.778  -2.945  1.00 19.41           C  
+HETATM   79  C2  MAN A 739      17.485   6.022  -3.562  1.00 21.11           C  
+HETATM   80  O2  MAN A 739      16.108   6.068  -3.302  1.00 22.41           O  
+HETATM   81  C3  MAN A 739      18.088   7.346  -3.067  1.00 22.51           C  
+HETATM   82  O3  MAN A 739      17.232   8.428  -3.422  1.00 26.56           O  
+HETATM   83  C4  MAN A 739      18.254   7.340  -1.538  1.00 21.08           C  
+HETATM   84  O4  MAN A 739      18.900   8.531  -1.184  1.00 19.54           O  
+HETATM   85  C5  MAN A 739      19.074   6.106  -1.119  1.00 22.22           C  
+HETATM   86  O5  MAN A 739      18.357   4.924  -1.540  1.00 21.56           O  
+HETATM   87  C6  MAN A 739      19.339   5.997   0.384  1.00 22.90           C  
+HETATM   88  O6  MAN A 739      18.161   5.553   1.058  1.00 23.76           O  
+HETATM   89  C1  MAN A 741      28.071   1.822  -6.481  1.00 13.14           C  
+HETATM   90  C2  MAN A 741      29.087   1.761  -7.620  1.00 13.27           C  
+HETATM   91  O2  MAN A 741      29.466   0.403  -7.799  1.00 13.50           O  
+HETATM   92  C3  MAN A 741      28.462   2.291  -8.909  1.00 13.25           C  
+HETATM   93  O3  MAN A 741      29.382   2.203  -9.970  1.00 13.07           O  
+HETATM   94  C4  MAN A 741      27.213   1.467  -9.254  1.00 15.00           C  
+HETATM   95  O4  MAN A 741      26.665   2.030 -10.436  1.00 19.78           O  
+HETATM   96  C5  MAN A 741      26.211   1.525  -8.093  1.00 14.59           C  
+HETATM   97  O5  MAN A 741      26.871   1.116  -6.861  1.00 12.74           O  
+HETATM   98  C6  MAN A 741      25.013   0.562  -8.357  1.00 16.52           C  
+HETATM   99  O6  MAN A 741      25.389  -0.823  -8.249  1.00 18.79           O  
+HETATM  100  C1  MAN A 742      21.194   4.563  -9.799  1.00 33.90           C  
+HETATM  101  C2  MAN A 742      20.697   5.406 -10.989  1.00 37.37           C  
+HETATM  102  O2  MAN A 742      19.420   4.953 -11.404  1.00 38.83           O  
+HETATM  103  C3  MAN A 742      20.543   6.864 -10.567  1.00 38.60           C  
+HETATM  104  O3  MAN A 742      20.049   7.683 -11.613  1.00 42.43           O  
+HETATM  105  C4  MAN A 742      19.573   6.983  -9.407  1.00 39.24           C  
+HETATM  106  O4  MAN A 742      19.499   8.347  -9.024  1.00 41.20           O  
+HETATM  107  C5  MAN A 742      20.027   6.083  -8.206  1.00 38.31           C  
+HETATM  108  O5  MAN A 742      20.364   4.748  -8.636  1.00 35.14           O  
+HETATM  109  C6  MAN A 742      18.874   5.894  -7.189  1.00 38.57           C  
+HETATM  110  O6  MAN A 742      18.070   7.055  -7.064  1.00 42.75           O  
+HETATM  111  C1  XYS A 748      23.630  19.775 -13.889  1.00 49.25           C  
+HETATM  112  C2  XYS A 748      24.382  20.396 -15.111  1.00 53.14           C  
+HETATM  113  O2  XYS A 748      23.484  20.859 -16.107  1.00 55.75           O  
+HETATM  114  C3  XYS A 748      25.269  21.607 -14.752  1.00 55.35           C  
+HETATM  115  O3  XYS A 748      25.738  22.239 -15.945  1.00 57.42           O  
+HETATM  116  C4  XYS A 748      24.487  22.656 -13.931  1.00 54.83           C  
+HETATM  117  O4  XYS A 748      25.405  23.645 -13.511  1.00 53.21           O  
+HETATM  118  C5  XYS A 748      23.789  21.941 -12.730  1.00 55.23           C  
+HETATM  119  O5  XYS A 748      22.951  20.822 -13.166  1.00 52.61           O  
+HETATM  120  C1  MAN A 750      28.612  23.527  -7.881  1.00 42.29           C  
+HETATM  121  C2  MAN A 750      29.972  24.012  -7.352  1.00 44.46           C  
+HETATM  122  O2  MAN A 750      29.784  24.998  -6.359  1.00 46.79           O  
+HETATM  123  C3  MAN A 750      30.749  22.864  -6.716  1.00 46.27           C  
+HETATM  124  O3  MAN A 750      31.908  23.391  -6.118  1.00 47.45           O  
+HETATM  125  C4  MAN A 750      29.898  22.149  -5.640  1.00 46.86           C  
+HETATM  126  O4  MAN A 750      30.642  21.085  -5.111  1.00 47.34           O  
+HETATM  127  C5  MAN A 750      28.567  21.652  -6.275  1.00 46.91           C  
+HETATM  128  O5  MAN A 750      27.883  22.788  -6.878  1.00 44.79           O  
+HETATM  129  C6  MAN A 750      27.610  21.005  -5.252  1.00 47.88           C  
+HETATM  130  O6  MAN A 750      26.271  20.997  -5.744  1.00 51.80           O  
+HETATM  131  C1  MAN A 751      35.631  23.696  -9.095  1.00 35.59           C  
+HETATM  132  C2  MAN A 751      37.029  23.971  -9.670  1.00 37.41           C  
+HETATM  133  O2  MAN A 751      37.797  24.595  -8.660  1.00 39.47           O  
+HETATM  134  C3  MAN A 751      37.766  22.680 -10.042  1.00 40.11           C  
+HETATM  135  O3  MAN A 751      39.087  23.025 -10.445  1.00 44.44           O  
+HETATM  136  C4  MAN A 751      37.838  21.756  -8.824  1.00 40.29           C  
+HETATM  137  O4  MAN A 751      38.517  20.580  -9.159  1.00 42.76           O  
+HETATM  138  C5  MAN A 751      36.391  21.477  -8.315  1.00 39.44           C  
+HETATM  139  O5  MAN A 751      35.746  22.754  -8.003  1.00 36.97           O  
+HETATM  140  C6  MAN A 751      36.373  20.607  -7.040  1.00 38.89           C  
+HETATM  141  O6  MAN A 751      36.671  21.449  -5.937  1.00 41.93           O  
+HETATM  142  C1  MAN A 752      32.439  20.685 -16.249  1.00 31.71           C  
+HETATM  143  C2  MAN A 752      30.953  20.765 -15.827  1.00 32.22           C  
+HETATM  144  O2  MAN A 752      30.238  21.803 -16.471  1.00 32.40           O  
+HETATM  145  C3  MAN A 752      30.232  19.450 -16.084  1.00 33.00           C  
+HETATM  146  O3  MAN A 752      28.828  19.622 -16.006  1.00 31.66           O  
+HETATM  147  C4  MAN A 752      30.509  18.879 -17.460  1.00 33.54           C  
+HETATM  148  O4  MAN A 752      29.894  17.622 -17.493  1.00 35.06           O  
+HETATM  149  C5  MAN A 752      31.998  18.748 -17.705  1.00 34.88           C  
+HETATM  150  O5  MAN A 752      32.597  20.056 -17.557  1.00 33.18           O  
+HETATM  151  C6  MAN A 752      32.298  18.195 -19.108  1.00 38.85           C  
+HETATM  152  O6  MAN A 752      33.656  18.414 -19.448  1.00 43.04           O  
+HETATM  153  C1  MAN A 783      59.758  -2.191   4.812  1.00 45.14           C  
+HETATM  154  C2  MAN A 783      60.101  -2.346   6.302  1.00 50.77           C  
+HETATM  155  O2  MAN A 783      61.512  -2.436   6.395  1.00 55.69           O  
+HETATM  156  C3  MAN A 783      59.640  -1.120   7.159  1.00 53.90           C  
+HETATM  157  O3  MAN A 783      60.062  -1.206   8.524  1.00 53.00           O  
+HETATM  158  C4  MAN A 783      60.194   0.188   6.576  1.00 53.74           C  
+HETATM  159  O4  MAN A 783      59.761   1.237   7.429  1.00 54.10           O  
+HETATM  160  C5  MAN A 783      59.679   0.266   5.101  1.00 51.81           C  
+HETATM  161  O5  MAN A 783      60.220  -0.886   4.385  1.00 47.64           O  
+HETATM  162  C6  MAN A 783      60.070   1.565   4.349  1.00 54.92           C  
+HETATM  163  O6  MAN A 783      60.177   1.337   2.946  1.00 55.36           O  
+HETATM  164  C1  MAN A 793      48.616   9.272  24.399  1.00 40.39           C  
+HETATM  165  C2  MAN A 793      47.384   9.129  25.297  1.00 44.63           C  
+HETATM  166  O2  MAN A 793      47.596   8.223  26.368  1.00 46.38           O  
+HETATM  167  C3  MAN A 793      47.000  10.462  25.897  1.00 46.40           C  
+HETATM  168  O3  MAN A 793      46.038  10.177  26.905  1.00 47.19           O  
+HETATM  169  C4  MAN A 793      48.225  11.179  26.539  1.00 47.30           C  
+HETATM  170  O4  MAN A 793      47.842  12.516  26.760  1.00 48.45           O  
+HETATM  171  C5  MAN A 793      49.491  11.152  25.627  1.00 46.91           C  
+HETATM  172  O5  MAN A 793      49.716   9.812  25.114  1.00 44.46           O  
+HETATM  173  C6  MAN A 793      50.764  11.554  26.375  1.00 46.41           C  
+HETATM  174  O6  MAN A 793      51.348  10.391  26.940  1.00 52.56           O  
+HETATM  175  C1  NAG B   1      50.683 -10.088   5.759  1.00 13.79           C  
+HETATM  176  C2  NAG B   1      52.096  -9.756   6.217  1.00 16.49           C  
+HETATM  177  N2  NAG B   1      52.243  -8.545   7.033  1.00 16.28           N  
+HETATM  178  C3  NAG B   1      52.978  -9.577   4.994  1.00 17.57           C  
+HETATM  179  O3  NAG B   1      54.306  -9.454   5.392  1.00 20.07           O  
+HETATM  180  C4  NAG B   1      52.859 -10.747   4.033  1.00 18.30           C  
+HETATM  181  O4  NAG B   1      53.584 -10.375   2.868  1.00 21.48           O  
+HETATM  182  C5  NAG B   1      51.401 -11.006   3.666  1.00 16.21           C  
+HETATM  183  O5  NAG B   1      50.685 -11.223   4.892  1.00 16.46           O  
+HETATM  184  C6  NAG B   1      51.184 -12.188   2.725  1.00 19.21           C  
+HETATM  185  O6  NAG B   1      51.769 -13.351   3.272  1.00 20.42           O  
+HETATM  186  C7  NAG B   1      51.894  -8.426   8.310  1.00 18.94           C  
+HETATM  187  O7  NAG B   1      51.382  -9.344   8.952  1.00 21.65           O  
+HETATM  188  C8  NAG B   1      52.130  -7.086   8.981  1.00 18.37           C  
+HETATM  189  C1  NAG B   2      54.550 -11.276   2.364  1.00 22.17           C  
+HETATM  190  C2  NAG B   2      55.209 -10.729   1.093  1.00 20.80           C  
+HETATM  191  N2  NAG B   2      54.308 -10.677  -0.052  1.00 18.82           N  
+HETATM  192  C3  NAG B   2      56.368 -11.588   0.600  1.00 22.41           C  
+HETATM  193  O3  NAG B   2      57.077 -10.902  -0.434  1.00 22.36           O  
+HETATM  194  C4  NAG B   2      57.325 -11.921   1.767  1.00 27.02           C  
+HETATM  195  O4  NAG B   2      58.163 -13.029   1.380  1.00 31.54           O  
+HETATM  196  C5  NAG B   2      56.583 -12.363   3.038  1.00 27.00           C  
+HETATM  197  O5  NAG B   2      55.543 -11.447   3.364  1.00 22.62           O  
+HETATM  198  C6  NAG B   2      57.460 -12.460   4.287  1.00 28.47           C  
+HETATM  199  O6  NAG B   2      56.690 -13.127   5.280  1.00 34.62           O  
+HETATM  200  C7  NAG B   2      53.995  -9.559  -0.695  1.00 18.67           C  
+HETATM  201  O7  NAG B   2      54.399  -8.450  -0.345  1.00 16.07           O  
+HETATM  202  C8  NAG B   2      53.058  -9.723  -1.874  1.00 15.05           C  
+HETATM  203  C1  BMA B   3      59.473 -12.867   0.865  1.00 36.13           C  
+HETATM  204  C2  BMA B   3      60.178 -14.231   0.949  1.00 37.33           C  
+HETATM  205  O2  BMA B   3      59.393 -15.203   0.269  1.00 38.48           O  
+HETATM  206  C3  BMA B   3      61.558 -14.112   0.309  1.00 39.00           C  
+HETATM  207  O3  BMA B   3      62.189 -15.388   0.264  1.00 43.37           O  
+HETATM  208  C4  BMA B   3      61.458 -13.550  -1.126  1.00 38.06           C  
+HETATM  209  O4  BMA B   3      62.747 -13.374  -1.657  1.00 38.80           O  
+HETATM  210  C5  BMA B   3      60.702 -12.196  -1.139  1.00 37.82           C  
+HETATM  211  O5  BMA B   3      59.419 -12.423  -0.512  1.00 36.91           O  
+HETATM  212  C6  BMA B   3      60.499 -11.628  -2.561  1.00 36.84           C  
+HETATM  213  O6  BMA B   3      59.821 -12.594  -3.350  1.00 40.38           O  
+HETATM  214  C1  XYS B   4      59.514 -12.407  -4.723  1.00 43.54           C  
+HETATM  215  C2  XYS B   4      58.950 -13.746  -5.289  1.00 45.79           C  
+HETATM  216  O2  XYS B   4      58.195 -13.600  -6.485  1.00 44.66           O  
+HETATM  217  C3  XYS B   4      60.067 -14.770  -5.561  1.00 47.56           C  
+HETATM  218  O3  XYS B   4      59.495 -15.888  -6.231  1.00 50.39           O  
+HETATM  219  C4  XYS B   4      61.193 -14.161  -6.443  1.00 46.76           C  
+HETATM  220  O4  XYS B   4      62.222 -15.117  -6.607  1.00 46.18           O  
+HETATM  221  C5  XYS B   4      61.735 -12.886  -5.757  1.00 45.86           C  
+HETATM  222  O5  XYS B   4      60.673 -11.943  -5.466  1.00 44.62           O  
+HETATM  223  C1  MAN B   5      60.048 -17.185  -6.025  1.00 52.54           C  
+HETATM  224  C2  MAN B   5      59.045 -18.191  -6.638  1.00 52.61           C  
+HETATM  225  O2  MAN B   5      59.589 -19.495  -6.709  1.00 52.40           O  
+HETATM  226  C3  MAN B   5      57.764 -18.233  -5.804  1.00 53.39           C  
+HETATM  227  O3  MAN B   5      56.879 -19.248  -6.276  1.00 49.97           O  
+HETATM  228  C4  MAN B   5      58.112 -18.497  -4.314  1.00 54.65           C  
+HETATM  229  O4  MAN B   5      56.886 -18.438  -3.616  1.00 57.20           O  
+HETATM  230  C5  MAN B   5      59.134 -17.430  -3.753  1.00 53.53           C  
+HETATM  231  O5  MAN B   5      60.299 -17.427  -4.614  1.00 52.70           O  
+HETATM  232  C6  MAN B   5      59.625 -17.652  -2.290  1.00 52.32           C  
+HETATM  233  O6  MAN B   5      60.702 -16.780  -1.952  1.00 46.97           O  
+HETATM  234  C1  XYS B   6      62.948 -15.820   1.388  1.00 48.29           C  
+HETATM  235  C2  XYS B   6      63.904 -16.946   0.931  1.00 50.00           C  
+HETATM  236  O2  XYS B   6      64.854 -17.182   1.960  1.00 51.41           O  
+HETATM  237  C3  XYS B   6      63.172 -18.258   0.580  1.00 51.29           C  
+HETATM  238  O3  XYS B   6      64.086 -19.337   0.599  1.00 50.23           O  
+HETATM  239  C4  XYS B   6      61.992 -18.540   1.586  1.00 50.37           C  
+HETATM  240  O4  XYS B   6      60.774 -18.275   0.918  1.00 55.86           O  
+HETATM  241  C5  XYS B   6      62.064 -17.633   2.837  1.00 50.88           C  
+HETATM  242  O5  XYS B   6      62.060 -16.229   2.466  1.00 48.17           O  
+CONECT    1    2    5
+CONECT    2    1    3    7
+CONECT    3    2    4
+CONECT    4    3    5
+CONECT    5    1    4    6
+CONECT    6    5
+CONECT    7    2    8
+CONECT    8    7
+CONECT   10   15   37
+CONECT   11   16   44
+CONECT   12   17   45
+CONECT   13   18   46
+CONECT   14   52   31   47
+CONECT   15   10   20
+CONECT   16   11
+CONECT   17   12
+CONECT   18   13   21
+CONECT   19   52   32   48
+CONECT   20   15   35   41
+CONECT   21   18   36   42
+CONECT   22   52   34   50
+CONECT   23   31   50
+CONECT   24   32   47
+CONECT   25   33   48
+CONECT   26   34   49
+CONECT   27   43
+CONECT   28   38
+CONECT   29   39
+CONECT   30   40
+CONECT   31   23   14   37
+CONECT   32   24   19   38
+CONECT   33   25   39   51
+CONECT   34   26   22   40
+CONECT   35   20
+CONECT   36   21
+CONECT   37   31   10   43
+CONECT   38   32   28   44
+CONECT   39   33   29   45
+CONECT   40   34   30   46
+CONECT   41   20
+CONECT   42   21
+CONECT   43   37   27   47
+CONECT   44   38   11   48
+CONECT   45   39   12   49
+CONECT   46   40   13   50
+CONECT   47   24   43   14
+CONECT   48   25   44   19
+CONECT   49   26   45   51
+CONECT   50   23   46   22
+CONECT   51   33   49   52
+CONECT   52   14   19   22   51
+CONECT   53   54   61
+CONECT   54   53   55   56
+CONECT   55   54   64
+CONECT   56   54   57   58
+CONECT   57   56
+CONECT   58   56   59   60
+CONECT   59   58
+CONECT   60   58   61   62
+CONECT   61   53   60
+CONECT   62   60   63
+CONECT   63   62
+CONECT   64   55   65   66
+CONECT   65   64
+CONECT   66   64
+CONECT   67   68   75
+CONECT   68   67   69   70
+CONECT   69   68
+CONECT   70   68   71   72
+CONECT   71   70
+CONECT   72   70   73   74
+CONECT   73   72
+CONECT   74   72   75   76
+CONECT   75   67   74
+CONECT   76   74   77
+CONECT   77   76
+CONECT   78   79   86
+CONECT   79   78   80   81
+CONECT   80   79
+CONECT   81   79   82   83
+CONECT   82   81
+CONECT   83   81   84   85
+CONECT   84   83
+CONECT   85   83   86   87
+CONECT   86   78   85
+CONECT   87   85   88
+CONECT   88   87
+CONECT   89   90   97
+CONECT   90   89   91   92
+CONECT   91   90
+CONECT   92   90   93   94
+CONECT   93   92
+CONECT   94   92   95   96
+CONECT   95   94
+CONECT   96   94   97   98
+CONECT   97   89   96
+CONECT   98   96   99
+CONECT   99   98
+CONECT  100  101  108
+CONECT  101  100  102  103
+CONECT  102  101
+CONECT  103  101  104  105
+CONECT  104  103
+CONECT  105  103  106  107
+CONECT  106  105
+CONECT  107  105  108  109
+CONECT  108  100  107
+CONECT  109  107  110
+CONECT  110  109
+CONECT  111  112  119
+CONECT  112  111  113  114
+CONECT  113  112
+CONECT  114  112  115  116
+CONECT  115  114
+CONECT  116  114  117  118
+CONECT  117  116
+CONECT  118  116  119
+CONECT  119  111  118
+CONECT  120  121  128
+CONECT  121  120  122  123
+CONECT  122  121
+CONECT  123  121  124  125
+CONECT  124  123
+CONECT  125  123  126  127
+CONECT  126  125
+CONECT  127  125  128  129
+CONECT  128  120  127
+CONECT  129  127  130
+CONECT  130  129
+CONECT  131  132  139
+CONECT  132  131  133  134
+CONECT  133  132
+CONECT  134  132  135  136
+CONECT  135  134
+CONECT  136  134  137  138
+CONECT  137  136
+CONECT  138  136  139  140
+CONECT  139  131  138
+CONECT  140  138  141
+CONECT  141  140
+CONECT  142  143  150
+CONECT  143  142  144  145
+CONECT  144  143
+CONECT  145  143  146  147
+CONECT  146  145
+CONECT  147  145  148  149
+CONECT  148  147
+CONECT  149  147  150  151
+CONECT  150  142  149
+CONECT  151  149  152
+CONECT  152  151
+CONECT  153  154  161
+CONECT  154  153  155  156
+CONECT  155  154
+CONECT  156  154  157  158
+CONECT  157  156
+CONECT  158  156  159  160
+CONECT  159  158
+CONECT  160  158  161  162
+CONECT  161  153  160
+CONECT  162  160  163
+CONECT  163  162
+CONECT  164  165  172
+CONECT  165  164  166  167
+CONECT  166  165
+CONECT  167  165  168  169
+CONECT  168  167
+CONECT  169  167  170  171
+CONECT  170  169
+CONECT  171  169  172  173
+CONECT  172  164  171
+CONECT  173  171  174
+CONECT  174  173
+CONECT  175  176  183
+CONECT  176  175  177  178
+CONECT  177  176  186
+CONECT  178  176  179  180
+CONECT  179  178
+CONECT  180  178  181  182
+CONECT  181  180  189
+CONECT  182  180  183  184
+CONECT  183  175  182
+CONECT  184  182  185
+CONECT  185  184
+CONECT  186  177  187  188
+CONECT  187  186
+CONECT  188  186
+CONECT  189  181  190  197
+CONECT  190  189  191  192
+CONECT  191  190  200
+CONECT  192  190  193  194
+CONECT  193  192
+CONECT  194  192  195  196
+CONECT  195  194  203
+CONECT  196  194  197  198
+CONECT  197  189  196
+CONECT  198  196  199
+CONECT  199  198
+CONECT  200  191  201  202
+CONECT  201  200
+CONECT  202  200
+CONECT  203  195  204  211
+CONECT  204  203  205  206
+CONECT  205  204
+CONECT  206  204  207  208
+CONECT  207  206  234
+CONECT  208  206  209  210
+CONECT  209  208
+CONECT  210  208  211  212
+CONECT  211  203  210
+CONECT  212  210  213
+CONECT  213  212  214
+CONECT  214  213  215  222
+CONECT  215  214  216  217
+CONECT  216  215
+CONECT  217  215  218  219
+CONECT  218  217  223
+CONECT  219  217  220  221
+CONECT  220  219
+CONECT  221  219  222
+CONECT  222  214  221
+CONECT  223  218  224  231
+CONECT  224  223  225  226
+CONECT  225  224
+CONECT  226  224  227  228
+CONECT  227  226
+CONECT  228  226  229  230
+CONECT  229  228
+CONECT  230  228  231  232
+CONECT  231  223  230
+CONECT  232  230  233
+CONECT  233  232
+CONECT  234  207  235  242
+CONECT  235  234  236  237
+CONECT  236  235
+CONECT  237  235  238  239
+CONECT  238  237
+CONECT  239  237  240  241
+CONECT  240  239
+CONECT  241  239  242
+CONECT  242  234  241
+END

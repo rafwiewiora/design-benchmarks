@@ -1,0 +1,52 @@
+HETATM    1  N   SNN 1 135      21.289  -4.392  30.638  1.00 15.11      1.A  N  
+HETATM    2  CA  SNN 1 135      21.994  -5.368  31.457  1.00 16.52      1.A  C  
+HETATM    3  C   SNN 1 135      23.286  -5.751  30.793  1.00 17.28      1.A  C  
+HETATM    4  O   SNN 1 135      24.061  -4.958  30.284  1.00 16.90      1.A  O  
+HETATM    5  N1  SNN 1 135      23.408  -7.061  30.776  1.00 16.54      1.A  N  
+HETATM    6  C4  SNN 1 135      21.291  -6.723  31.674  1.00 17.60      1.A  C  
+HETATM    7  C5  SNN 1 135      22.319  -7.709  31.187  1.00 18.20      1.A  C  
+HETATM    8  O5  SNN 1 135      22.164  -8.928  31.147  1.00 18.33      1.A  O  
+TER   
+HETATM    9  C1  KFN 1   1      26.188  13.642   6.511  1.00 12.41      1.C  C  
+HETATM   10  O1A KFN 1   1      25.448  14.639   6.314  1.00 12.38      1.C  O  
+HETATM   11  O1B KFN 1   1      27.391  13.836   6.825  1.00 11.90      1.C  O  
+HETATM   12  C2  KFN 1   1      25.637  12.346   6.413  1.00 12.95      1.C  C  
+HETATM   13  C3  KFN 1   1      26.339  11.162   6.680  1.00 12.98      1.C  C  
+HETATM   14  C4  KFN 1   1      25.682   9.901   6.627  1.00 12.26      1.C  C  
+HETATM   15  O4  KFN 1   1      26.561   8.830   6.238  1.00 11.99      1.C  O  
+HETATM   16  C5  KFN 1   1      24.454   9.924   5.715  1.00 12.17      1.C  C  
+HETATM   17  O5  KFN 1   1      23.711   8.689   5.832  1.00 11.42      1.C  O  
+HETATM   18  C6  KFN 1   1      23.551  11.102   6.091  1.00 12.29      1.C  C  
+HETATM   19  O6  KFN 1   1      24.313  12.328   6.040  1.00 11.74      1.C  O  
+HETATM   20  C7  KFN 1   1      22.376  11.247   5.102  1.00 12.57      1.C  C  
+HETATM   21  O7  KFN 1   1      22.931  11.548   3.810  1.00 12.68      1.C  O  
+HETATM   22  C8  KFN 1   1      21.476  12.398   5.531  1.00 12.66      1.C  C  
+HETATM   23  O8  KFN 1   1      20.860  12.148   6.803  1.00 12.89      1.C  O  
+HETATM   24  C9  KFN 1   1      20.377  12.644   4.488  1.00 13.91      1.C  C  
+HETATM   25  O9  KFN 1   1      19.576  11.462   4.369  1.00 15.22      1.C  O  
+CONECT    1    2
+CONECT    2    1    6    3
+CONECT    3    2    4    5
+CONECT    4    3
+CONECT    5    3    7
+CONECT    6    2    7
+CONECT    7    5    6    8
+CONECT    8    7
+CONECT    9   10   11   12
+CONECT   10    9
+CONECT   11    9
+CONECT   12    9   13   19
+CONECT   13   12   14
+CONECT   14   13   15   16
+CONECT   15   14
+CONECT   16   14   17   18
+CONECT   17   16
+CONECT   18   16   19   20
+CONECT   19   18   12
+CONECT   20   18   21   22
+CONECT   21   20
+CONECT   22   20   23   24
+CONECT   23   22
+CONECT   24   22   25
+CONECT   25   24
+END

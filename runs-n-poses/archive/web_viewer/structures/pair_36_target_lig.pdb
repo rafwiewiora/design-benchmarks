@@ -1,0 +1,97 @@
+CRYST1   49.030   73.270  179.850  90.00  96.21  90.00 P 1 21 1      1
+HETATM    1  N   PTR B 527      24.069 -10.011  44.113  1.00 48.85           N  
+HETATM    2  CA  PTR B 527      24.776 -11.278  44.183  1.00 51.30           C  
+HETATM    3  C   PTR B 527      25.969 -11.210  43.242  1.00 52.94           C  
+HETATM    4  O   PTR B 527      26.105 -10.242  42.504  1.00 60.83           O  
+HETATM    5  CB  PTR B 527      23.806 -12.451  44.004  1.00 47.77           C  
+HETATM    6  CG  PTR B 527      22.989 -12.650  45.255  1.00 56.81           C  
+HETATM    7  CD1 PTR B 527      23.384 -13.564  46.225  1.00 55.37           C  
+HETATM    8  CD2 PTR B 527      21.864 -11.875  45.504  1.00 49.05           C  
+HETATM    9  CE1 PTR B 527      22.660 -13.727  47.393  1.00 53.29           C  
+HETATM   10  CE2 PTR B 527      21.133 -12.031  46.669  1.00 56.03           C  
+HETATM   11  CZ  PTR B 527      21.532 -12.964  47.606  1.00 55.62           C  
+HETATM   12  OH  PTR B 527      20.861 -13.097  48.710  1.00 49.10           O  
+HETATM   13  P   PTR B 527      19.718 -14.191  48.966  1.00 58.96           P  
+HETATM   14  O1P PTR B 527      20.089 -15.525  48.297  1.00 57.15           O  
+HETATM   15  O2P PTR B 527      19.581 -14.398  50.487  1.00 60.68           O1-
+HETATM   16  O3P PTR B 527      18.447 -13.670  48.416  1.00 53.10           O  
+TER   
+HETATM   17  CAC VSA B 602       1.614   0.528  75.094  1.00 95.97           C  
+HETATM   18  CAD VSA B 602       2.824  -0.061  74.745  1.00 93.98           C  
+HETATM   19  CAE VSA B 602       1.551   1.891  75.350  1.00 97.39           C  
+HETATM   20  CAF VSA B 602       3.978   0.709  74.649  1.00 92.21           C  
+HETATM   21  CAG VSA B 602       2.702   2.660  75.253  1.00 96.52           C  
+HETATM   22  CAH VSA B 602       9.010   5.016  75.106  1.00 73.89           C  
+HETATM   23  CAI VSA B 602       9.217   2.852  76.123  1.00 64.78           C  
+HETATM   24  CAJ VSA B 602      10.322   5.300  75.426  1.00 67.24           C  
+HETATM   25  CAK VSA B 602      10.544   3.141  76.446  1.00 58.03           C  
+HETATM   26  CAM VSA B 602      12.784   6.142  76.525  1.00 58.90           C  
+HETATM   27  CAN VSA B 602      13.575   9.757  76.795  1.00 68.17           C  
+HETATM   28  CAO VSA B 602      14.527   9.611  75.614  1.00 66.50           C  
+HETATM   29  CAP VSA B 602      13.744   8.529  77.681  1.00 59.76           C  
+HETATM   30  CAQ VSA B 602      15.101   8.202  75.670  1.00 67.29           C  
+HETATM   31  CAV VSA B 602       6.243   2.669  75.333  1.00 79.70           C  
+HETATM   32  CAW VSA B 602       3.915   2.071  74.916  1.00 93.33           C  
+HETATM   33  CAX VSA B 602       8.450   3.798  75.447  1.00 72.45           C  
+HETATM   34  CAY VSA B 602      11.101   4.361  76.076  1.00 57.84           C  
+HETATM   35  NAA VSA B 602      13.208   1.768  76.347  1.00 55.79           N  
+HETATM   36  NAT VSA B 602       5.036   2.904  74.823  1.00 88.91           N  
+HETATM   37  NAU VSA B 602       7.107   3.647  75.076  1.00 78.61           N  
+HETATM   38  OAB VSA B 602       6.518   1.665  75.968  1.00 81.34           O  
+HETATM   39  CBA VSA B 602      12.492   4.798  76.380  1.00 55.06           C  
+HETATM   40  CBD VSA B 602      14.745   7.590  77.020  1.00 63.69           C  
+HETATM   41  NBE VSA B 602      14.079   6.287  76.799  1.00 59.62           N  
+HETATM   42  N1  VSA B 602      15.371   2.474  76.840  1.00 56.60           N  
+HETATM   43  C2  VSA B 602      16.270   3.433  77.089  1.00 55.38           C  
+HETATM   44  N3  VSA B 602      15.927   4.723  77.097  1.00 56.44           N  
+HETATM   45  C4  VSA B 602      14.648   5.081  76.856  1.00 57.14           C  
+HETATM   46  C5  VSA B 602      13.684   4.109  76.594  1.00 48.55           C  
+HETATM   47  C6  VSA B 602      14.079   2.776  76.591  1.00 55.06           C  
+CONECT    1    2
+CONECT    2    1    3    5
+CONECT    3    2    4
+CONECT    4    3
+CONECT    5    2    6
+CONECT    6    5    7    8
+CONECT    7    6    9
+CONECT    8    6   10
+CONECT    9    7   11
+CONECT   10    8   11
+CONECT   11    9   10   12
+CONECT   12   11   13
+CONECT   13   12   14   15   16
+CONECT   14   13
+CONECT   15   13
+CONECT   16   13
+CONECT   17   19   18
+CONECT   18   17   20
+CONECT   19   17   21
+CONECT   20   18   32
+CONECT   21   19   32
+CONECT   22   33   24
+CONECT   23   33   25
+CONECT   24   22   34
+CONECT   25   23   34
+CONECT   26   39   41
+CONECT   27   28   29
+CONECT   28   27   30
+CONECT   29   27   40
+CONECT   30   28   40
+CONECT   31   36   38   37
+CONECT   32   20   21   36
+CONECT   33   22   23   37
+CONECT   34   24   25   39
+CONECT   35   47
+CONECT   36   31   32
+CONECT   37   33   31
+CONECT   38   31
+CONECT   39   26   34   46
+CONECT   40   29   30   41
+CONECT   41   40   26   45
+CONECT   42   47   43
+CONECT   43   42   44
+CONECT   44   43   45
+CONECT   45   41   44   46
+CONECT   46   45   39   47
+CONECT   47   42   35   46
+END

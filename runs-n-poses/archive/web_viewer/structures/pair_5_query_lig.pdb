@@ -1,0 +1,57 @@
+HETATM    1  CAA VP6 1   1      46.024  62.115  42.651  1.00 23.21      1.H  C  
+HETATM    2  CAB VP6 1   1      46.155  62.715  41.346  1.00 26.35      1.H  C  
+HETATM    3  CAD VP6 1   1      46.919  64.180  42.804  1.00 24.72      1.H  C  
+HETATM    4  CAE VP6 1   1      46.551  63.049  43.518  1.00 24.29      1.H  C  
+HETATM    5  CAF VP6 1   1      46.783  63.018  44.904  1.00 21.56      1.H  C  
+HETATM    6  CAG VP6 1   1      47.305  64.169  45.503  1.00 28.18      1.H  C  
+HETATM    7  CAH VP6 1   1      47.650  65.338  44.751  1.00 27.07      1.H  C  
+HETATM    8  CAI VP6 1   1      47.478  65.265  43.353  1.00 24.57      1.H  C  
+HETATM    9  CAJ VP6 1   1      48.231  66.493  45.427  1.00 29.81      1.H  C  
+HETATM   10  CAK VP6 1   1      45.832  62.287  40.042  1.00 29.91      1.H  C  
+HETATM   11  CAN VP6 1   1      44.060  60.494  40.607  1.00 28.20      1.H  C  
+HETATM   12  CAO VP6 1   1      44.673  59.124  40.887  1.00 28.87      1.H  C  
+HETATM   13  CAP VP6 1   1      44.571  58.238  39.665  1.00 29.85      1.H  C  
+HETATM   14  CAQ VP6 1   1      45.551  58.500  38.667  1.00 30.16      1.H  C  
+HETATM   15  CAR VP6 1   1      45.738  59.737  38.040  1.00 27.35      1.H  C  
+HETATM   16  CAS VP6 1   1      44.953  60.886  38.243  1.00 29.18      1.H  C  
+HETATM   17  CAT VP6 1   1      46.738  59.868  37.042  1.00 30.04      1.H  C  
+HETATM   18  CAU VP6 1   1      47.569  58.806  36.733  1.00 28.18      1.H  C  
+HETATM   19  CAW VP6 1   1      46.407  57.439  38.358  1.00 26.94      1.H  C  
+HETATM   20  NAC VP6 1   1      46.658  63.968  41.489  1.00 26.78      1.H  N  
+HETATM   21  NAM VP6 1   1      44.966  61.253  39.704  1.00 28.89      1.H  N  
+HETATM   22  NAV VP6 1   1      47.399  57.590  37.338  1.00 27.37      1.H  N  
+HETATM   23  NAX VP6 1   1      48.494  59.005  35.793  1.00 29.74      1.H  N  
+HETATM   24  OAL VP6 1   1      46.524  62.794  39.119  1.00 30.05      1.H  O  
+HETATM   25  OAZ VP6 1   1      47.287  67.031  46.420  1.00 37.91      1.H  O  
+HETATM   26  CBA VP6 1   1      49.579  66.068  46.122  1.00 30.57      1.H  C  
+HETATM   27  CBB VP6 1   1      48.644  67.588  44.492  1.00 29.23      1.H  C  
+HETATM   28  FAY VP6 1   1      46.876  61.137  36.410  1.00 30.82      1.H  F  
+CONECT    1    4    2
+CONECT    2    1   20   10
+CONECT    3   20    4    8
+CONECT    4    1    3    5
+CONECT    5    4    6
+CONECT    6    5    7
+CONECT    7    6    8    9
+CONECT    8    7    3
+CONECT    9    7   25   26   27
+CONECT   10    2   24   21
+CONECT   11   12   21
+CONECT   12   11   13
+CONECT   13   12   14
+CONECT   14   13   15   19
+CONECT   15   14   16   17
+CONECT   16   15   21
+CONECT   17   15   28   18
+CONECT   18   17   23   22
+CONECT   19   14   22
+CONECT   20    2    3
+CONECT   21   11   16   10
+CONECT   22   19   18
+CONECT   23   18
+CONECT   24   10
+CONECT   25    9
+CONECT   26    9
+CONECT   27    9
+CONECT   28   17
+END
